@@ -4,11 +4,6 @@ Réglages : actif=true, intervalle=45 min, plage=8h-22h, paquet=Tous les paquets
 Autorisations : AnkiDroid=true, superposition=true, pleinÉcran=true, usage=true
 État : tâche programmée=true, pop-up=true, écran plein ouvert=false (visible=false), carte en attente=note 1794575792239 ord 0 (popup), Ne pas déranger=false, batterie sans restriction=true
 --- événements (du plus ancien au plus récent) ---
-28/11 11:38:16  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-28/11 11:39:57  écran éteint avec une carte en attente
-28/11 11:43:16  délai de réouverture écoulé : endormi=true, réduite=true
-28/11 11:43:16  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-28/11 11:43:30  écran éteint avec une carte en attente
 28/11 11:46:05  écran éteint avec une carte en attente
 28/11 11:48:16  délai de réouverture écoulé : endormi=true, réduite=true
 28/11 11:48:16  téléphone verrouillé : carte gardée à l'écran (bouton ?)
@@ -604,3 +599,8 @@ Autorisations : AnkiDroid=true, superposition=true, pleinÉcran=true, usage=true
 29/11 22:27:55  index IA : mots lus : 2500 / 26998 notes
 29/11 22:27:55  index IA : mots lus : 5000 / 26998 notes
 29/11 22:27:56  index IA : mots lus : 7500 / 26998 notes
+29/11 22:27:56  index IA : mots lus : 10000 / 26998 notes
+29/11 22:27:56  index IA : mots lus : 12500 / 26998 notes
+29/11 22:27:57  index IA : mots lus : 15000 / 26998 notes
+29/11 22:27:57  index IA : mots lus : 17500 / 26998 notes
+29/11 22:27:58  index IA : mots lus : 20000 / 26998 notes
