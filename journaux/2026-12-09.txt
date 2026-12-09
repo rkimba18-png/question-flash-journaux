@@ -1,0 +1,606 @@
+=== Question Flash — journal exporté le 09/12/2026 11:05 ===
+Appli 1.0.48 · AnkiDroid 2.25.3 · Android 17 (SDK 37) · Nothing A059
+Réglages : actif=false, intervalle=45 min, plage=8h-22h, paquet=Tous les paquets (-2), popup=false, verrou=true, ouvrirAnki=false, chrono=120s, rouvrirBouton=5min, son=Silencieux, réveil=true, pasDansAnki=true, enchaîner=true, bilans=Bilan du soir
+Autorisations : AnkiDroid=true, superposition=true, pleinÉcran=true, usage=true
+État : tâche programmée=false, pop-up=true, écran plein ouvert=false (visible=false), carte en attente=note 1795618578208 ord 0 (popup), Ne pas déranger=false, batterie sans restriction=true
+--- événements (du plus ancien au plus récent) ---
+07/12 19:17:13  délai de réouverture écoulé : endormi=true, réduite=true
+07/12 19:17:13  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+07/12 19:22:28  délai de réouverture écoulé : endormi=false, réduite=true
+07/12 19:22:28  carte rouverte depuis le bouton
+07/12 19:22:30  carte réduite en bouton, réouverture prévue dans 5 min
+07/12 19:23:40  écran éteint avec une carte en attente
+07/12 19:24:33  écran éteint avec une carte en attente
+07/12 19:24:36  écran éteint avec une carte en attente
+07/12 19:25:20  écran éteint avec une carte en attente
+07/12 19:26:39  écran éteint avec une carte en attente
+07/12 19:27:54  délai de réouverture écoulé : endormi=true, réduite=true
+07/12 19:27:54  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+07/12 19:28:27  écran éteint avec une carte en attente
+07/12 19:33:11  écran éteint avec une carte en attente
+07/12 19:33:39  écran éteint avec une carte en attente
+07/12 19:34:27  délai de réouverture écoulé : endormi=true, réduite=true
+07/12 19:34:27  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+07/12 19:37:04  écran éteint avec une carte en attente
+07/12 19:37:57  écran éteint avec une carte en attente
+07/12 19:40:13  délai de réouverture écoulé : endormi=true, réduite=true
+07/12 19:40:13  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+07/12 19:42:15  écran éteint avec une carte en attente
+07/12 19:43:23  écran éteint avec une carte en attente
+07/12 19:45:13  délai de réouverture écoulé : endormi=false, réduite=true
+07/12 19:45:13  carte rouverte depuis le bouton
+07/12 19:45:21  carte réduite en bouton, réouverture prévue dans 5 min
+07/12 19:46:28  écran éteint avec une carte en attente
+07/12 19:47:02  écran éteint avec une carte en attente
+07/12 19:49:05  écran éteint avec une carte en attente
+07/12 19:50:21  délai de réouverture écoulé : endormi=true, réduite=true
+07/12 19:50:21  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+07/12 19:55:21  délai de réouverture écoulé : endormi=true, réduite=true
+07/12 19:55:21  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+07/12 19:57:42  écran éteint avec une carte en attente
+07/12 19:58:57  écran éteint avec une carte en attente
+07/12 19:59:33  écran éteint avec une carte en attente
+07/12 20:00:29  délai de réouverture écoulé : endormi=true, réduite=true
+07/12 20:00:29  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+07/12 20:00:33  écran éteint avec une carte en attente
+07/12 20:01:43  écran éteint avec une carte en attente
+07/12 20:02:18  écran éteint avec une carte en attente
+07/12 20:04:15  écran éteint avec une carte en attente
+07/12 20:05:10  écran éteint avec une carte en attente
+07/12 20:05:51  délai de réouverture écoulé : endormi=true, réduite=true
+07/12 20:05:51  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+07/12 20:11:23  délai de réouverture écoulé : endormi=true, réduite=true
+07/12 20:11:23  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+07/12 20:13:00  écran éteint avec une carte en attente
+07/12 20:16:00  écran éteint avec une carte en attente
+07/12 20:17:59  écran éteint avec une carte en attente
+07/12 20:18:01  délai de réouverture écoulé : endormi=true, réduite=true
+07/12 20:18:01  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+07/12 20:19:31  écran éteint avec une carte en attente
+07/12 20:23:34  écran éteint avec une carte en attente
+07/12 20:23:50  délai de réouverture écoulé : endormi=true, réduite=true
+07/12 20:23:50  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+07/12 20:27:41  écran éteint avec une carte en attente
+07/12 20:29:00  délai de réouverture écoulé : endormi=true, réduite=true
+07/12 20:29:00  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+07/12 20:37:16  délai de réouverture écoulé : endormi=false, réduite=true
+07/12 20:37:16  carte rouverte depuis le bouton
+07/12 20:37:19  carte réduite en bouton, réouverture prévue dans 5 min
+07/12 20:37:34  écran éteint avec une carte en attente
+07/12 20:41:49  écran éteint avec une carte en attente
+07/12 20:42:19  délai de réouverture écoulé : endormi=false, réduite=true
+07/12 20:42:19  carte rouverte depuis le bouton
+07/12 20:42:43  écran éteint avec une carte en attente, retour programmé
+07/12 20:43:43  écran éteint avec une carte en attente
+07/12 20:46:44  écran éteint avec une carte en attente
+07/12 20:47:19  carte réduite en bouton, réouverture prévue dans 5 min
+07/12 20:47:36  écran éteint avec une carte en attente
+07/12 20:49:09  écran éteint avec une carte en attente
+07/12 20:56:04  délai de réouverture écoulé : endormi=true, réduite=true
+07/12 20:56:04  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+07/12 21:00:52  écran éteint avec une carte en attente
+07/12 21:02:02  délai de réouverture écoulé : endormi=true, réduite=true
+07/12 21:02:02  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+07/12 21:10:15  délai de réouverture écoulé : endormi=true, réduite=true
+07/12 21:10:15  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+07/12 21:19:00  délai de réouverture écoulé : endormi=true, réduite=true
+07/12 21:19:00  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+07/12 21:20:45  écran éteint avec une carte en attente
+07/12 21:24:27  délai de réouverture écoulé : endormi=false, réduite=true
+07/12 21:24:28  carte rouverte depuis le bouton
+07/12 21:25:00  « Je ne sais pas » après 15236 s « Patient comateux (fibrillation auriculaire so… » [note 1795566194569, ord 0, paquet 2024 – EVCP Cas 1 : coma, AVC du tronc basilaire et choc septique, ouvre 1792268438701]
+07/12 21:26:05  après la note, tête de file du paquet ouvert : note 1795247050682, ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨25⁩d, ⁨29⁩d]
+07/12 21:26:05  noté Correct en 15300 s « Patient comateux (fibrillation auriculaire so… » [note 1795566194569, ord 0, paquet 2024 – EVCP Cas 1 : coma, AVC du tronc basilaire et choc septique, ouvre 1792268438701] → Enregistré dans Anki ✓
+07/12 21:26:05  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795247050682 ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨25⁩d, ⁨29⁩d]
+07/12 21:26:05  enchaînement : question suivante « Tachycardie bien tolérée : comment l'analyse … » [note 1795247050682, ord 0, paquet Urgences – Tachycardie au bloc opératoire, ouvre 1792268438701]
+07/12 21:26:28  « Je ne sais pas » après 22 s « Tachycardie bien tolérée : comment l'analyse … » [note 1795247050682, ord 0, paquet Urgences – Tachycardie au bloc opératoire, ouvre 1792268438701]
+07/12 21:27:22  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+07/12 21:27:22  carte réduite en bouton, réouverture prévue dans 5 min
+07/12 21:30:51  écran éteint avec une carte en attente
+07/12 21:32:22  délai de réouverture écoulé : endormi=false, réduite=true
+07/12 21:32:22  carte rouverte depuis le bouton
+07/12 21:32:23  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+07/12 21:32:23  carte réduite en bouton, réouverture prévue dans 5 min
+07/12 21:33:22  écran éteint avec une carte en attente
+07/12 21:34:09  écran éteint avec une carte en attente
+07/12 21:34:50  écran éteint avec une carte en attente
+07/12 21:36:20  écran éteint avec une carte en attente
+07/12 21:37:36  délai de réouverture écoulé : endormi=false, réduite=true
+07/12 21:37:36  carte rouverte depuis le bouton
+07/12 21:37:40  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+07/12 21:37:40  carte réduite en bouton, réouverture prévue dans 5 min
+07/12 21:42:40  délai de réouverture écoulé : endormi=false, réduite=true
+07/12 21:42:40  carte rouverte depuis le bouton
+07/12 21:42:41  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+07/12 21:42:41  carte réduite en bouton, réouverture prévue dans 5 min
+07/12 21:46:22  écran éteint avec une carte en attente
+07/12 21:47:41  délai de réouverture écoulé : endormi=false, réduite=true
+07/12 21:47:41  carte rouverte depuis le bouton
+07/12 21:47:43  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+07/12 21:47:43  carte réduite en bouton, réouverture prévue dans 5 min
+07/12 21:52:43  délai de réouverture écoulé : endormi=false, réduite=true
+07/12 21:52:43  carte rouverte depuis le bouton
+07/12 21:52:45  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+07/12 21:52:45  carte réduite en bouton, réouverture prévue dans 5 min
+07/12 21:55:57  écran éteint avec une carte en attente
+07/12 21:57:56  délai de réouverture écoulé : endormi=true, réduite=true
+07/12 21:57:56  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+07/12 22:02:56  délai de réouverture écoulé : endormi=false, réduite=true
+07/12 22:02:56  carte rouverte depuis le bouton
+07/12 22:03:23  écran éteint avec une carte en attente, retour programmé
+07/12 22:06:35  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+07/12 22:06:35  carte réduite en bouton, réouverture prévue dans 5 min
+07/12 22:08:21  écran éteint avec une carte en attente
+07/12 22:13:45  délai de réouverture écoulé : endormi=true, réduite=true
+07/12 22:13:45  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+07/12 22:19:24  délai de réouverture écoulé : endormi=false, réduite=true
+07/12 22:19:24  carte rouverte depuis le bouton
+07/12 22:19:25  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+07/12 22:19:25  carte réduite en bouton, réouverture prévue dans 5 min
+07/12 22:24:25  délai de réouverture écoulé : endormi=false, réduite=true
+07/12 22:24:26  carte rouverte depuis le bouton
+07/12 22:24:27  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+07/12 22:24:27  carte réduite en bouton, réouverture prévue dans 5 min
+07/12 22:24:58  écran éteint avec une carte en attente
+07/12 22:29:21  index IA : Lecture des notes dans AnkiDroid…
+07/12 22:29:27  index IA : mots lus : 2500 / 27046 notes
+07/12 22:29:27  index IA : mots lus : 5000 / 27046 notes
+07/12 22:29:27  index IA : mots lus : 7500 / 27046 notes
+07/12 22:29:28  index IA : mots lus : 10000 / 27046 notes
+07/12 22:29:28  index IA : mots lus : 12500 / 27046 notes
+07/12 22:29:28  index IA : mots lus : 15000 / 27046 notes
+07/12 22:29:29  index IA : mots lus : 17500 / 27046 notes
+07/12 22:29:29  index IA : mots lus : 20000 / 27046 notes
+07/12 22:29:30  index IA : mots lus : 22500 / 27046 notes
+07/12 22:29:32  index IA : mots lus : 25000 / 27046 notes
+07/12 22:29:36  index IA : voisins calculés : 2500 / 27046 notes
+07/12 22:29:39  index IA : voisins calculés : 5000 / 27046 notes
+07/12 22:29:44  index IA : voisins calculés : 7500 / 27046 notes
+07/12 22:29:48  index IA : voisins calculés : 10000 / 27046 notes
+07/12 22:29:52  index IA : voisins calculés : 12500 / 27046 notes
+07/12 22:29:55  index IA : voisins calculés : 15000 / 27046 notes
+07/12 22:29:56  index IA : voisins calculés : 17500 / 27046 notes
+07/12 22:30:01  index IA : voisins calculés : 20000 / 27046 notes
+07/12 22:30:07  index IA : voisins calculés : 22500 / 27046 notes
+07/12 22:30:10  index IA : voisins calculés : 25000 / 27046 notes
+07/12 22:30:15  index IA : Index prêt : 27046 notes, 26322 avec des voisins, calculé en 54 s.
+07/12 22:30:22  modèle IA : Cartes lues par le modèle : 27046 (1 s).
+07/12 22:31:48  délai de réouverture écoulé : endormi=false, réduite=true
+07/12 22:31:48  carte rouverte depuis le bouton
+07/12 22:31:50  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+07/12 22:31:50  carte réduite en bouton, réouverture prévue dans 5 min
+07/12 22:36:50  délai de réouverture écoulé : endormi=false, réduite=true
+07/12 22:36:50  carte rouverte depuis le bouton
+07/12 22:36:51  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+07/12 22:36:51  carte réduite en bouton, réouverture prévue dans 5 min
+07/12 22:40:51  écran éteint avec une carte en attente
+07/12 22:42:00  délai de réouverture écoulé : endormi=true, réduite=true
+07/12 22:42:00  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+07/12 22:42:12  écran éteint avec une carte en attente
+07/12 22:47:16  délai de réouverture écoulé : endormi=false, réduite=true
+07/12 22:47:16  carte rouverte depuis le bouton
+07/12 22:47:18  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+07/12 22:47:18  carte réduite en bouton, réouverture prévue dans 5 min
+07/12 22:52:18  délai de réouverture écoulé : endormi=false, réduite=true
+07/12 22:52:18  carte rouverte depuis le bouton
+07/12 22:52:20  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+07/12 22:52:20  carte réduite en bouton, réouverture prévue dans 5 min
+07/12 22:57:20  délai de réouverture écoulé : endormi=false, réduite=true
+07/12 22:57:20  carte rouverte depuis le bouton
+07/12 22:57:22  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+07/12 22:57:22  carte réduite en bouton, réouverture prévue dans 5 min
+07/12 23:02:22  délai de réouverture écoulé : endormi=false, réduite=true
+07/12 23:02:23  carte rouverte depuis le bouton
+07/12 23:02:28  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+07/12 23:02:28  carte réduite en bouton, réouverture prévue dans 5 min
+07/12 23:04:37  écran éteint avec une carte en attente
+07/12 23:08:43  délai de réouverture écoulé : endormi=true, réduite=true
+07/12 23:08:43  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+07/12 23:15:59  délai de réouverture écoulé : endormi=false, réduite=true
+07/12 23:15:59  carte rouverte depuis le bouton
+07/12 23:16:18  écran éteint avec une carte en attente, retour programmé
+07/12 23:16:24  écran éteint avec une carte en attente
+07/12 23:21:18  délai de réouverture écoulé : endormi=true, réduite=false
+07/12 23:21:18  téléphone verrouillé : carte gardée à l'écran
+07/12 23:26:18  délai de réouverture écoulé : endormi=true, réduite=false
+07/12 23:26:18  téléphone verrouillé : carte gardée à l'écran
+07/12 23:31:18  délai de réouverture écoulé : endormi=true, réduite=false
+07/12 23:31:18  téléphone verrouillé : carte gardée à l'écran
+07/12 23:36:18  délai de réouverture écoulé : endormi=true, réduite=false
+07/12 23:36:18  téléphone verrouillé : carte gardée à l'écran
+07/12 23:41:18  délai de réouverture écoulé : endormi=true, réduite=false
+07/12 23:41:18  téléphone verrouillé : carte gardée à l'écran
+07/12 23:46:18  délai de réouverture écoulé : endormi=true, réduite=false
+07/12 23:46:18  téléphone verrouillé : carte gardée à l'écran
+07/12 23:51:18  délai de réouverture écoulé : endormi=true, réduite=false
+07/12 23:51:18  téléphone verrouillé : carte gardée à l'écran
+07/12 23:56:18  délai de réouverture écoulé : endormi=true, réduite=false
+07/12 23:56:18  téléphone verrouillé : carte gardée à l'écran
+08/12 00:01:18  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 00:01:18  téléphone verrouillé : carte gardée à l'écran
+08/12 00:06:18  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 00:06:18  téléphone verrouillé : carte gardée à l'écran
+08/12 00:11:18  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 00:11:18  téléphone verrouillé : carte gardée à l'écran
+08/12 00:16:18  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 00:16:18  téléphone verrouillé : carte gardée à l'écran
+08/12 00:21:18  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 00:21:18  téléphone verrouillé : carte gardée à l'écran
+08/12 00:26:18  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 00:26:18  téléphone verrouillé : carte gardée à l'écran
+08/12 00:31:18  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 00:31:18  téléphone verrouillé : carte gardée à l'écran
+08/12 00:36:18  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 00:36:18  téléphone verrouillé : carte gardée à l'écran
+08/12 00:41:18  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 00:41:18  téléphone verrouillé : carte gardée à l'écran
+08/12 00:46:18  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 00:46:18  téléphone verrouillé : carte gardée à l'écran
+08/12 00:51:18  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 00:51:18  téléphone verrouillé : carte gardée à l'écran
+08/12 00:56:18  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 00:56:18  téléphone verrouillé : carte gardée à l'écran
+08/12 01:01:18  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 01:01:18  téléphone verrouillé : carte gardée à l'écran
+08/12 01:06:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 01:06:19  téléphone verrouillé : carte gardée à l'écran
+08/12 01:11:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 01:11:19  téléphone verrouillé : carte gardée à l'écran
+08/12 01:16:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 01:16:19  téléphone verrouillé : carte gardée à l'écran
+08/12 01:21:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 01:21:19  téléphone verrouillé : carte gardée à l'écran
+08/12 01:26:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 01:26:19  téléphone verrouillé : carte gardée à l'écran
+08/12 01:31:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 01:31:19  téléphone verrouillé : carte gardée à l'écran
+08/12 01:36:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 01:36:19  téléphone verrouillé : carte gardée à l'écran
+08/12 01:41:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 01:41:19  téléphone verrouillé : carte gardée à l'écran
+08/12 01:46:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 01:46:19  téléphone verrouillé : carte gardée à l'écran
+08/12 01:51:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 01:51:19  téléphone verrouillé : carte gardée à l'écran
+08/12 01:56:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 01:56:19  téléphone verrouillé : carte gardée à l'écran
+08/12 02:01:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 02:01:19  téléphone verrouillé : carte gardée à l'écran
+08/12 02:06:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 02:06:19  téléphone verrouillé : carte gardée à l'écran
+08/12 02:11:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 02:11:19  téléphone verrouillé : carte gardée à l'écran
+08/12 02:16:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 02:16:19  téléphone verrouillé : carte gardée à l'écran
+08/12 02:21:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 02:21:19  téléphone verrouillé : carte gardée à l'écran
+08/12 02:26:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 02:26:19  téléphone verrouillé : carte gardée à l'écran
+08/12 02:31:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 02:31:19  téléphone verrouillé : carte gardée à l'écran
+08/12 02:36:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 02:36:19  téléphone verrouillé : carte gardée à l'écran
+08/12 02:41:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 02:41:19  téléphone verrouillé : carte gardée à l'écran
+08/12 02:46:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 02:46:19  téléphone verrouillé : carte gardée à l'écran
+08/12 02:51:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 02:51:19  téléphone verrouillé : carte gardée à l'écran
+08/12 02:56:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 02:56:19  téléphone verrouillé : carte gardée à l'écran
+08/12 03:01:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 03:01:19  téléphone verrouillé : carte gardée à l'écran
+08/12 03:06:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 03:06:19  téléphone verrouillé : carte gardée à l'écran
+08/12 03:11:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 03:11:19  téléphone verrouillé : carte gardée à l'écran
+08/12 03:16:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 03:16:19  téléphone verrouillé : carte gardée à l'écran
+08/12 03:21:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 03:21:19  téléphone verrouillé : carte gardée à l'écran
+08/12 03:26:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 03:26:19  téléphone verrouillé : carte gardée à l'écran
+08/12 03:31:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 03:31:19  téléphone verrouillé : carte gardée à l'écran
+08/12 03:36:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 03:36:19  téléphone verrouillé : carte gardée à l'écran
+08/12 03:41:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 03:41:19  téléphone verrouillé : carte gardée à l'écran
+08/12 03:46:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 03:46:19  téléphone verrouillé : carte gardée à l'écran
+08/12 03:51:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 03:51:19  téléphone verrouillé : carte gardée à l'écran
+08/12 03:56:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 03:56:19  téléphone verrouillé : carte gardée à l'écran
+08/12 04:01:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 04:01:19  téléphone verrouillé : carte gardée à l'écran
+08/12 04:06:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 04:06:19  téléphone verrouillé : carte gardée à l'écran
+08/12 04:11:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 04:11:19  téléphone verrouillé : carte gardée à l'écran
+08/12 04:15:27  écran éteint avec une carte en attente
+08/12 04:16:19  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 04:16:19  téléphone verrouillé : carte gardée à l'écran
+08/12 04:16:28  écran éteint avec une carte en attente
+08/12 04:16:42  écran éteint avec une carte en attente
+08/12 04:18:38  écran éteint avec une carte en attente
+08/12 04:19:32  écran éteint avec une carte en attente
+08/12 04:20:14  écran éteint avec une carte en attente
+08/12 04:21:37  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 04:21:37  téléphone verrouillé : carte gardée à l'écran
+08/12 04:26:37  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 04:26:37  téléphone verrouillé : carte gardée à l'écran
+08/12 04:31:37  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 04:31:37  téléphone verrouillé : carte gardée à l'écran
+08/12 04:36:37  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 04:36:37  téléphone verrouillé : carte gardée à l'écran
+08/12 04:41:37  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 04:41:37  téléphone verrouillé : carte gardée à l'écran
+08/12 04:46:37  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 04:46:37  téléphone verrouillé : carte gardée à l'écran
+08/12 04:51:37  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 04:51:37  téléphone verrouillé : carte gardée à l'écran
+08/12 04:56:37  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 04:56:37  téléphone verrouillé : carte gardée à l'écran
+08/12 05:01:37  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 05:01:37  téléphone verrouillé : carte gardée à l'écran
+08/12 05:06:37  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 05:06:37  téléphone verrouillé : carte gardée à l'écran
+08/12 05:11:37  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 05:11:37  téléphone verrouillé : carte gardée à l'écran
+08/12 05:16:37  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 05:16:37  téléphone verrouillé : carte gardée à l'écran
+08/12 05:21:37  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 05:21:37  téléphone verrouillé : carte gardée à l'écran
+08/12 05:26:37  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 05:26:37  téléphone verrouillé : carte gardée à l'écran
+08/12 05:31:37  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 05:31:37  téléphone verrouillé : carte gardée à l'écran
+08/12 05:36:37  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 05:36:37  téléphone verrouillé : carte gardée à l'écran
+08/12 05:41:37  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 05:41:37  téléphone verrouillé : carte gardée à l'écran
+08/12 05:46:37  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 05:46:37  téléphone verrouillé : carte gardée à l'écran
+08/12 05:51:37  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 05:51:37  téléphone verrouillé : carte gardée à l'écran
+08/12 05:56:38  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 05:56:38  téléphone verrouillé : carte gardée à l'écran
+08/12 06:01:38  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 06:01:38  téléphone verrouillé : carte gardée à l'écran
+08/12 06:06:38  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 06:06:38  téléphone verrouillé : carte gardée à l'écran
+08/12 06:11:38  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 06:11:38  téléphone verrouillé : carte gardée à l'écran
+08/12 06:16:38  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 06:16:38  téléphone verrouillé : carte gardée à l'écran
+08/12 06:21:38  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 06:21:38  téléphone verrouillé : carte gardée à l'écran
+08/12 06:26:38  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 06:26:38  téléphone verrouillé : carte gardée à l'écran
+08/12 06:31:38  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 06:31:38  téléphone verrouillé : carte gardée à l'écran
+08/12 06:36:38  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 06:36:38  téléphone verrouillé : carte gardée à l'écran
+08/12 06:41:38  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 06:41:38  téléphone verrouillé : carte gardée à l'écran
+08/12 06:46:38  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 06:46:38  téléphone verrouillé : carte gardée à l'écran
+08/12 06:47:48  écran éteint avec une carte en attente
+08/12 06:51:38  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 06:51:38  téléphone verrouillé : carte gardée à l'écran
+08/12 06:56:38  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 06:56:38  téléphone verrouillé : carte gardée à l'écran
+08/12 07:01:38  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 07:01:38  téléphone verrouillé : carte gardée à l'écran
+08/12 07:06:38  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 07:06:38  téléphone verrouillé : carte gardée à l'écran
+08/12 07:09:19  écran éteint avec une carte en attente
+08/12 07:11:38  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 07:11:38  téléphone verrouillé : carte gardée à l'écran
+08/12 07:16:38  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 07:16:38  téléphone verrouillé : carte gardée à l'écran
+08/12 07:21:38  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 07:21:38  téléphone verrouillé : carte gardée à l'écran
+08/12 07:26:38  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 07:26:38  téléphone verrouillé : carte gardée à l'écran
+08/12 07:31:38  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 07:31:38  téléphone verrouillé : carte gardée à l'écran
+08/12 07:34:27  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+08/12 07:34:27  carte réduite en bouton, réouverture prévue dans 5 min
+08/12 07:35:18  écran éteint avec une carte en attente
+08/12 07:39:27  délai de réouverture écoulé : endormi=true, réduite=true
+08/12 07:39:27  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+08/12 07:39:58  écran éteint avec une carte en attente
+08/12 07:43:09  écran éteint avec une carte en attente
+08/12 07:44:27  délai de réouverture écoulé : endormi=false, réduite=true
+08/12 07:44:27  carte rouverte depuis le bouton
+08/12 07:44:30  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+08/12 07:44:30  carte réduite en bouton, réouverture prévue dans 5 min
+08/12 07:44:47  écran éteint avec une carte en attente
+08/12 07:46:54  écran éteint avec une carte en attente
+08/12 07:48:27  écran éteint avec une carte en attente
+08/12 07:49:30  délai de réouverture écoulé : endormi=true, réduite=true
+08/12 07:49:30  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+08/12 07:54:30  délai de réouverture écoulé : endormi=true, réduite=true
+08/12 07:54:30  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+08/12 07:59:30  délai de réouverture écoulé : endormi=true, réduite=true
+08/12 07:59:30  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+08/12 08:01:36  écran éteint avec une carte en attente
+08/12 08:03:05  écran éteint avec une carte en attente
+08/12 08:03:05  écran éteint avec une carte en attente
+08/12 08:03:06  écran éteint avec une carte en attente
+08/12 08:03:20  écran éteint avec une carte en attente
+08/12 08:04:34  délai de réouverture écoulé : endormi=true, réduite=true
+08/12 08:04:34  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+08/12 08:06:05  écran éteint avec une carte en attente
+08/12 08:08:30  écran éteint avec une carte en attente
+08/12 08:09:45  délai de réouverture écoulé : endormi=true, réduite=true
+08/12 08:09:45  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+08/12 08:10:19  écran éteint avec une carte en attente
+08/12 08:10:29  écran éteint avec une carte en attente
+08/12 08:14:46  délai de réouverture écoulé : endormi=false, réduite=true
+08/12 08:14:46  carte rouverte depuis le bouton
+08/12 08:14:47  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+08/12 08:14:47  carte réduite en bouton, réouverture prévue dans 5 min
+08/12 08:15:54  écran éteint avec une carte en attente
+08/12 08:17:02  écran éteint avec une carte en attente
+08/12 08:18:10  écran éteint avec une carte en attente
+08/12 08:18:52  écran éteint avec une carte en attente
+08/12 08:19:24  écran éteint avec une carte en attente
+08/12 08:19:47  délai de réouverture écoulé : endormi=true, réduite=true
+08/12 08:19:47  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+08/12 08:21:52  écran éteint avec une carte en attente
+08/12 08:22:33  écran éteint avec une carte en attente
+08/12 08:23:05  écran éteint avec une carte en attente
+08/12 08:23:20  écran éteint avec une carte en attente
+08/12 08:24:02  écran éteint avec une carte en attente
+08/12 08:24:29  écran éteint avec une carte en attente
+08/12 08:25:04  délai de réouverture écoulé : endormi=true, réduite=true
+08/12 08:25:04  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+08/12 08:30:04  délai de réouverture écoulé : endormi=true, réduite=true
+08/12 08:30:04  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+08/12 08:31:56  écran éteint avec une carte en attente
+08/12 08:33:59  écran éteint avec une carte en attente
+08/12 08:34:10  écran éteint avec une carte en attente
+08/12 08:35:05  délai de réouverture écoulé : endormi=true, réduite=true
+08/12 08:35:05  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+08/12 08:35:52  écran éteint avec une carte en attente
+08/12 08:40:05  délai de réouverture écoulé : endormi=true, réduite=true
+08/12 08:40:05  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+08/12 08:48:52  délai de réouverture écoulé : endormi=true, réduite=true
+08/12 08:48:52  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+08/12 08:57:37  délai de réouverture écoulé : endormi=true, réduite=true
+08/12 08:57:37  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+08/12 08:58:47  écran éteint avec une carte en attente
+08/12 09:01:17  écran éteint avec une carte en attente
+08/12 09:03:25  délai de réouverture écoulé : endormi=false, réduite=true
+08/12 09:03:25  carte rouverte depuis le bouton
+08/12 09:03:27  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+08/12 09:03:27  carte réduite en bouton, réouverture prévue dans 5 min
+08/12 09:08:27  délai de réouverture écoulé : endormi=false, réduite=true
+08/12 09:08:27  carte rouverte depuis le bouton
+08/12 09:08:28  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+08/12 09:08:28  carte réduite en bouton, réouverture prévue dans 5 min
+08/12 09:13:28  délai de réouverture écoulé : endormi=false, réduite=true
+08/12 09:13:28  carte rouverte depuis le bouton
+08/12 09:13:30  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+08/12 09:13:30  carte réduite en bouton, réouverture prévue dans 5 min
+08/12 09:18:30  délai de réouverture écoulé : endormi=false, réduite=true
+08/12 09:18:30  carte rouverte depuis le bouton
+08/12 09:18:31  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+08/12 09:18:31  carte réduite en bouton, réouverture prévue dans 5 min
+08/12 09:23:32  délai de réouverture écoulé : endormi=false, réduite=true
+08/12 09:23:32  carte rouverte depuis le bouton
+08/12 09:30:42  écran éteint avec une carte en attente, retour programmé
+08/12 09:39:27  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 09:39:27  téléphone verrouillé : carte gardée à l'écran
+08/12 09:43:44  écran éteint avec une carte en attente
+08/12 09:44:59  délai de réouverture écoulé : endormi=true, réduite=false
+08/12 09:44:59  téléphone verrouillé : carte gardée à l'écran
+08/12 09:45:45  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+08/12 09:45:45  carte réduite en bouton, réouverture prévue dans 5 min
+08/12 09:46:47  écran éteint avec une carte en attente
+08/12 09:54:19  écran éteint avec une carte en attente
+08/12 09:54:30  délai de réouverture écoulé : endormi=true, réduite=true
+08/12 09:54:30  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+08/12 09:55:37  écran éteint avec une carte en attente
+08/12 09:56:19  écran éteint avec une carte en attente
+08/12 09:56:45  écran éteint avec une carte en attente
+08/12 09:57:19  écran éteint avec une carte en attente
+08/12 09:58:52  écran éteint avec une carte en attente
+08/12 09:59:32  délai de réouverture écoulé : endormi=false, réduite=true
+08/12 09:59:32  carte rouverte depuis le bouton
+08/12 09:59:34  écran éteint avec une carte en attente, retour programmé
+08/12 09:59:46  écran éteint avec une carte en attente
+08/12 10:00:01  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+08/12 10:00:01  carte réduite en bouton, réouverture prévue dans 5 min
+08/12 10:00:21  écran éteint avec une carte en attente
+08/12 10:00:50  écran éteint avec une carte en attente
+08/12 10:01:11  écran éteint avec une carte en attente
+08/12 10:01:31  écran éteint avec une carte en attente
+08/12 10:03:20  écran éteint avec une carte en attente
+08/12 10:03:46  écran éteint avec une carte en attente
+08/12 10:04:25  écran éteint avec une carte en attente
+08/12 10:05:01  délai de réouverture écoulé : endormi=false, réduite=true
+08/12 10:05:02  carte rouverte depuis le bouton
+08/12 10:05:06  appui sur la carte → AnkiDroid, sans note « Tachycardie bien tolérée : comment l'analyse … » [note 1795247050682, ord 0, paquet Urgences – Tachycardie au bloc opératoire, ouvre 1792268438701]
+08/12 10:05:06  ouverture d'AnkiDroid sur le paquet 1792268438701
+08/12 10:05:06  pop-up retiré
+08/12 10:05:06  contrôle avant AnkiDroid, note 1795247050682 ord 0 : AUTRE carte en tête de file (tête : note 1795584181331, ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨21⁩d, ⁨24⁩d])
+08/12 10:05:06  service de premier plan arrêté
+08/12 10:33:44  tirage : paquet 1792268438701 (choix tous), tête de file note 1795584181331 ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨21⁩d, ⁨24⁩d]
+08/12 15:11:10  widget ajouté : mode d'affichage « pop-up et widget »
+08/12 22:28:13  index IA : Lecture des notes dans AnkiDroid…
+08/12 22:28:20  index IA : mots lus : 2500 / 27046 notes
+08/12 22:28:21  index IA : mots lus : 5000 / 27046 notes
+08/12 22:28:22  index IA : mots lus : 7500 / 27046 notes
+08/12 22:28:23  index IA : mots lus : 10000 / 27046 notes
+08/12 22:28:24  index IA : mots lus : 12500 / 27046 notes
+08/12 22:28:25  index IA : mots lus : 15000 / 27046 notes
+08/12 22:28:25  index IA : mots lus : 17500 / 27046 notes
+08/12 22:28:27  index IA : mots lus : 20000 / 27046 notes
+08/12 22:28:29  index IA : mots lus : 22500 / 27046 notes
+08/12 22:28:33  index IA : mots lus : 25000 / 27046 notes
+08/12 22:28:49  index IA : voisins calculés : 2500 / 27046 notes
+08/12 22:29:04  index IA : voisins calculés : 5000 / 27046 notes
+08/12 22:29:20  index IA : voisins calculés : 7500 / 27046 notes
+08/12 22:29:34  index IA : voisins calculés : 10000 / 27046 notes
+08/12 22:29:52  index IA : voisins calculés : 12500 / 27046 notes
+08/12 22:30:06  index IA : voisins calculés : 15000 / 27046 notes
+08/12 22:30:14  index IA : voisins calculés : 17500 / 27046 notes
+08/12 22:30:32  index IA : voisins calculés : 20000 / 27046 notes
+08/12 22:30:54  index IA : voisins calculés : 22500 / 27046 notes
+08/12 22:31:07  index IA : voisins calculés : 25000 / 27046 notes
+08/12 22:31:28  index IA : Index prêt : 27046 notes, 26322 avec des voisins, calculé en 195 s.
+08/12 22:31:54  modèle IA : Cartes lues par le modèle : 27046 (9 s).
+09/12 04:26:02  tirage : paquet 1792268438701 (choix tous), tête de file note 1795584181729 ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨24⁩d, ⁨27⁩d]
+09/12 07:03:35  AnkiDroid pas encore prêt (widget, essai 1/4) : Collection accessed before AnkiDroidApp was initialized
+09/12 10:47:53  widget : ANSWER « Quelles sont les règles d'équilibration volém… » [note 1795584181729, ord 0, paquet Obstétrique – Prise en charge d'une forme sévère de prééclampsie, ouvre 1792268438701]
+09/12 10:47:53  pop-up affiché « Quelles sont les règles d'équilibration volém… » [note 1795584181729, ord 0, paquet Obstétrique – Prise en charge d'une forme sévère de prééclampsie, ouvre 1792268438701]
+09/12 10:48:03  écran éteint avec une carte en attente, retour programmé
+09/12 10:48:56  écran éteint avec une carte en attente
+09/12 10:51:38  « Je ne sais pas » après 224 s « Quelles sont les règles d'équilibration volém… » [note 1795584181729, ord 0, paquet Obstétrique – Prise en charge d'une forme sévère de prééclampsie, ouvre 1792268438701]
+09/12 10:51:38  règles de lecture appliquées (version 1, 0 groupes)
+09/12 10:53:03  délai de réouverture écoulé : endormi=false, réduite=false
+09/12 10:53:06  après la note, tête de file du paquet ouvert : note 1794489954799, ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨25⁩d, ⁨29⁩d]
+09/12 10:53:06  noté Difficile en 313 s « Quelles sont les règles d'équilibration volém… » [note 1795584181729, ord 0, paquet Obstétrique – Prise en charge d'une forme sévère de prééclampsie, ouvre 1792268438701] → Enregistré dans Anki ✓
+09/12 10:53:06  tirage : paquet 1792268438701 (choix fixe), tête de file note 1794489954799 ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨25⁩d, ⁨29⁩d]
+09/12 10:53:07  enchaînement : question suivante « Quelle antibioprophylaxie avant la pose d'un … » [note 1794489954799, ord 0, paquet 2024 – Antibioprophylaxie, ouvre 1792268438701]
+09/12 10:53:34  réponse affichée après 27 s « Quelle antibioprophylaxie avant la pose d'un … » [note 1794489954799, ord 0, paquet 2024 – Antibioprophylaxie, ouvre 1792268438701]
+09/12 10:53:34  réponse tapée jugée FAUX « Quelle antibioprophylaxie avant la pose d'un … » [note 1794489954799, ord 0, paquet 2024 – Antibioprophylaxie, ouvre 1792268438701]
+09/12 10:53:46  après la note, tête de file du paquet ouvert : note 1795638174353, ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨25⁩d, ⁨29⁩d]
+09/12 10:53:46  noté Difficile en 38 s « Quelle antibioprophylaxie avant la pose d'un … » [note 1794489954799, ord 0, paquet 2024 – Antibioprophylaxie, ouvre 1792268438701] → Enregistré dans Anki ✓
+09/12 10:53:47  excursion : aucune voisine due pour « Quelle antibioprophylaxie avant la pose d'un … » [note 1794489954799, ord 0, paquet 2024 – Antibioprophylaxie, ouvre 1792268438701]
+09/12 10:53:47  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795638174353 ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨25⁩d, ⁨29⁩d]
+09/12 10:53:47  enchaînement : question suivante « Chez un traumatisé grave en préhospitalier, q… » [note 1795638174353, ord 0, paquet 2006 – Monitorage du traumatisé grave en préhospitalier, ouvre 1792268438701]
+09/12 10:53:48  écran éteint avec une carte en attente, retour programmé
+09/12 10:56:08  écran éteint avec une carte en attente
+09/12 10:56:14  écran éteint avec une carte en attente
+09/12 10:56:42  réponse affichée après 175 s « Chez un traumatisé grave en préhospitalier, q… » [note 1795638174353, ord 0, paquet 2006 – Monitorage du traumatisé grave en préhospitalier, ouvre 1792268438701]
+09/12 10:56:42  réponse tapée jugée SENS « Chez un traumatisé grave en préhospitalier, q… » [note 1795638174353, ord 0, paquet 2006 – Monitorage du traumatisé grave en préhospitalier, ouvre 1792268438701]
+09/12 10:56:49  après la note, tête de file du paquet ouvert : note 1794158587577, ord 0, délais [⁨10⁩m, ⁨3.3⁩mo, ⁨4.6⁩mo, ⁨7.2⁩mo]
+09/12 10:56:49  noté Facile en 181 s « Chez un traumatisé grave en préhospitalier, q… » [note 1795638174353, ord 0, paquet 2006 – Monitorage du traumatisé grave en préhospitalier, ouvre 1792268438701] → Enregistré dans Anki ✓
+09/12 10:56:49  tirage : paquet 1792268438701 (choix fixe), tête de file note 1794158587577 ord 0, délais [⁨10⁩m, ⁨3.3⁩mo, ⁨4.6⁩mo, ⁨7.2⁩mo]
+09/12 10:56:49  enchaînement : question suivante « Quelle échelle d'autoévaluation de la douleur… » [note 1794158587577, ord 0, paquet 2016 – Douleur postopératoire, ouvre 1792268438701]
+09/12 10:56:56  « Je ne sais pas » après 6 s « Quelle échelle d'autoévaluation de la douleur… » [note 1794158587577, ord 0, paquet 2016 – Douleur postopératoire, ouvre 1792268438701]
+09/12 10:57:03  après la note, tête de file du paquet ouvert : note 1795618578208, ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨24⁩d, ⁨27⁩d]
+09/12 10:57:03  noté À revoir en 13 s « Quelle échelle d'autoévaluation de la douleur… » [note 1794158587577, ord 0, paquet 2016 – Douleur postopératoire, ouvre 1792268438701] → Enregistré dans Anki ✓
+09/12 10:57:04  excursion : aucune voisine due pour « Quelle échelle d'autoévaluation de la douleur… » [note 1794158587577, ord 0, paquet 2016 – Douleur postopératoire, ouvre 1792268438701]
+09/12 10:57:04  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795618578208 ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨24⁩d, ⁨27⁩d]
+09/12 10:57:04  enchaînement : question suivante « Quel traitement faut-il toujours associer aux… » [note 1795618578208, ord 0, paquet 2013 – ALR et douleur chronique, ouvre 1792268438701]
+09/12 10:57:12  « Je ne sais pas » après 7 s « Quel traitement faut-il toujours associer aux… » [note 1795618578208, ord 0, paquet 2013 – ALR et douleur chronique, ouvre 1792268438701]
+09/12 10:57:18  écran éteint avec une carte en attente
+09/12 10:58:48  délai de réouverture écoulé : endormi=true, réduite=false
+09/12 10:58:48  téléphone verrouillé : carte gardée à l'écran
+09/12 11:00:08  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+09/12 11:00:08  carte réduite en bouton, réouverture prévue dans 5 min
+09/12 11:00:29  écran éteint avec une carte en attente
+09/12 11:01:51  écran éteint avec une carte en attente
+09/12 11:02:37  écran éteint avec une carte en attente
+09/12 11:03:51  écran éteint avec une carte en attente
+09/12 11:05:08  délai de réouverture écoulé : endormi=true, réduite=true
+09/12 11:05:08  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+09/12 11:05:24  carte rouverte depuis le bouton
+09/12 11:05:29  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+09/12 11:05:29  carte réduite en bouton, réouverture prévue dans 5 min
