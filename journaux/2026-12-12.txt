@@ -1,0 +1,606 @@
+=== Question Flash — journal exporté le 12/12/2026 03:57 ===
+Appli 1.0.53 · AnkiDroid 2.25.3 · Android 17 (SDK 37) · Nothing A059
+Réglages : actif=false, intervalle=45 min, plage=8h-22h, paquet=Tous les paquets (-2), popup=false, verrou=true, ouvrirAnki=false, chrono=120s, rouvrirBouton=5min, son=Silencieux, réveil=true, pasDansAnki=true, enchaîner=true, bilans=Bilan du soir
+Autorisations : AnkiDroid=true, superposition=true, pleinÉcran=true, usage=true
+État : tâche programmée=false, pop-up=false, écran plein ouvert=false (visible=false), carte en attente=note 1794469039998 ord 0 (widget), Ne pas déranger=false, batterie sans restriction=true
+--- événements (du plus ancien au plus récent) ---
+11/12 10:25:25  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 10:25:25  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 10:25:47  écran éteint avec une carte en attente
+11/12 10:25:58  écran éteint avec une carte en attente
+11/12 10:26:10  écran éteint avec une carte en attente
+11/12 10:29:22  écran éteint avec une carte en attente
+11/12 10:29:24  écran éteint avec une carte en attente
+11/12 10:30:35  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 10:30:35  carte rouverte depuis le bouton
+11/12 10:30:38  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+11/12 10:30:38  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 10:32:54  carte rouverte depuis le bouton
+11/12 10:32:57  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+11/12 10:32:57  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 10:33:23  écran éteint avec une carte en attente
+11/12 10:34:13  écran éteint avec une carte en attente
+11/12 10:34:54  écran éteint avec une carte en attente
+11/12 10:35:33  écran éteint avec une carte en attente
+11/12 10:35:57  écran éteint avec une carte en attente
+11/12 10:37:46  écran éteint avec une carte en attente
+11/12 10:37:57  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 10:37:57  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 10:38:07  écran éteint avec une carte en attente
+11/12 10:38:53  écran éteint avec une carte en attente
+11/12 10:40:51  écran éteint avec une carte en attente
+11/12 10:41:12  écran éteint avec une carte en attente
+11/12 10:42:57  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 10:42:57  carte rouverte depuis le bouton
+11/12 10:42:59  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+11/12 10:42:59  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 10:47:59  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 10:47:59  carte rouverte depuis le bouton
+11/12 10:48:00  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+11/12 10:48:00  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 10:51:11  écran éteint avec une carte en attente
+11/12 10:53:11  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 10:53:11  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 11:01:17  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 11:01:17  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 11:03:01  écran éteint avec une carte en attente
+11/12 11:03:54  écran éteint avec une carte en attente
+11/12 11:08:37  écran éteint avec une carte en attente
+11/12 11:08:38  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 11:08:38  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 11:12:02  écran éteint avec une carte en attente
+11/12 11:12:51  écran éteint avec une carte en attente
+11/12 11:13:42  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 11:13:42  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 11:14:49  écran éteint avec une carte en attente
+11/12 11:17:10  écran éteint avec une carte en attente
+11/12 11:18:32  écran éteint avec une carte en attente
+11/12 11:18:42  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 11:18:42  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 11:21:02  écran éteint avec une carte en attente
+11/12 11:23:42  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 11:23:42  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 11:24:42  écran éteint avec une carte en attente
+11/12 11:24:49  écran éteint avec une carte en attente
+11/12 11:24:57  écran éteint avec une carte en attente
+11/12 11:28:57  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 11:28:57  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 11:30:11  écran éteint avec une carte en attente
+11/12 11:31:47  écran éteint avec une carte en attente
+11/12 11:31:55  écran éteint avec une carte en attente
+11/12 11:33:57  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 11:33:57  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 11:38:06  écran éteint avec une carte en attente
+11/12 11:39:24  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 11:39:24  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 11:45:41  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 11:45:41  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 11:46:42  appui sur la notification « Question en attente »
+11/12 11:46:42  carte rouverte depuis le bouton
+11/12 11:46:43  appui sur la notification « Question en attente »
+11/12 11:46:49  après la note, tête de file du paquet ouvert : note 1795565078563, ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨23⁩d, ⁨1.1⁩mo]
+11/12 11:46:49  noté Difficile en 9314 s « Quelle est la posologie adulte, pédiatrique e… » [note 1795567816676, ord 0, paquet Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux, ouvre 1792268438701] → Enregistré dans Anki ✓
+11/12 11:46:49  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795565078563 ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨23⁩d, ⁨1.1⁩mo]
+11/12 11:46:49  enchaînement : question suivante « Comment conduire l'anesthésie générale d'un p… » [note 1795565078563, ord 0, paquet Terrain – Myasthénie, ouvre 1792268438701]
+11/12 11:46:51  écran éteint avec une carte en attente, retour programmé
+11/12 11:47:10  écran éteint avec une carte en attente
+11/12 11:49:05  écran éteint avec une carte en attente
+11/12 11:49:50  écran éteint avec une carte en attente
+11/12 11:50:00  écran éteint avec une carte en attente
+11/12 11:50:03  écran éteint avec une carte en attente
+11/12 11:50:04  écran éteint avec une carte en attente
+11/12 11:50:14  écran éteint avec une carte en attente
+11/12 11:51:53  écran éteint avec une carte en attente
+11/12 11:52:07  délai de réouverture écoulé : endormi=false, réduite=false
+11/12 11:52:08  écran éteint avec une carte en attente, retour programmé
+11/12 11:53:03  écran éteint avec une carte en attente
+11/12 11:53:11  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 11:53:59  écran éteint avec une carte en attente
+11/12 11:54:13  écran éteint avec une carte en attente
+11/12 11:55:31  écran éteint avec une carte en attente
+11/12 11:56:22  écran éteint avec une carte en attente
+11/12 11:58:02  écran éteint avec une carte en attente
+11/12 11:58:13  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 11:58:13  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 11:59:27  écran éteint avec une carte en attente
+11/12 11:59:39  écran éteint avec une carte en attente
+11/12 12:01:03  écran éteint avec une carte en attente
+11/12 12:03:13  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 12:03:13  carte rouverte depuis le bouton
+11/12 12:03:14  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 12:05:54  écran éteint avec une carte en attente
+11/12 12:06:01  écran éteint avec une carte en attente
+11/12 12:06:37  écran éteint avec une carte en attente
+11/12 12:07:26  écran éteint avec une carte en attente
+11/12 12:08:14  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 12:08:14  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 12:09:55  écran éteint avec une carte en attente
+11/12 12:09:56  écran éteint avec une carte en attente
+11/12 12:10:47  écran éteint avec une carte en attente
+11/12 12:13:14  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 12:13:14  carte rouverte depuis le bouton
+11/12 12:13:15  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 12:13:23  écran éteint avec une carte en attente
+11/12 12:15:05  écran éteint avec une carte en attente
+11/12 12:18:30  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 12:18:31  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 12:23:31  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 12:23:31  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 12:28:31  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 12:28:31  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 12:33:39  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 12:33:39  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 12:38:46  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 12:38:46  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 12:43:46  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 12:43:46  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 12:48:46  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 12:48:46  carte rouverte depuis le bouton
+11/12 12:49:52  écran éteint avec une carte en attente, retour programmé
+11/12 12:49:56  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 12:50:58  écran éteint avec une carte en attente
+11/12 12:51:55  écran éteint avec une carte en attente
+11/12 12:53:38  écran éteint avec une carte en attente
+11/12 12:54:56  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 12:54:56  carte rouverte depuis le bouton
+11/12 12:55:00  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 13:00:00  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 13:00:00  carte rouverte depuis le bouton
+11/12 13:00:48  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 13:05:48  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 13:05:48  carte rouverte depuis le bouton
+11/12 13:05:50  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 13:10:50  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 13:10:50  carte rouverte depuis le bouton
+11/12 13:11:16  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 13:16:16  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 13:16:16  carte rouverte depuis le bouton
+11/12 13:16:18  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 13:21:18  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 13:21:18  carte rouverte depuis le bouton
+11/12 13:21:20  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 13:26:20  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 13:26:20  carte rouverte depuis le bouton
+11/12 13:26:23  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 13:31:23  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 13:31:23  carte rouverte depuis le bouton
+11/12 13:32:39  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 13:37:39  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 13:37:40  carte rouverte depuis le bouton
+11/12 13:37:41  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 13:42:41  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 13:42:41  carte rouverte depuis le bouton
+11/12 13:43:02  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 13:48:03  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 13:48:03  carte rouverte depuis le bouton
+11/12 13:48:10  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 13:53:10  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 13:53:10  carte rouverte depuis le bouton
+11/12 13:54:08  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 13:59:08  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 13:59:08  carte rouverte depuis le bouton
+11/12 13:59:21  réponse affichée après 7951 s « Comment conduire l'anesthésie générale d'un p… » [note 1795565078563, ord 0, paquet Terrain – Myasthénie, ouvre 1792268438701]
+11/12 13:59:21  réponse tapée jugée EXACT « Comment conduire l'anesthésie générale d'un p… » [note 1795565078563, ord 0, paquet Terrain – Myasthénie, ouvre 1792268438701]
+11/12 13:59:23  après la note, tête de file du paquet ouvert : note 1794469039998, ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨11⁩d, ⁨18⁩d]
+11/12 13:59:23  noté Correct en 7953 s « Comment conduire l'anesthésie générale d'un p… » [note 1795565078563, ord 0, paquet Terrain – Myasthénie, ouvre 1792268438701] → Enregistré dans Anki ✓
+11/12 13:59:23  message d'attention (lecture_carte) : lecture_carte-06
+11/12 13:59:23  tirage : paquet 1792268438701 (choix fixe), tête de file note 1794469039998 ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨11⁩d, ⁨18⁩d]
+11/12 13:59:23  enchaînement : question suivante « Dans une suspicion forte de méningite bactéri… » [note 1794469039998, ord 0, paquet Méningites et méningocoque, ouvre 1792268438701]
+11/12 13:59:23  message bloquant affiché (15 s) : lecture_carte-06
+11/12 13:59:41  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 14:04:41  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 14:04:41  carte rouverte depuis le bouton
+11/12 14:04:43  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 14:09:43  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 14:09:43  carte rouverte depuis le bouton
+11/12 14:09:44  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 14:14:44  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 14:14:44  carte rouverte depuis le bouton
+11/12 14:14:46  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 14:19:46  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 14:19:46  carte rouverte depuis le bouton
+11/12 15:14:33  écran éteint avec une carte en attente, retour programmé
+11/12 15:19:33  délai de réouverture écoulé : endormi=true, réduite=false
+11/12 15:19:33  téléphone verrouillé : carte gardée à l'écran
+11/12 15:24:33  délai de réouverture écoulé : endormi=true, réduite=false
+11/12 15:24:33  téléphone verrouillé : carte gardée à l'écran
+11/12 15:29:33  délai de réouverture écoulé : endormi=true, réduite=false
+11/12 15:29:33  téléphone verrouillé : carte gardée à l'écran
+11/12 15:34:33  délai de réouverture écoulé : endormi=true, réduite=false
+11/12 15:34:33  téléphone verrouillé : carte gardée à l'écran
+11/12 15:39:33  délai de réouverture écoulé : endormi=true, réduite=false
+11/12 15:39:33  téléphone verrouillé : carte gardée à l'écran
+11/12 15:44:33  délai de réouverture écoulé : endormi=true, réduite=false
+11/12 15:44:33  téléphone verrouillé : carte gardée à l'écran
+11/12 15:49:33  délai de réouverture écoulé : endormi=true, réduite=false
+11/12 15:49:33  téléphone verrouillé : carte gardée à l'écran
+11/12 15:54:33  délai de réouverture écoulé : endormi=true, réduite=false
+11/12 15:54:33  téléphone verrouillé : carte gardée à l'écran
+11/12 15:59:33  délai de réouverture écoulé : endormi=true, réduite=false
+11/12 15:59:33  téléphone verrouillé : carte gardée à l'écran
+11/12 16:04:34  délai de réouverture écoulé : endormi=true, réduite=false
+11/12 16:04:34  téléphone verrouillé : carte gardée à l'écran
+11/12 16:07:08  écran éteint avec une carte en attente
+11/12 16:09:34  délai de réouverture écoulé : endormi=true, réduite=false
+11/12 16:09:34  téléphone verrouillé : carte gardée à l'écran
+11/12 16:14:14  écran éteint avec une carte en attente
+11/12 16:14:34  délai de réouverture écoulé : endormi=true, réduite=false
+11/12 16:14:34  téléphone verrouillé : carte gardée à l'écran
+11/12 16:18:59  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 16:23:59  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 16:23:59  carte rouverte depuis le bouton
+11/12 16:24:00  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 16:29:00  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 16:29:00  carte rouverte depuis le bouton
+11/12 16:29:01  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 16:34:01  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 16:34:01  carte rouverte depuis le bouton
+11/12 16:34:02  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 16:39:02  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 16:39:02  carte rouverte depuis le bouton
+11/12 16:39:03  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 16:44:03  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 16:44:03  carte rouverte depuis le bouton
+11/12 16:44:04  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 16:49:04  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 16:49:04  carte rouverte depuis le bouton
+11/12 16:49:06  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 16:54:06  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 16:54:06  carte rouverte depuis le bouton
+11/12 16:54:08  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 16:59:08  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 16:59:08  carte rouverte depuis le bouton
+11/12 16:59:11  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 17:04:11  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 17:04:11  carte rouverte depuis le bouton
+11/12 17:04:14  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 17:09:14  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 17:09:14  carte rouverte depuis le bouton
+11/12 17:09:16  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 17:14:16  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 17:14:16  carte rouverte depuis le bouton
+11/12 17:14:17  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 17:16:15  écran éteint avec une carte en attente
+11/12 17:16:18  écran éteint avec une carte en attente
+11/12 17:19:36  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 17:19:36  carte rouverte depuis le bouton
+11/12 17:19:37  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 17:22:33  écran éteint avec une carte en attente
+11/12 17:24:42  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 17:24:42  carte rouverte depuis le bouton
+11/12 17:24:44  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 17:28:03  écran éteint avec une carte en attente
+11/12 17:28:17  écran éteint avec une carte en attente
+11/12 17:29:01  écran éteint avec une carte en attente
+11/12 17:29:44  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 17:29:44  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 17:30:05  écran éteint avec une carte en attente
+11/12 17:34:45  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 17:34:45  carte rouverte depuis le bouton
+11/12 17:37:44  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 17:42:44  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 17:42:44  carte rouverte depuis le bouton
+11/12 17:43:54  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 17:48:54  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 17:48:54  carte rouverte depuis le bouton
+11/12 17:52:16  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 17:52:55  écran éteint avec une carte en attente
+11/12 17:53:34  écran éteint avec une carte en attente
+11/12 17:53:54  écran éteint avec une carte en attente
+11/12 17:55:32  écran éteint avec une carte en attente
+11/12 17:57:56  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 17:57:56  carte rouverte depuis le bouton
+11/12 17:57:59  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 18:02:12  écran éteint avec une carte en attente
+11/12 18:02:35  écran éteint avec une carte en attente
+11/12 18:03:10  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 18:03:10  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 18:08:10  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 18:08:10  carte rouverte depuis le bouton
+11/12 18:08:11  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 18:13:11  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 18:13:11  carte rouverte depuis le bouton
+11/12 18:13:15  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 18:16:18  écran éteint avec une carte en attente
+11/12 18:18:47  écran éteint avec une carte en attente
+11/12 18:18:54  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 18:18:54  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 18:23:59  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 18:23:59  carte rouverte depuis le bouton
+11/12 18:26:01  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 18:26:51  écran éteint avec une carte en attente
+11/12 18:27:14  écran éteint avec une carte en attente
+11/12 18:27:28  écran éteint avec une carte en attente
+11/12 18:33:40  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 18:33:40  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 18:38:40  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 18:38:40  carte rouverte depuis le bouton
+11/12 18:38:47  texte de la reco : spilf_comite_referentiel_meningites_2018_1 p. 7
+11/12 18:38:47  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 18:39:09  écran éteint avec une carte en attente
+11/12 18:43:47  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 18:43:47  carte rouverte depuis le bouton
+11/12 18:43:48  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 18:48:48  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 18:48:48  carte rouverte depuis le bouton
+11/12 18:49:16  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 18:54:16  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 18:54:16  carte rouverte depuis le bouton
+11/12 18:54:17  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 18:55:30  écran éteint avec une carte en attente
+11/12 18:55:41  écran éteint avec une carte en attente
+11/12 18:57:10  écran éteint avec une carte en attente
+11/12 18:58:00  écran éteint avec une carte en attente
+11/12 18:59:51  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 18:59:51  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 19:00:22  écran éteint avec une carte en attente
+11/12 19:01:32  écran éteint avec une carte en attente
+11/12 19:05:03  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 19:05:03  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 19:10:03  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 19:10:04  carte rouverte depuis le bouton
+11/12 19:10:05  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 19:15:05  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 19:15:05  carte rouverte depuis le bouton
+11/12 19:15:12  réponse affichée après 18948 s « Dans une suspicion forte de méningite bactéri… » [note 1794469039998, ord 0, paquet Méningites et méningocoque, ouvre 1792268438701]
+11/12 19:15:13  réponse tapée jugée FAUX « Dans une suspicion forte de méningite bactéri… » [note 1794469039998, ord 0, paquet Méningites et méningocoque, ouvre 1792268438701]
+11/12 19:15:50  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+11/12 19:15:50  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 19:16:20  écran éteint avec une carte en attente
+11/12 19:16:44  écran éteint avec une carte en attente
+11/12 19:20:50  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 19:20:50  carte rouverte depuis le bouton
+11/12 19:21:41  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+11/12 19:21:41  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 19:21:58  carte rouverte depuis le bouton
+11/12 19:22:08  après la note, tête de file du paquet ouvert : note 1795567816676, ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨23⁩d, ⁨1.1⁩mo]
+11/12 19:22:08  noté Difficile en 19364 s « Dans une suspicion forte de méningite bactéri… » [note 1794469039998, ord 0, paquet Méningites et méningocoque, ouvre 1792268438701] → Enregistré dans Anki ✓
+11/12 19:22:09  excursion : aucune voisine due pour « Dans une suspicion forte de méningite bactéri… » [note 1794469039998, ord 0, paquet Méningites et méningocoque, ouvre 1792268438701]
+11/12 19:22:09  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795567816676 ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨23⁩d, ⁨1.1⁩mo]
+11/12 19:22:09  enchaînement : question suivante « Quelle est la posologie adulte, pédiatrique e… » [note 1795567816676, ord 0, paquet Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux, ouvre 1792268438701]
+11/12 19:22:24  réponse affichée après 14 s « Quelle est la posologie adulte, pédiatrique e… » [note 1795567816676, ord 0, paquet Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux, ouvre 1792268438701]
+11/12 19:22:24  réponse tapée jugée PARTIEL « Quelle est la posologie adulte, pédiatrique e… » [note 1795567816676, ord 0, paquet Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux, ouvre 1792268438701]
+11/12 19:22:45  après la note, tête de file du paquet ouvert : note 1793820157650, ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨21⁩d, ⁨23⁩d]
+11/12 19:22:45  noté Difficile en 36 s « Quelle est la posologie adulte, pédiatrique e… » [note 1795567816676, ord 0, paquet Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux, ouvre 1792268438701] → Enregistré dans Anki ✓
+11/12 19:22:45  tirage : paquet 1792268438701 (choix fixe), tête de file note 1793820157650 ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨21⁩d, ⁨23⁩d]
+11/12 19:22:45  enchaînement : question suivante « Après revascularisation artérielle des membre… » [note 1793820157650, ord 0, paquet 2024 – MTEV périopératoire (prévention), ouvre 1792268438701]
+11/12 19:22:59  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 19:25:55  écran éteint avec une carte en attente
+11/12 19:28:26  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 19:28:26  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 19:30:42  écran éteint avec une carte en attente
+11/12 19:34:27  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 19:34:27  carte rouverte depuis le bouton
+11/12 19:34:28  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 19:39:28  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 19:39:28  carte rouverte depuis le bouton
+11/12 19:39:29  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 19:41:45  écran éteint avec une carte en attente
+11/12 19:44:30  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 19:44:30  carte rouverte depuis le bouton
+11/12 19:45:45  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 19:46:16  écran éteint avec une carte en attente
+11/12 19:50:54  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 19:50:54  carte rouverte depuis le bouton
+11/12 19:50:56  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 19:51:34  écran éteint avec une carte en attente
+11/12 19:55:57  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 19:55:57  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 20:01:35  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 20:01:35  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 20:07:07  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 20:07:07  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 20:07:07  écran éteint avec une carte en attente
+11/12 20:07:18  écran éteint avec une carte en attente
+11/12 20:15:48  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 20:15:48  carte rouverte depuis le bouton
+11/12 20:16:34  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 20:16:43  écran éteint avec une carte en attente
+11/12 20:19:03  écran éteint avec une carte en attente
+11/12 20:19:18  écran éteint avec une carte en attente
+11/12 20:20:19  écran éteint avec une carte en attente
+11/12 20:21:44  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 20:21:44  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 20:26:44  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 20:26:44  carte rouverte depuis le bouton
+11/12 20:26:53  écran éteint avec une carte en attente, retour programmé
+11/12 20:27:06  écran éteint avec une carte en attente
+11/12 20:28:02  écran éteint avec une carte en attente
+11/12 20:31:04  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 20:32:15  écran éteint avec une carte en attente
+11/12 20:32:33  écran éteint avec une carte en attente
+11/12 20:36:04  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 20:36:04  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 20:39:50  écran éteint avec une carte en attente
+11/12 20:41:04  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 20:41:04  carte rouverte depuis le bouton
+11/12 20:41:05  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 20:41:07  écran éteint avec une carte en attente
+11/12 20:46:06  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 20:46:06  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 20:47:29  écran éteint avec une carte en attente
+11/12 20:47:58  écran éteint avec une carte en attente
+11/12 20:48:45  écran éteint avec une carte en attente
+11/12 20:49:05  écran éteint avec une carte en attente
+11/12 20:51:06  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 20:51:06  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 20:56:06  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 20:56:06  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 21:01:06  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 21:01:06  carte rouverte depuis le bouton
+11/12 21:01:07  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 21:01:41  écran éteint avec une carte en attente
+11/12 21:06:07  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 21:06:07  carte rouverte depuis le bouton
+11/12 21:06:11  écran éteint avec une carte en attente, retour programmé
+11/12 21:06:35  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 21:06:55  écran éteint avec une carte en attente
+11/12 21:09:05  écran éteint avec une carte en attente
+11/12 21:11:35  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 21:11:35  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 21:13:16  écran éteint avec une carte en attente
+11/12 21:15:09  écran éteint avec une carte en attente
+11/12 21:16:04  écran éteint avec une carte en attente
+11/12 21:16:35  délai de réouverture écoulé : endormi=true, réduite=true
+11/12 21:16:35  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+11/12 21:18:59  écran éteint avec une carte en attente
+11/12 21:19:08  écran éteint avec une carte en attente
+11/12 21:21:35  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 21:21:35  carte rouverte depuis le bouton
+11/12 21:23:42  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 21:26:48  écran éteint avec une carte en attente
+11/12 21:27:18  écran éteint avec une carte en attente
+11/12 21:27:29  écran éteint avec une carte en attente
+11/12 21:28:03  écran éteint avec une carte en attente
+11/12 21:28:42  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 21:28:42  carte rouverte depuis le bouton
+11/12 21:30:52  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 21:35:52  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 21:35:52  carte rouverte depuis le bouton
+11/12 21:36:03  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 21:41:03  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 21:41:03  carte rouverte depuis le bouton
+11/12 21:41:08  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 21:46:08  délai de réouverture écoulé : endormi=false, réduite=true
+11/12 21:46:08  carte rouverte depuis le bouton
+11/12 21:46:10  carte réduite en bouton, réouverture prévue dans 5 min
+11/12 21:46:10  carte rouverte depuis le bouton
+11/12 21:46:14  appui sur la carte → AnkiDroid, sans note « Après revascularisation artérielle des membre… » [note 1793820157650, ord 0, paquet 2024 – MTEV périopératoire (prévention), ouvre 1792268438701]
+11/12 21:46:14  ouverture d'AnkiDroid sur le paquet 1792268438701
+11/12 21:46:14  pop-up retiré
+11/12 21:46:14  service de premier plan arrêté
+11/12 21:46:15  contrôle avant AnkiDroid, note 1793820157650 ord 0 : AUTRE carte en tête de file (tête : note 1794469039998, ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨4⁩d, ⁨7⁩d])
+11/12 22:02:50  tirage : paquet 1792268438701 (choix tous), tête de file note 1794469039998 ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨4⁩d, ⁨7⁩d]
+11/12 22:33:59  index IA : Lecture des notes dans AnkiDroid…
+11/12 22:34:09  index IA : mots lus : 2500 / 27046 notes
+11/12 22:34:11  index IA : mots lus : 5000 / 27046 notes
+11/12 22:34:12  index IA : mots lus : 7500 / 27046 notes
+11/12 22:34:13  index IA : mots lus : 10000 / 27046 notes
+11/12 22:34:15  index IA : mots lus : 12500 / 27046 notes
+11/12 22:34:16  index IA : mots lus : 15000 / 27046 notes
+11/12 22:34:17  index IA : mots lus : 17500 / 27046 notes
+11/12 22:34:19  index IA : mots lus : 20000 / 27046 notes
+11/12 22:34:22  index IA : mots lus : 22500 / 27046 notes
+11/12 22:34:29  index IA : mots lus : 25000 / 27046 notes
+11/12 22:34:47  index IA : voisins calculés : 2500 / 27046 notes
+11/12 22:35:03  index IA : voisins calculés : 5000 / 27046 notes
+11/12 22:35:18  index IA : voisins calculés : 7500 / 27046 notes
+11/12 22:35:33  index IA : voisins calculés : 10000 / 27046 notes
+11/12 22:35:53  index IA : voisins calculés : 12500 / 27046 notes
+11/12 22:36:06  index IA : voisins calculés : 15000 / 27046 notes
+11/12 22:36:14  index IA : voisins calculés : 17500 / 27046 notes
+11/12 22:36:34  index IA : voisins calculés : 20000 / 27046 notes
+11/12 22:36:57  index IA : voisins calculés : 22500 / 27046 notes
+11/12 22:37:10  index IA : voisins calculés : 25000 / 27046 notes
+11/12 22:37:32  index IA : Index prêt : 27046 notes, 26321 avec des voisins, calculé en 212 s.
+11/12 22:38:04  modèle IA : Cartes lues par le modèle : 27046 (11 s).
+11/12 23:25:07  règles de lecture appliquées (version 1, 0 groupes)
+11/12 23:25:08  mise à jour automatique : v1.0.55 disponible
+11/12 23:25:08  règles de lecture appliquées (version 1, 0 groupes)
+11/12 23:25:08  règles de lecture : Règles mises à jour.
+11/12 23:25:09  Messages : pas de fichier regles/messages.json dans le dépôt (banque intégrée utilisée).
+11/12 23:25:23  mise à jour : reprise de v1.0.55 à 1232 Ko
+11/12 23:25:26  domaines : 27046 notes classées
+11/12 23:28:39  mise à jour : reprise de v1.0.55 à 5494 Ko
+11/12 23:30:05  mise à jour : reprise de v1.0.55 à 12863 Ko
+11/12 23:32:21  mise à jour : reprise de v1.0.55 à 19988 Ko
+11/12 23:52:32  mise à jour : reprise de v1.0.55 à 26788 Ko
+11/12 23:58:31  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+11/12 23:58:31  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl1190739812.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 00:20:16  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 00:20:16  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 00:20:16  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl1234242266.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 00:20:18  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 00:20:18  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 00:20:18  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl498951258.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 00:20:24  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 00:20:24  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 00:20:24  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl1641685685.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 01:27:10  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 01:27:11  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 01:27:11  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl930874665.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 01:27:12  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 01:27:12  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 01:27:12  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl58459680.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 01:27:15  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 01:27:16  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 01:27:16  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl342296219.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 01:27:20  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 01:27:21  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 01:27:21  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl849115184.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 01:27:27  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 01:27:28  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 01:27:28  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl449878156.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 01:27:30  règles de lecture appliquées (version 1, 0 groupes)
+12/12 01:27:30  mise à jour automatique : v1.0.55 disponible
+12/12 01:27:39  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 01:27:40  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 01:27:40  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl534119408.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 01:27:42  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 01:27:42  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 01:27:42  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl1328148637.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 01:27:50  règles de lecture appliquées (version 1, 0 groupes)
+12/12 01:28:01  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 01:28:02  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 01:28:02  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl515541298.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 01:28:03  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 01:28:04  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 01:28:04  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl1590513418.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 01:28:04  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 01:28:05  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 01:28:05  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl347759506.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 01:28:05  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 01:28:05  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 01:28:05  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl1844210264.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 01:28:06  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 01:28:06  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 01:28:06  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl804779973.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 01:28:07  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 01:28:07  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 01:28:07  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl2035492293.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 01:28:10  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 01:28:11  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 01:28:11  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl93589146.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 01:28:11  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 01:28:12  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 01:28:12  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl1756322824.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 01:28:12  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 01:28:13  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 01:28:13  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl1679294173.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 03:25:48  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 03:25:49  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 03:25:49  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl322976706.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 03:25:52  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 03:25:52  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 03:25:53  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl1870303288.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 03:25:53  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 03:25:53  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 03:25:53  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl930014336.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 03:25:56  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 03:25:56  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 03:25:56  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl2086023614.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 03:37:48  règles de lecture appliquées (version 1, 0 groupes)
+12/12 03:37:50  mise à jour automatique : v1.0.55 disponible
+12/12 03:37:58  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 03:37:59  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 03:37:59  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl559035621.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 03:39:56  widget ajouté : mode d'affichage « pop-up et widget »
+12/12 03:39:57  règles de lecture appliquées (version 1, 0 groupes)
+12/12 03:40:08  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 03:40:09  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 03:40:09  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl1440067381.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 03:40:12  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 03:40:13  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 03:40:13  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl1085857097.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 03:40:21  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 03:40:21  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 03:40:21  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl154023767.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 03:40:24  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 03:40:24  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 03:40:24  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl954859039.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 03:44:05  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 03:44:05  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 03:44:05  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl1724938404.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
+12/12 03:56:54  mise à jour : v1.0.55 déjà téléchargée en entier, installation directe
+12/12 03:56:55  mise à jour : v1.0.55 téléchargée (73136 Ko), installation demandée
+12/12 03:56:55  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl1160987466.tmp/QuestionFlash.apk using APK Signature Scheme v2: SHA-256 digest of contents did not verify
