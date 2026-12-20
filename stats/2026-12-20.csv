@@ -1,0 +1,21 @@
+debut_ms;note_id;ord;paquet;reflexion_ms;lecture_ms;argumentaire_vu_en_entier;issue;note_donnee;verdict_tape
+1797750767637;1795567816670;0;MAR::Livres::MAPAR 2025::Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux;9884;54589;1;LECTURE;2;LECTURE
+1797750832709;1795247050388;0;MAR::Livres::MAPAR 2025::Anesthésie – Fièvre préopératoire;24552;5635;1;NOTEE;2;FAUX
+1797750987767;1794469039308;0;MAR::Infectio::Encéphalites et abcès cérébraux;12476;70685;1;NOTEE;2;NESAIT
+1797751101411;1794076742945;0;MAR::SFAR::2019 – TIH (GIHP/GFHT);21079;42043;1;SANS_NOTE;0;JUSTE
+1797776887386;1794076742945;0;MAR::SFAR::2019 – TIH (GIHP/GFHT);178053;1664;1;NOTEE;3;JUSTE
+1797777967905;1794469039308;0;MAR::Infectio::Encéphalites et abcès cérébraux;32756;4531;1;NOTEE;3;JUSTE
+1797778005973;1795567816670;0;MAR::Livres::MAPAR 2025::Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux;2999;2561;1;LECTURE;3;LECTURE
+1797778012273;1795247050388;0;MAR::Livres::MAPAR 2025::Anesthésie – Fièvre préopératoire;12717;3959;1;NOTEE;2;PARTIEL
+1797778029499;1795160752319;0;MAR::Recos::Infectio::Nouveaux antibiotiques des BGN (SRLF 2023);18765;4121;1;NOTEE;1;FAUX
+1797778378294;1794141145282;0;MAR::SFAR::2018 – Antiplaquettaires et procédure programmée (GIHP/GFHT);9426;230127;1;NOTEE;1;NESAIT
+1797782248058;1794161643382;0;MAR::SFAR::2015 – Chirurgie ambulatoire en proctologie;100768;7933;1;NOTEE;2;NESAIT
+1797796030217;1795160752319;0;MAR::Recos::Infectio::Nouveaux antibiotiques des BGN (SRLF 2023);408638;4764;1;NOTEE;2;FAUX
+1797796744903;1794141145282;0;MAR::SFAR::2018 – Antiplaquettaires et procédure programmée (GIHP/GFHT);17941;4005;1;NOTEE;3;PARTIEL
+1797796767456;1795247050388;0;MAR::Livres::MAPAR 2025::Anesthésie – Fièvre préopératoire;8676;5705;1;NOTEE;3;PARTIEL
+1797797135209;1794469038886;0;MAR::Infectio::BGN multirésistants, allergie, antifongiques;7007;49903;1;NOTEE;3;JUSTE
+1797797192926;1795600852262;0;MAR::Physiologie::F – Débit sanguin cérébral;22283;21236;1;NOTEE;1;FAUX
+1797797237673;1795584959989;0;MAR::SRLF::2021 – Visites des proches en réanimation;18289;2958;1;NOTEE;1;FAUX
+1797797260016;1793820157314;0;MAR::Autres sociétés::2024 – Démarches anticipées en vue de don d'organes (ABM);8995;3153;1;NOTEE;2;NESAIT
+1797797272782;1794469039364;0;MAR::Infectio::Encéphalites et abcès cérébraux;47931;50452;1;NOTEE;2;JUSTE
+1797797948562;1794469039308;0;MAR::Infectio::Encéphalites et abcès cérébraux;1585;0;-1;ECRAN;0;
