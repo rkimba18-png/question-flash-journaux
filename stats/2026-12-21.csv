@@ -1,1 +1,8 @@
 debut_ms;note_id;ord;paquet;reflexion_ms;lecture_ms;argumentaire_vu_en_entier;issue;note_donnee;verdict_tape
+1797848704886;1795548655623;0;MAR::SRLF::2020 – Intoxications médicamenteuses et drogues récréatives;81259;38652;1;SANS_NOTE;0;FAUX
+1797848987983;1795548655623;0;MAR::SRLF::2020 – Intoxications médicamenteuses et drogues récréatives;6526;1773;1;NOTEE;3;JUSTE
+1797848996883;1794469039436;0;MAR::Infectio::Encéphalites et abcès cérébraux;19325;30421;1;NOTEE;2;FAUX
+1797849546673;1794428476177;0;MAR::SFAR::2026 – Anticoagulants et procédure invasive programmée;30027;67522;1;NOTEE;3;FAUX
+1797849727154;1795161996050;0;MAR::Livres::Guide des bactéries pathogènes (2017)::Règles d'or de l'antibiogramme (CASFM 2016);12588;14926;1;NOTEE;1;NESAIT
+1797854467428;1794469039802;0;MAR::Infectio::Infections ostéo-articulaires;609568;33913;1;PASSEE;0;NESAIT
+1797860476475;1795161996050;0;MAR::Livres::Guide des bactéries pathogènes (2017)::Règles d'or de l'antibiogramme (CASFM 2016);430062;0;-1;ANKI;0;
