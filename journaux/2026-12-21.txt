@@ -1,222 +1,9 @@
-=== Question Flash — journal exporté le 21/12/2026 11:13 ===
+=== Question Flash — journal exporté le 21/12/2026 22:30 ===
 Appli 1.0.66 · AnkiDroid 2.25.3 · Android 17 (SDK 37) · Nothing A059
 Réglages : actif=false, intervalle=45 min, plage=8h-22h, paquet=Tous les paquets (-2), popup=false, verrou=true, ouvrirAnki=false, chrono=120s, rouvrirBouton=5min, son=Silencieux, réveil=true, pasDansAnki=true, enchaîner=true, bilans=Bilan du soir
 Autorisations : AnkiDroid=true, superposition=true, pleinÉcran=true, usage=true
-État : tâche programmée=false, pop-up=false, écran plein ouvert=false (visible=false), carte en attente=note 1795548655623 ord 0 (widget), Ne pas déranger=false, batterie sans restriction=true
+État : tâche programmée=false, pop-up=false, écran plein ouvert=false (visible=false), carte en attente=aucune, Ne pas déranger=false, batterie sans restriction=true
 --- événements (du plus ancien au plus récent) ---
-19/12 21:48:41  carte réduite en bouton, réouverture prévue dans 5 min
-19/12 21:53:41  délai de réouverture écoulé : endormi=false, réduite=true
-19/12 21:53:41  carte rouverte depuis le bouton
-19/12 21:53:43  carte réduite en bouton, réouverture prévue dans 5 min
-19/12 21:58:43  délai de réouverture écoulé : endormi=false, réduite=true
-19/12 21:58:43  carte rouverte depuis le bouton
-19/12 21:59:27  carte réduite en bouton, réouverture prévue dans 5 min
-19/12 22:04:27  délai de réouverture écoulé : endormi=false, réduite=true
-19/12 22:04:28  carte rouverte depuis le bouton
-19/12 22:04:29  carte réduite en bouton, réouverture prévue dans 5 min
-19/12 22:09:08  carte rouverte depuis le bouton
-19/12 22:09:13  « Je ne sais pas » après 5528 s « Dans quelles situations faut-il augmenter la … » [note 1795160752319, ord 0, paquet Nouveaux antibiotiques des BGN (SRLF 2023), ouvre 1792268438701]
-19/12 22:09:25  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-19/12 22:09:25  carte réduite en bouton, réouverture prévue dans 5 min
-19/12 22:14:25  délai de réouverture écoulé : endormi=false, réduite=true
-19/12 22:14:25  carte rouverte depuis le bouton
-19/12 22:14:27  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-19/12 22:14:27  carte réduite en bouton, réouverture prévue dans 5 min
-19/12 22:19:27  délai de réouverture écoulé : endormi=false, réduite=true
-19/12 22:19:27  carte rouverte depuis le bouton
-19/12 22:19:29  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-19/12 22:19:29  carte réduite en bouton, réouverture prévue dans 5 min
-19/12 22:24:29  délai de réouverture écoulé : endormi=false, réduite=true
-19/12 22:24:29  carte rouverte depuis le bouton
-19/12 22:24:38  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-19/12 22:24:38  carte réduite en bouton, réouverture prévue dans 5 min
-19/12 22:29:38  délai de réouverture écoulé : endormi=false, réduite=true
-19/12 22:29:38  carte rouverte depuis le bouton
-19/12 22:31:10  appui sur la carte → AnkiDroid, sans note « Dans quelles situations faut-il augmenter la … » [note 1795160752319, ord 0, paquet Nouveaux antibiotiques des BGN (SRLF 2023), ouvre 1792268438701]
-19/12 22:31:10  ouverture d'AnkiDroid sur le paquet 1792268438701
-19/12 22:31:10  pop-up retiré
-19/12 22:31:10  service de premier plan arrêté
-19/12 22:31:10  contrôle avant AnkiDroid, note 1795160752319 ord 0 : AUTRE carte en tête de file (tête : note 1795567816670, ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨19⁩d, ⁨29⁩d])
-19/12 23:33:47  index IA : Lecture des notes dans AnkiDroid…
-19/12 23:34:00  index IA : mots lus : 2500 / 27225 notes
-19/12 23:34:02  index IA : mots lus : 5000 / 27225 notes
-19/12 23:34:03  index IA : mots lus : 7500 / 27225 notes
-19/12 23:34:04  index IA : mots lus : 10000 / 27225 notes
-19/12 23:34:06  index IA : mots lus : 12500 / 27225 notes
-19/12 23:34:08  index IA : mots lus : 15000 / 27225 notes
-19/12 23:34:09  index IA : mots lus : 17500 / 27225 notes
-19/12 23:34:12  index IA : mots lus : 20000 / 27225 notes
-19/12 23:34:16  index IA : mots lus : 22500 / 27225 notes
-19/12 23:34:28  index IA : mots lus : 25000 / 27225 notes
-19/12 23:34:48  index IA : voisins calculés : 2500 / 27225 notes
-19/12 23:35:04  index IA : voisins calculés : 5000 / 27225 notes
-19/12 23:35:19  index IA : voisins calculés : 7500 / 27225 notes
-19/12 23:35:33  index IA : voisins calculés : 10000 / 27225 notes
-19/12 23:35:49  index IA : voisins calculés : 12500 / 27225 notes
-19/12 23:36:01  index IA : voisins calculés : 15000 / 27225 notes
-19/12 23:36:09  index IA : voisins calculés : 17500 / 27225 notes
-19/12 23:36:28  index IA : voisins calculés : 20000 / 27225 notes
-19/12 23:36:51  index IA : voisins calculés : 22500 / 27225 notes
-19/12 23:37:04  index IA : voisins calculés : 25000 / 27225 notes
-19/12 23:37:26  index IA : Index prêt : 27225 notes, 26534 avec des voisins, calculé en 218 s.
-19/12 23:37:56  modèle IA : Cartes lues par le modèle : 27225 (14 s).
-20/12 08:12:33  règles de lecture appliquées (version 1, 0 groupes)
-20/12 08:12:46  série plein écran démarrée
-20/12 08:12:47  tirage : paquet 1792268438701 (choix tous), tête de file note 1795567816670 ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨24⁩d, ⁨28⁩d]
-20/12 08:12:47  série : « Quelle est la posologie adulte, pédiatrique e… » [note 1795567816670, ord 0, paquet Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux, ouvre 1792268438701]
-20/12 08:12:49  règles de lecture : Règles : IOException
-20/12 08:12:52  Messages : pas de fichier regles/messages.json dans le dépôt (banque intégrée utilisée).
-20/12 08:12:57  correction affichée (carte de lecture) après 9 s « Quelle est la posologie adulte, pédiatrique e… » [note 1795567816670, ord 0, paquet Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux, ouvre 1792268438701]
-20/12 08:13:52  après la note, tête de file du paquet ouvert : note 1795247050388, ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨25⁩d, ⁨28⁩d]
-20/12 08:13:52  noté À revoir en 64 s « Quelle est la posologie adulte, pédiatrique e… » [note 1795567816670, ord 0, paquet Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux, ouvre 1792268438701] (carte de lecture : hors réussite) → Enregistré ✓
-20/12 08:13:52  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795247050388 ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨25⁩d, ⁨28⁩d]
-20/12 08:13:52  série : « Fièvre préopératoire sans signe d'alarme : qu… » [note 1795247050388, ord 0, paquet Anesthésie – Fièvre préopératoire, ouvre 1792268438701]
-20/12 08:13:53  tirage : paquet 1792268438701 (choix tous), tête de file note 1795247050388 ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨25⁩d, ⁨28⁩d]
-20/12 08:14:16  réponse affichée après 24 s « Fièvre préopératoire sans signe d'alarme : qu… » [note 1795247050388, ord 0, paquet Anesthésie – Fièvre préopératoire, ouvre 1792268438701]
-20/12 08:14:16  réponse tapée jugée FAUX « Fièvre préopératoire sans signe d'alarme : qu… » [note 1795247050388, ord 0, paquet Anesthésie – Fièvre préopératoire, ouvre 1792268438701]
-20/12 08:14:22  après la note, tête de file du paquet ouvert : note 1794469039308, ord 0, délais [⁨10⁩m, ⁨15⁩m, ⁨6⁩d, ⁨10⁩d]
-20/12 08:14:22  noté Difficile en 30 s « Fièvre préopératoire sans signe d'alarme : qu… » [note 1795247050388, ord 0, paquet Anesthésie – Fièvre préopératoire, ouvre 1792268438701] → Enregistré ✓
-20/12 08:14:23  excursion : aucune voisine due pour « Fièvre préopératoire sans signe d'alarme : qu… » [note 1795247050388, ord 0, paquet Anesthésie – Fièvre préopératoire, ouvre 1792268438701]
-20/12 08:14:23  tirage : paquet 1792268438701 (choix fixe), tête de file note 1794469039308 ord 0, délais [⁨10⁩m, ⁨15⁩m, ⁨6⁩d, ⁨10⁩d]
-20/12 08:14:23  série : « Chez un adulte traité pour une encéphalite in… » [note 1794469039308, ord 0, paquet Encéphalites et abcès cérébraux, ouvre 1792268438701]
-20/12 08:14:24  tirage : paquet 1792268438701 (choix tous), tête de file note 1794469039308 ord 0, délais [⁨10⁩m, ⁨15⁩m, ⁨6⁩d, ⁨10⁩d]
-20/12 08:14:36  « Je ne sais pas » après 12 s « Chez un adulte traité pour une encéphalite in… » [note 1794469039308, ord 0, paquet Encéphalites et abcès cérébraux, ouvre 1792268438701]
-20/12 08:15:42  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-20/12 08:17:50  après la note, tête de file du paquet ouvert : note 1794076742945, ord 0, délais [⁨10⁩m, ⁨5.8⁩mo, ⁨8.2⁩mo, ⁨1.1⁩y]
-20/12 08:17:50  noté Difficile en 206 s « Chez un adulte traité pour une encéphalite in… » [note 1794469039308, ord 0, paquet Encéphalites et abcès cérébraux, ouvre 1792268438701] → Enregistré ✓
-20/12 08:17:51  tirage : paquet 1792268438701 (choix fixe), tête de file note 1794076742945 ord 0, délais [⁨10⁩m, ⁨5.8⁩mo, ⁨8.2⁩mo, ⁨1.1⁩y]
-20/12 08:17:51  série : « Patient ayant un antécédent de TIH avec indic… » [note 1794076742945, ord 0, paquet 2019 – TIH (GIHP/GFHT), ouvre 1792268438701]
-20/12 08:17:52  tirage : paquet 1792268438701 (choix tous), tête de file note 1794076742945 ord 0, délais [⁨10⁩m, ⁨5.8⁩mo, ⁨8.2⁩mo, ⁨1.1⁩y]
-20/12 08:18:12  réponse affichée après 21 s « Patient ayant un antécédent de TIH avec indic… » [note 1794076742945, ord 0, paquet 2019 – TIH (GIHP/GFHT), ouvre 1792268438701]
-20/12 08:18:12  réponse tapée jugée SENS « Patient ayant un antécédent de TIH avec indic… » [note 1794076742945, ord 0, paquet 2019 – TIH (GIHP/GFHT), ouvre 1792268438701]
-20/12 08:18:32  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-20/12 08:19:24  série plein écran terminée (3 cartes)
-20/12 14:24:01  règles de lecture appliquées (version 1, 0 groupes)
-20/12 14:24:06  règles de lecture appliquées (version 1, 0 groupes)
-20/12 14:24:06  règles de lecture : Règles mises à jour.
-20/12 14:24:06  Messages : pas de fichier regles/messages.json dans le dépôt (banque intégrée utilisée).
-20/12 15:27:30  règles de lecture appliquées (version 1, 0 groupes)
-20/12 15:27:33  série plein écran démarrée
-20/12 15:27:33  tirage : paquet 1792268438701 (choix tous), tête de file note 1794469039308 ord 0, délais [⁨10⁩m, ⁨15⁩m, ⁨4⁩d, ⁨8⁩d]
-20/12 15:27:33  série : « Chez un adulte traité pour une encéphalite in… » [note 1794469039308, ord 0, paquet Encéphalites et abcès cérébraux, ouvre 1792268438701]
-20/12 15:27:36  widget : ANSWER « Patient ayant un antécédent de TIH avec indic… » [note 1794076742945, ord 0, paquet 2019 – TIH (GIHP/GFHT), ouvre 1792268438701]
-20/12 15:27:36  pop-up affiché « Patient ayant un antécédent de TIH avec indic… » [note 1794076742945, ord 0, paquet 2019 – TIH (GIHP/GFHT), ouvre 1792268438701]
-20/12 15:30:21  écran éteint avec une carte en attente, retour programmé
-20/12 15:31:05  réponse affichée après 208 s « Patient ayant un antécédent de TIH avec indic… » [note 1794076742945, ord 0, paquet 2019 – TIH (GIHP/GFHT), ouvre 1792268438701]
-20/12 15:31:05  réponse tapée jugée SENS « Patient ayant un antécédent de TIH avec indic… » [note 1794076742945, ord 0, paquet 2019 – TIH (GIHP/GFHT), ouvre 1792268438701]
-20/12 15:31:07  après la note, tête de file du paquet ouvert : note 1794469039308, ord 0, délais [⁨10⁩m, ⁨15⁩m, ⁨4⁩d, ⁨8⁩d]
-20/12 15:31:07  noté Correct en 210 s « Patient ayant un antécédent de TIH avec indic… » [note 1794076742945, ord 0, paquet 2019 – TIH (GIHP/GFHT), ouvre 1792268438701] → Enregistré ✓
-20/12 15:31:07  tirage : paquet 1792268438701 (choix fixe), tête de file note 1794469039308 ord 0, délais [⁨10⁩m, ⁨15⁩m, ⁨4⁩d, ⁨8⁩d]
-20/12 15:31:07  enchaînement : question suivante « Chez un adulte traité pour une encéphalite in… » [note 1794469039308, ord 0, paquet Encéphalites et abcès cérébraux, ouvre 1792268438701]
-20/12 15:31:07  carte réduite en bouton, réouverture prévue dans 5 min
-20/12 15:36:07  délai de réouverture écoulé : endormi=false, réduite=true
-20/12 15:36:07  carte rouverte depuis le bouton
-20/12 15:36:17  carte réduite en bouton, réouverture prévue dans 5 min
-20/12 15:41:17  délai de réouverture écoulé : endormi=false, réduite=true
-20/12 15:41:17  carte rouverte depuis le bouton
-20/12 15:41:18  carte réduite en bouton, réouverture prévue dans 5 min
-20/12 15:46:18  délai de réouverture écoulé : endormi=false, réduite=true
-20/12 15:46:18  carte rouverte depuis le bouton
-20/12 15:46:40  réponse affichée après 932 s « Chez un adulte traité pour une encéphalite in… » [note 1794469039308, ord 0, paquet Encéphalites et abcès cérébraux, ouvre 1792268438701]
-20/12 15:46:40  réponse tapée jugée SENS « Chez un adulte traité pour une encéphalite in… » [note 1794469039308, ord 0, paquet Encéphalites et abcès cérébraux, ouvre 1792268438701]
-20/12 15:46:45  après la note, tête de file du paquet ouvert : note 1795567816670, ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨20⁩d, ⁨1⁩mo]
-20/12 15:46:45  noté Correct en 937 s « Chez un adulte traité pour une encéphalite in… » [note 1794469039308, ord 0, paquet Encéphalites et abcès cérébraux, ouvre 1792268438701] → Enregistré ✓
-20/12 15:46:45  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795567816670 ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨20⁩d, ⁨1⁩mo]
-20/12 15:46:45  enchaînement : question suivante « Quelle est la posologie adulte, pédiatrique e… » [note 1795567816670, ord 0, paquet Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux, ouvre 1792268438701]
-20/12 15:46:48  correction affichée (carte de lecture) après 3 s « Quelle est la posologie adulte, pédiatrique e… » [note 1795567816670, ord 0, paquet Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux, ouvre 1792268438701]
-20/12 15:46:51  après la note, tête de file du paquet ouvert : note 1795247050388, ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨26⁩d, ⁨1.2⁩mo]
-20/12 15:46:51  noté Vu en 5 s « Quelle est la posologie adulte, pédiatrique e… » [note 1795567816670, ord 0, paquet Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux, ouvre 1792268438701] (carte de lecture : hors réussite) → Enregistré ✓
-20/12 15:46:51  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795247050388 ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨26⁩d, ⁨1.2⁩mo]
-20/12 15:46:51  enchaînement : question suivante « Fièvre préopératoire sans signe d'alarme : qu… » [note 1795247050388, ord 0, paquet Anesthésie – Fièvre préopératoire, ouvre 1792268438701]
-20/12 15:47:04  réponse affichée après 12 s « Fièvre préopératoire sans signe d'alarme : qu… » [note 1795247050388, ord 0, paquet Anesthésie – Fièvre préopératoire, ouvre 1792268438701]
-20/12 15:47:04  réponse tapée jugée PARTIEL « Fièvre préopératoire sans signe d'alarme : qu… » [note 1795247050388, ord 0, paquet Anesthésie – Fièvre préopératoire, ouvre 1792268438701]
-20/12 15:47:08  après la note, tête de file du paquet ouvert : note 1795160752319, ord 0, délais [⁨10⁩m, ⁨3.2⁩mo, ⁨4.9⁩mo, ⁨8.5⁩mo]
-20/12 15:47:08  noté Difficile en 16 s « Fièvre préopératoire sans signe d'alarme : qu… » [note 1795247050388, ord 0, paquet Anesthésie – Fièvre préopératoire, ouvre 1792268438701] → Enregistré ✓
-20/12 15:47:09  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795160752319 ord 0, délais [⁨10⁩m, ⁨3.2⁩mo, ⁨4.9⁩mo, ⁨8.5⁩mo]
-20/12 15:47:09  enchaînement : question suivante « Dans quelles situations faut-il augmenter la … » [note 1795160752319, ord 0, paquet Nouveaux antibiotiques des BGN (SRLF 2023), ouvre 1792268438701]
-20/12 15:47:27  réponse affichée après 18 s « Dans quelles situations faut-il augmenter la … » [note 1795160752319, ord 0, paquet Nouveaux antibiotiques des BGN (SRLF 2023), ouvre 1792268438701]
-20/12 15:47:28  réponse tapée jugée FAUX « Dans quelles situations faut-il augmenter la … » [note 1795160752319, ord 0, paquet Nouveaux antibiotiques des BGN (SRLF 2023), ouvre 1792268438701]
-20/12 15:47:32  après la note, tête de file du paquet ouvert : note 1794141145282, ord 0, délais [⁨10⁩m, ⁨3.5⁩mo, ⁨5.3⁩mo, ⁨9.1⁩mo]
-20/12 15:47:32  noté À revoir en 22 s « Dans quelles situations faut-il augmenter la … » [note 1795160752319, ord 0, paquet Nouveaux antibiotiques des BGN (SRLF 2023), ouvre 1792268438701] → Enregistré ✓
-20/12 15:47:33  excursion : aucune voisine due pour « Dans quelles situations faut-il augmenter la … » [note 1795160752319, ord 0, paquet Nouveaux antibiotiques des BGN (SRLF 2023), ouvre 1792268438701]
-20/12 15:47:33  tirage : paquet 1792268438701 (choix fixe), tête de file note 1794141145282 ord 0, délais [⁨10⁩m, ⁨3.5⁩mo, ⁨5.3⁩mo, ⁨9.1⁩mo]
-20/12 15:47:33  enchaînement : question suivante « Si la chirurgie non cardiaque d'un patient st… » [note 1794141145282, ord 0, paquet 2018 – Antiplaquettaires et procédure programmée (GIHP/GFHT), ouvre 1792268438701]
-20/12 15:47:42  « Je ne sais pas » après 9 s « Si la chirurgie non cardiaque d'un patient st… » [note 1794141145282, ord 0, paquet 2018 – Antiplaquettaires et procédure programmée (GIHP/GFHT), ouvre 1792268438701]
-20/12 15:47:45  Vera : capture 215987 octets, galerie content://media/external/images/media/1000310718
-20/12 15:47:46  Vera : ouverture (texte 85 caractères, capture prête, galerie content://media/external/images/media/1000310718, réglage 2, carte 1794141145282, provider content://fr.mar.questionflash.capture/carte.png, Android 37)
-20/12 15:47:46  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-20/12 15:47:46  carte réduite en bouton, réouverture prévue dans 5 min
-20/12 15:47:50  Vera : sélecteur de fichier déclenché par l'appli → rien (onShowFileChooser appelé 0 fois)
-20/12 15:47:51  Vera : onShowFileChooser APPELÉ (#1) types=image/jpeg|image/png|image/gif|image/webp|application/pdf|text/plain|application/vnd.openxmlformats-officedocument.wordprocessingml.document mode=1 camera=false réglage=2 capture=215987 octets
-20/12 15:47:51  Vera : fichier proposé à la page : content://fr.mar.questionflash.capture/carte.png → ouvert, 215987 octets, type image/png
-20/12 15:48:06  Vera : échange enregistré (carte 1794141145282, 139 caractères, ⚠ à vérifier toi-même) — aucune carte n'a été corrigée
-20/12 15:48:47  écran éteint avec une carte en attente
-20/12 15:53:10  délai de réouverture écoulé : endormi=false, réduite=true
-20/12 15:53:10  carte rouverte depuis le bouton
-20/12 15:56:57  après la note, tête de file du paquet ouvert : note 1794161643382, ord 0, délais [⁨10⁩m, ⁨5.9⁩mo, ⁨8.4⁩mo, ⁨1.1⁩y]
-20/12 15:56:57  noté À revoir en 563 s « Si la chirurgie non cardiaque d'un patient st… » [note 1794141145282, ord 0, paquet 2018 – Antiplaquettaires et procédure programmée (GIHP/GFHT), ouvre 1792268438701] → Enregistré ✓
-20/12 15:56:57  message d'attention (partage) : partage-06
-20/12 15:56:58  excursion : aucune voisine due pour « Si la chirurgie non cardiaque d'un patient st… » [note 1794141145282, ord 0, paquet 2018 – Antiplaquettaires et procédure programmée (GIHP/GFHT), ouvre 1792268438701]
-20/12 15:56:58  tirage : paquet 1792268438701 (choix fixe), tête de file note 1794161643382 ord 0, délais [⁨10⁩m, ⁨5.9⁩mo, ⁨8.4⁩mo, ⁨1.1⁩y]
-20/12 15:56:58  enchaînement : question suivante « Au bout de combien d'heures sans selles le pa… » [note 1794161643382, ord 0, paquet 2015 – Chirurgie ambulatoire en proctologie, ouvre 1792268438701]
-20/12 15:56:58  message bloquant affiché (15 s) : partage-06
-20/12 15:57:43  carte réduite en bouton, réouverture prévue dans 5 min
-20/12 16:02:43  délai de réouverture écoulé : endormi=false, réduite=true
-20/12 16:02:43  carte rouverte depuis le bouton
-20/12 16:02:46  carte réduite en bouton, réouverture prévue dans 5 min
-20/12 16:07:46  délai de réouverture écoulé : endormi=false, réduite=true
-20/12 16:07:46  carte rouverte depuis le bouton
-20/12 16:07:48  carte réduite en bouton, réouverture prévue dans 5 min
-20/12 16:12:48  délai de réouverture écoulé : endormi=false, réduite=true
-20/12 16:12:48  carte rouverte depuis le bouton
-20/12 16:13:04  carte réduite en bouton, réouverture prévue dans 5 min
-20/12 16:18:04  délai de réouverture écoulé : endormi=false, réduite=true
-20/12 16:18:05  carte rouverte depuis le bouton
-20/12 16:18:06  carte réduite en bouton, réouverture prévue dans 5 min
-20/12 16:18:46  écran éteint avec une carte en attente
-20/12 16:23:11  délai de réouverture écoulé : endormi=false, réduite=true
-20/12 16:23:11  carte rouverte depuis le bouton
-20/12 16:23:12  carte réduite en bouton, réouverture prévue dans 5 min
-20/12 16:28:12  délai de réouverture écoulé : endormi=false, réduite=true
-20/12 16:28:12  carte rouverte depuis le bouton
-20/12 16:28:26  carte réduite en bouton, réouverture prévue dans 5 min
-20/12 16:33:26  délai de réouverture écoulé : endormi=false, réduite=true
-20/12 16:33:26  carte rouverte depuis le bouton
-20/12 16:33:28  carte réduite en bouton, réouverture prévue dans 5 min
-20/12 16:38:28  délai de réouverture écoulé : endormi=false, réduite=true
-20/12 16:38:28  carte rouverte depuis le bouton
-20/12 16:38:29  carte réduite en bouton, réouverture prévue dans 5 min
-20/12 16:43:29  délai de réouverture écoulé : endormi=false, réduite=true
-20/12 16:43:29  carte rouverte depuis le bouton
-20/12 16:43:35  carte réduite en bouton, réouverture prévue dans 5 min
-20/12 16:48:35  délai de réouverture écoulé : endormi=false, réduite=true
-20/12 16:48:35  carte rouverte depuis le bouton
-20/12 16:48:37  carte réduite en bouton, réouverture prévue dans 5 min
-20/12 16:53:37  délai de réouverture écoulé : endormi=false, réduite=true
-20/12 16:53:37  carte rouverte depuis le bouton
-20/12 16:53:57  carte réduite en bouton, réouverture prévue dans 5 min
-20/12 16:58:57  délai de réouverture écoulé : endormi=false, réduite=true
-20/12 16:58:57  carte rouverte depuis le bouton
-20/12 16:59:08  « Je ne sais pas » après 3729 s « Au bout de combien d'heures sans selles le pa… » [note 1794161643382, ord 0, paquet 2015 – Chirurgie ambulatoire en proctologie, ouvre 1792268438701]
-20/12 16:59:16  après la note, tête de file du paquet ouvert : note 1795160752319, ord 0, délais [⁨10⁩m, ⁨15⁩m, ⁨3⁩d, ⁨5⁩d]
-20/12 16:59:16  noté Difficile en 3737 s « Au bout de combien d'heures sans selles le pa… » [note 1794161643382, ord 0, paquet 2015 – Chirurgie ambulatoire en proctologie, ouvre 1792268438701] → Enregistré ✓
-20/12 16:59:16  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795160752319 ord 0, délais [⁨10⁩m, ⁨15⁩m, ⁨3⁩d, ⁨5⁩d]
-20/12 16:59:17  enchaînement : question suivante « Dans quelles situations faut-il augmenter la … » [note 1795160752319, ord 0, paquet Nouveaux antibiotiques des BGN (SRLF 2023), ouvre 1792268438701]
-20/12 16:59:27  carte réduite en bouton, réouverture prévue dans 5 min
-20/12 17:04:27  délai de réouverture écoulé : endormi=false, réduite=true
-20/12 17:04:27  carte rouverte depuis le bouton
-20/12 17:04:29  carte réduite en bouton, réouverture prévue dans 5 min
-20/12 17:09:29  délai de réouverture écoulé : endormi=false, réduite=true
-20/12 17:09:29  carte rouverte depuis le bouton
-20/12 17:09:30  carte réduite en bouton, réouverture prévue dans 5 min
-20/12 17:14:30  délai de réouverture écoulé : endormi=false, réduite=true
-20/12 17:14:30  carte rouverte depuis le bouton
-20/12 17:14:31  carte réduite en bouton, réouverture prévue dans 5 min
-20/12 17:19:31  délai de réouverture écoulé : endormi=false, réduite=true
-20/12 17:19:31  carte rouverte depuis le bouton
-20/12 17:19:40  carte réduite en bouton, réouverture prévue dans 5 min
-20/12 17:24:40  délai de réouverture écoulé : endormi=false, réduite=true
-20/12 17:24:40  carte rouverte depuis le bouton
 20/12 17:24:42  carte réduite en bouton, réouverture prévue dans 5 min
 20/12 17:29:42  délai de réouverture écoulé : endormi=false, réduite=true
 20/12 17:29:42  carte rouverte depuis le bouton
@@ -604,3 +391,216 @@ Autorisations : AnkiDroid=true, superposition=true, pleinÉcran=true, usage=true
 21/12 11:13:54  envoi du soir programmé pour le 21/12 à 22:30
 21/12 11:13:54  rattrapage d'envoi (ouverture de l'appli) : aucun envoi réussi connu
 21/12 11:13:54  règles de lecture appliquées (version 1, 0 groupes)
+21/12 11:13:55  test recherche AnkiDroid : total=27166, absurde=-1, nouvelles=26385, rated:1=-1, mûres=503, suspendues=18351, marked=39 → recherche NON prise en charge (repli : chiffres masqués)
+21/12 11:14:06  envoi du journal : Journal envoyé ✓ (21/12 11:13) : journaux, stats et verdicts du 2026-12-21.
+21/12 11:14:23  carte en attente remontrée, notification (2020 – Intoxications médicamenteuses et drogues récréatives) « Au cours d'un choc toxique, que faut-il admin… » [note 1795548655623, ord 0, paquet 2020 – Intoxications médicamenteuses et drogues récréatives, ouvre 1792268438701]
+21/12 11:14:26  écran plein ouvert : carte annoncée toujours due [note 1795548655623, paquet 1792268438701]
+21/12 11:15:47  réponse affichée après 81 s « Au cours d'un choc toxique, que faut-il admin… » [note 1795548655623, ord 0, paquet 2020 – Intoxications médicamenteuses et drogues récréatives, ouvre 1792268438701]
+21/12 11:15:47  réponse tapée jugée FAUX « Au cours d'un choc toxique, que faut-il admin… » [note 1795548655623, ord 0, paquet 2020 – Intoxications médicamenteuses et drogues récréatives, ouvre 1792268438701]
+21/12 11:16:13  écran plein quitté sans réponse (Accueil, autre appli ou écran éteint)
+21/12 11:16:13  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+21/12 11:16:15  écran plein de nouveau visible
+21/12 11:16:16  écran plein quitté sans réponse (Accueil, autre appli ou écran éteint)
+21/12 11:16:16  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+21/12 11:16:17  écran plein de nouveau visible
+21/12 11:16:21  écran plein quitté sans réponse (Accueil, autre appli ou écran éteint)
+21/12 11:16:21  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+21/12 11:18:42  écran plein de nouveau visible
+21/12 11:18:48  écran plein quitté sans réponse (Accueil, autre appli ou écran éteint)
+21/12 11:18:48  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+21/12 11:27:02  écran plein de nouveau visible
+21/12 11:27:04  pop-up réduit en bouton « Au cours d'un choc toxique, que faut-il admin… » [note 1795548655623, ord 0, paquet 2020 – Intoxications médicamenteuses et drogues récréatives, ouvre 1792268438701]
+21/12 11:27:04  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 11:29:47  carte rouverte depuis le bouton
+21/12 11:29:54  réponse affichée après 169 s « Au cours d'un choc toxique, que faut-il admin… » [note 1795548655623, ord 0, paquet 2020 – Intoxications médicamenteuses et drogues récréatives, ouvre 1792268438701]
+21/12 11:29:54  modèle IA : verdict PARTIEL → SENS (proximité 0,98)
+21/12 11:29:54  réponse tapée jugée SENS « Au cours d'un choc toxique, que faut-il admin… » [note 1795548655623, ord 0, paquet 2020 – Intoxications médicamenteuses et drogues récréatives, ouvre 1792268438701]
+21/12 11:29:54  AnkiDroid pas encore prêt (autres questions, essai 1/4) : Collection accessed before AnkiDroidApp was initialized
+21/12 11:29:56  après la note, tête de file du paquet ouvert : note 1794469039436, ord 0, délais [⁨10⁩m, ⁨3.1⁩mo, ⁨4.8⁩mo, ⁨8.3⁩mo]
+21/12 11:29:56  noté Correct en 171 s « Au cours d'un choc toxique, que faut-il admin… » [note 1795548655623, ord 0, paquet 2020 – Intoxications médicamenteuses et drogues récréatives, ouvre 1792268438701] → Enregistré ✓
+21/12 11:29:56  message d'attention (progres) : progres-02
+21/12 11:29:56  tirage : paquet 1792268438701 (choix fixe), tête de file note 1794469039436 ord 0, délais [⁨10⁩m, ⁨3.1⁩mo, ⁨4.8⁩mo, ⁨8.3⁩mo]
+21/12 11:29:56  enchaînement : question suivante « Quel geste neurochirurgical est le plus souve… » [note 1794469039436, ord 0, paquet Encéphalites et abcès cérébraux, ouvre 1792268438701]
+21/12 11:30:15  réponse affichée après 19 s « Quel geste neurochirurgical est le plus souve… » [note 1794469039436, ord 0, paquet Encéphalites et abcès cérébraux, ouvre 1792268438701]
+21/12 11:30:16  réponse tapée jugée FAUX « Quel geste neurochirurgical est le plus souve… » [note 1794469039436, ord 0, paquet Encéphalites et abcès cérébraux, ouvre 1792268438701]
+21/12 11:30:46  après la note, tête de file du paquet ouvert : note 1794428476177, ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨23⁩d, ⁨26⁩d]
+21/12 11:30:46  noté Difficile en 49 s « Quel geste neurochirurgical est le plus souve… » [note 1794469039436, ord 0, paquet Encéphalites et abcès cérébraux, ouvre 1792268438701] → Enregistré ✓
+21/12 11:30:47  excursion : aucune voisine due pour « Quel geste neurochirurgical est le plus souve… » [note 1794469039436, ord 0, paquet Encéphalites et abcès cérébraux, ouvre 1792268438701]
+21/12 11:30:47  tirage : paquet 1792268438701 (choix fixe), tête de file note 1794428476177 ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨23⁩d, ⁨26⁩d]
+21/12 11:30:47  enchaînement : question suivante « Patient avec LVAD sous AVK, procédure à risqu… » [note 1794428476177, ord 0, paquet 2026 – Anticoagulants et procédure invasive programmée, ouvre 1792268438701]
+21/12 11:31:17  réponse affichée après 30 s « Patient avec LVAD sous AVK, procédure à risqu… » [note 1794428476177, ord 0, paquet 2026 – Anticoagulants et procédure invasive programmée, ouvre 1792268438701]
+21/12 11:31:17  réponse tapée jugée FAUX « Patient avec LVAD sous AVK, procédure à risqu… » [note 1794428476177, ord 0, paquet 2026 – Anticoagulants et procédure invasive programmée, ouvre 1792268438701]
+21/12 11:31:32  Vera : capture 377311 octets, galerie content://media/external/images/media/1000311725
+21/12 11:31:32  Vera : ouverture (texte 85 caractères, capture prête, galerie content://media/external/images/media/1000311725, réglage 2, carte 1794428476177, provider content://fr.mar.questionflash.capture/carte.png, Android 37)
+21/12 11:31:32  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+21/12 11:31:32  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 11:31:40  Vera : sélecteur de fichier déclenché par l'appli → rien (onShowFileChooser appelé 0 fois)
+21/12 11:32:27  Vera : onShowFileChooser APPELÉ (#1) types=image/jpeg|image/png|image/gif|image/webp|application/pdf|text/plain|application/vnd.openxmlformats-officedocument.wordprocessingml.document mode=1 camera=false réglage=2 capture=377311 octets
+21/12 11:32:27  Vera : fichier proposé à la page : content://fr.mar.questionflash.capture/carte.png → ouvert, 377311 octets, type image/png
+21/12 11:34:22  Vera : échange enregistré (carte 1794428476177, 3000 caractères, ⚠ à vérifier toi-même) — aucune carte n'a été corrigée
+21/12 11:34:25  carte rouverte depuis le bouton
+21/12 11:35:08  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+21/12 11:35:08  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 11:36:48  Vera : fermée, onShowFileChooser appelé 1 fois
+21/12 11:36:49  carte rouverte depuis le bouton
+21/12 11:36:57  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+21/12 11:36:57  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 11:40:38  carte rouverte depuis le bouton
+21/12 11:40:43  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 11:40:44  après la note, tête de file du paquet ouvert : note 1795161996050, ord 0, délais [⁨10⁩m, ⁨3.2⁩mo, ⁨4.8⁩mo, ⁨8.4⁩mo]
+21/12 11:40:44  noté Correct en 592 s « Patient avec LVAD sous AVK, procédure à risqu… » [note 1794428476177, ord 0, paquet 2026 – Anticoagulants et procédure invasive programmée, ouvre 1792268438701] → Enregistré ✓
+21/12 11:40:44  excursion : aucune voisine due pour « Patient avec LVAD sous AVK, procédure à risqu… » [note 1794428476177, ord 0, paquet 2026 – Anticoagulants et procédure invasive programmée, ouvre 1792268438701]
+21/12 11:40:44  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795161996050 ord 0, délais [⁨10⁩m, ⁨3.2⁩mo, ⁨4.8⁩mo, ⁨8.4⁩mo]
+21/12 11:40:44  enchaînement : question suivante « Règle d'or n°1 (suite) : en cas de pneumonie,… » [note 1795161996050, ord 0, paquet Règles d'or de l'antibiogramme (CASFM 2016), ouvre 1792268438701]
+21/12 11:40:57  « Je ne sais pas » après 12 s « Règle d'or n°1 (suite) : en cas de pneumonie,… » [note 1795161996050, ord 0, paquet Règles d'or de l'antibiogramme (CASFM 2016), ouvre 1792268438701]
+21/12 11:41:12  écran éteint avec une carte en attente
+21/12 11:42:28  écran éteint avec une carte en attente
+21/12 11:42:34  après la note, tête de file du paquet ouvert : note 1794469039802, ord 0, délais [⁨10⁩m, ⁨3.5⁩mo, ⁨5.3⁩mo, ⁨9.1⁩mo]
+21/12 11:42:34  noté À revoir en 109 s « Règle d'or n°1 (suite) : en cas de pneumonie,… » [note 1795161996050, ord 0, paquet Règles d'or de l'antibiogramme (CASFM 2016), ouvre 1792268438701] → Enregistré ✓
+21/12 11:42:35  excursion : aucune voisine due pour « Règle d'or n°1 (suite) : en cas de pneumonie,… » [note 1795161996050, ord 0, paquet Règles d'or de l'antibiogramme (CASFM 2016), ouvre 1792268438701]
+21/12 11:42:35  tirage : paquet 1792268438701 (choix fixe), tête de file note 1794469039802 ord 0, délais [⁨10⁩m, ⁨3.5⁩mo, ⁨5.3⁩mo, ⁨9.1⁩mo]
+21/12 11:42:35  enchaînement : question suivante « Chez l'enfant de plus de 3 mois, quelle antib… » [note 1794469039802, ord 0, paquet Infections ostéo-articulaires, ouvre 1792268438701]
+21/12 11:42:42  écran éteint avec une carte en attente
+21/12 11:42:55  écran éteint avec une carte en attente
+21/12 11:44:13  texte de la reco : spilf_groupe_recos_arthrites_2023 p. 16
+21/12 11:44:16  carte précédente revue « Règle d'or n°1 (suite) : en cas de pneumonie,… » [note 1795161996050, ord 0, paquet Règles d'or de l'antibiogramme (CASFM 2016), ouvre 1792268438701] : recommandation 425 car., argumentaire 807 car.
+21/12 11:45:43  délai de réouverture écoulé : endormi=false, réduite=true
+21/12 11:45:43  carte rouverte depuis le bouton
+21/12 11:46:28  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 11:51:28  délai de réouverture écoulé : endormi=false, réduite=true
+21/12 11:51:28  carte rouverte depuis le bouton
+21/12 11:51:30  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 11:52:04  écran éteint avec une carte en attente
+21/12 11:52:12  écran éteint avec une carte en attente
+21/12 11:53:57  écran éteint avec une carte en attente
+21/12 11:56:30  délai de réouverture écoulé : endormi=false, réduite=true
+21/12 11:56:30  carte rouverte depuis le bouton
+21/12 11:56:32  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 11:57:00  écran éteint avec une carte en attente
+21/12 12:00:23  la carte précédente attend encore à l'écran, pas de nouvelle carte.
+21/12 12:01:32  délai de réouverture écoulé : endormi=false, réduite=true
+21/12 12:01:32  carte rouverte depuis le bouton
+21/12 12:01:38  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 12:05:49  écran éteint avec une carte en attente
+21/12 12:06:38  délai de réouverture écoulé : endormi=true, réduite=true
+21/12 12:06:38  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+21/12 12:09:51  écran éteint avec une carte en attente
+21/12 12:10:04  écran éteint avec une carte en attente
+21/12 12:11:38  délai de réouverture écoulé : endormi=true, réduite=true
+21/12 12:11:38  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+21/12 12:12:12  écran éteint avec une carte en attente
+21/12 12:15:10  écran éteint avec une carte en attente
+21/12 12:16:38  délai de réouverture écoulé : endormi=true, réduite=true
+21/12 12:16:38  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+21/12 12:21:38  délai de réouverture écoulé : endormi=true, réduite=true
+21/12 12:21:38  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+21/12 12:23:15  écran éteint avec une carte en attente
+21/12 12:23:33  écran éteint avec une carte en attente
+21/12 12:24:42  écran éteint avec une carte en attente
+21/12 12:26:38  délai de réouverture écoulé : endormi=true, réduite=true
+21/12 12:26:38  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+21/12 12:27:59  écran éteint avec une carte en attente
+21/12 12:30:18  écran éteint avec une carte en attente
+21/12 12:30:40  écran éteint avec une carte en attente
+21/12 12:31:41  délai de réouverture écoulé : endormi=true, réduite=true
+21/12 12:31:41  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+21/12 12:33:37  écran éteint avec une carte en attente
+21/12 12:34:35  écran éteint avec une carte en attente
+21/12 12:35:59  écran éteint avec une carte en attente
+21/12 12:36:41  délai de réouverture écoulé : endormi=true, réduite=true
+21/12 12:36:41  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+21/12 12:37:29  écran éteint avec une carte en attente
+21/12 12:39:51  écran éteint avec une carte en attente
+21/12 12:42:08  délai de réouverture écoulé : endormi=false, réduite=true
+21/12 12:42:08  carte rouverte depuis le bouton
+21/12 12:42:55  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 12:44:45  la carte précédente attend encore à l'écran, pas de nouvelle carte.
+21/12 12:47:55  délai de réouverture écoulé : endormi=false, réduite=true
+21/12 12:47:55  carte rouverte depuis le bouton
+21/12 12:48:04  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 12:53:04  délai de réouverture écoulé : endormi=false, réduite=true
+21/12 12:53:05  carte rouverte depuis le bouton
+21/12 12:53:07  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 12:58:07  délai de réouverture écoulé : endormi=false, réduite=true
+21/12 12:58:07  carte rouverte depuis le bouton
+21/12 12:58:16  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 13:03:16  délai de réouverture écoulé : endormi=false, réduite=true
+21/12 13:03:16  carte rouverte depuis le bouton
+21/12 13:11:16  « Je ne sais pas » après 5321 s « Chez l'enfant de plus de 3 mois, quelle antib… » [note 1794469039802, ord 0, paquet Infections ostéo-articulaires, ouvre 1792268438701]
+21/12 13:11:50  question passée (bouton Suivante) « Chez l'enfant de plus de 3 mois, quelle antib… » [note 1794469039802, ord 0, paquet Infections ostéo-articulaires, ouvre 1792268438701]
+21/12 13:11:51  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795161996050 ord 0, délais [⁨10⁩m, ⁨15⁩m, ⁨4⁩d, ⁨8⁩d]
+21/12 13:11:51  enchaînement : question suivante « Règle d'or n°1 (suite) : en cas de pneumonie,… » [note 1795161996050, ord 0, paquet Règles d'or de l'antibiogramme (CASFM 2016), ouvre 1792268438701]
+21/12 13:11:53  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 13:16:53  délai de réouverture écoulé : endormi=false, réduite=true
+21/12 13:16:53  carte rouverte depuis le bouton
+21/12 13:17:16  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 13:22:16  délai de réouverture écoulé : endormi=false, réduite=true
+21/12 13:22:16  carte rouverte depuis le bouton
+21/12 13:23:35  écran éteint avec une carte en attente, retour programmé
+21/12 13:26:48  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 13:29:59  la carte précédente attend encore à l'écran, pas de nouvelle carte.
+21/12 13:31:39  écran éteint avec une carte en attente
+21/12 13:31:48  délai de réouverture écoulé : endormi=true, réduite=true
+21/12 13:31:48  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+21/12 13:36:52  écran éteint avec une carte en attente
+21/12 13:37:09  écran éteint avec une carte en attente
+21/12 13:37:51  délai de réouverture écoulé : endormi=false, réduite=true
+21/12 13:37:51  carte rouverte depuis le bouton
+21/12 13:37:52  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 13:38:37  écran éteint avec une carte en attente
+21/12 13:41:03  écran éteint avec une carte en attente
+21/12 13:41:41  écran éteint avec une carte en attente
+21/12 13:42:55  délai de réouverture écoulé : endormi=true, réduite=true
+21/12 13:42:55  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+21/12 13:43:30  écran éteint avec une carte en attente
+21/12 13:45:00  écran éteint avec une carte en attente
+21/12 13:45:39  écran éteint avec une carte en attente
+21/12 13:48:14  délai de réouverture écoulé : endormi=false, réduite=true
+21/12 13:48:14  carte rouverte depuis le bouton
+21/12 13:48:27  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 13:53:27  délai de réouverture écoulé : endormi=false, réduite=true
+21/12 13:53:27  carte rouverte depuis le bouton
+21/12 13:53:29  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 13:58:29  délai de réouverture écoulé : endormi=false, réduite=true
+21/12 13:58:29  carte rouverte depuis le bouton
+21/12 13:58:30  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 14:03:30  délai de réouverture écoulé : endormi=false, réduite=true
+21/12 14:03:30  carte rouverte depuis le bouton
+21/12 14:03:31  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 14:08:31  délai de réouverture écoulé : endormi=false, réduite=true
+21/12 14:08:31  carte rouverte depuis le bouton
+21/12 14:11:39  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 14:16:39  délai de réouverture écoulé : endormi=false, réduite=true
+21/12 14:16:39  carte rouverte depuis le bouton
+21/12 14:17:07  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 14:22:07  délai de réouverture écoulé : endormi=false, réduite=true
+21/12 14:22:07  carte rouverte depuis le bouton
+21/12 14:23:25  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 14:28:25  délai de réouverture écoulé : endormi=false, réduite=true
+21/12 14:28:26  carte rouverte depuis le bouton
+21/12 14:28:27  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 14:33:27  délai de réouverture écoulé : endormi=false, réduite=true
+21/12 14:33:27  carte rouverte depuis le bouton
+21/12 14:33:29  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 14:34:58  la carte précédente attend encore à l'écran, pas de nouvelle carte.
+21/12 14:38:29  délai de réouverture écoulé : endormi=false, réduite=true
+21/12 14:38:29  carte rouverte depuis le bouton
+21/12 14:38:31  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 14:42:29  écran éteint avec une carte en attente
+21/12 14:43:06  écran éteint avec une carte en attente
+21/12 14:43:31  délai de réouverture écoulé : endormi=true, réduite=true
+21/12 14:43:31  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+21/12 14:44:25  écran éteint avec une carte en attente
+21/12 14:48:09  carte rouverte depuis le bouton
+21/12 14:48:12  ouverture de Question Flash depuis la carte « Règle d'or n°1 (suite) : en cas de pneumonie,… » [note 1795161996050, ord 0, paquet Règles d'or de l'antibiogramme (CASFM 2016), ouvre 1792268438701]
+21/12 14:48:12  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 14:48:12  envoi du soir programmé pour le 21/12 à 22:30
+21/12 14:48:20  carte rouverte depuis le bouton
+21/12 14:48:21  carte réduite en bouton, réouverture prévue dans 5 min
+21/12 14:48:22  carte rouverte depuis le bouton
+21/12 14:48:26  appui sur la carte → AnkiDroid, sans note « Règle d'or n°1 (suite) : en cas de pneumonie,… » [note 1795161996050, ord 0, paquet Règles d'or de l'antibiogramme (CASFM 2016), ouvre 1792268438701]
+21/12 14:48:26  ouverture d'AnkiDroid sur le paquet 1792268438701
+21/12 14:48:26  pop-up retiré
+21/12 14:48:26  service de premier plan arrêté
+21/12 14:48:26  contrôle avant AnkiDroid, note 1795161996050 ord 0 : même carte en tête de file ✓ (tête : note 1795161996050, ord 0, délais [⁨10⁩m, ⁨15⁩m, ⁨4⁩d, ⁨8⁩d])
+21/12 22:30:08  envoi du soir déclenché (alarme)
