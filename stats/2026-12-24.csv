@@ -1,0 +1,17 @@
+debut_ms;note_id;ord;paquet;reflexion_ms;lecture_ms;argumentaire_vu_en_entier;issue;note_donnee;verdict_tape
+1798097430385;1795161996050;0;MAR::Livres::Guide des bactéries pathogènes (2017)::Règles d'or de l'antibiogramme (CASFM 2016);7987;0;-1;FERMEE;0;
+1798099389405;1793820157866;0;MAR::SFAR::2024 – Prévention des erreurs médicamenteuses;3335;0;-1;FERMEE;0;
+1798107664452;1793820157866;0;MAR::SFAR::2024 – Prévention des erreurs médicamenteuses;91198;0;-1;ANKI;0;
+1798119692322;1793820157866;0;MAR::SFAR::2024 – Prévention des erreurs médicamenteuses;5513;2770;1;NOTEE;2;NESAIT
+1798122618329;1793820157866;0;MAR::SFAR::2024 – Prévention des erreurs médicamenteuses;2839;0;-1;FERMEE;0;
+1798122676885;1793820157866;0;MAR::SFAR::2024 – Prévention des erreurs médicamenteuses;5404;3126;1;NOTEE;3;NESAIT
+1798122685807;1794158587849;0;MAR::SFAR::2016 – Traumatisé crânien grave (phase précoce);21186;29327;1;NOTEE;2;FAUX
+1798122737468;1793730367729;0;MAR::SFAR::2025 – TCE, prise en charge neurochirurgicale initiale;22606;6636;1;NOTEE;2;JUSTE
+1798127954189;1793789163346;0;MAR::SFAR::2020 – Pré-éclampsie sévère;3227;68525;1;ANKI;0;NONECRITE
+1798131075790;1793789163346;0;MAR::SFAR::2020 – Pré-éclampsie sévère;10774;3218;1;SANS_NOTE;0;JUSTE
+1798131155438;1793789163346;0;MAR::SFAR::2020 – Pré-éclampsie sévère;3026;24989;1;NOTEE;3;JUSTE
+1798131316964;1794469039034;0;MAR::Infectio::Bon usage – aminosides, fluoroquinolones, macrolides;4538;21216;1;NOTEE;2;NESAIT
+1798140114108;1794428476423;0;MAR::SFAR::2026 – Sédation procédurale aux urgences;13384;14428;1;NOTEE;2;FAUX
+1798140143151;1795567816734;0;MAR::Livres::MAPAR 2025::Blocs du membre supérieur – Bloc du plexus brachial par abord supraclaviculaire (BSC);5539;6516;1;NOTEE;2;NESAIT
+1798140171520;1794161643306;0;MAR::SFAR::2015 – Chirurgie ambulatoire en proctologie;4065;6046;1;NOTEE;4;NESAIT
+1798140182192;1795566940723;0;MAR::SRLF::2023 – Pneumothorax spontané;6438;32211;1;NOTEE;1;NESAIT
