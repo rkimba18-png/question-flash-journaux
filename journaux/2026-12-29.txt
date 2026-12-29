@@ -1,17 +1,9 @@
-=== Question Flash — journal exporté le 29/12/2026 22:31 ===
+=== Question Flash — journal exporté le 29/12/2026 22:56 ===
 Appli 1.0.69 · AnkiDroid 2.25.3 · Android 17 (SDK 37) · Nothing A059
-Réglages : actif=false, intervalle=45 min, plage=8h-22h, paquet=Tous les paquets (-2), popup=false, verrou=true, ouvrirAnki=false, chrono=120s, rouvrirBouton=5min, son=Silencieux, réveil=true, pasDansAnki=true, enchaîner=true, bilans=Bilan du soir
+Réglages : actif=true, intervalle=45 min, plage=8h-22h, paquet=Tous les paquets (-2), popup=false, verrou=true, ouvrirAnki=false, chrono=120s, rouvrirBouton=10min, son=Silencieux, réveil=true, pasDansAnki=true, enchaîner=true, bilans=Bilan du soir
 Autorisations : AnkiDroid=true, superposition=true, pleinÉcran=true, usage=true
-État : tâche programmée=false, pop-up=false, écran plein ouvert=false (visible=false), carte en attente=note 1794469637393 ord 0 (popup), Ne pas déranger=false, batterie sans restriction=true
+État : tâche programmée=true, pop-up=false, écran plein ouvert=false (visible=false), carte en attente=note 1794469637393 ord 0 (popup), Ne pas déranger=false, batterie sans restriction=true
 --- événements (du plus ancien au plus récent) ---
-27/12 21:13:26  délai de réouverture écoulé : endormi=true, réduite=true
-27/12 21:13:26  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-27/12 21:20:17  bilan du soir envoyé
-27/12 21:20:17  la carte précédente attend encore à l'écran, pas de nouvelle carte.
-27/12 21:20:59  délai de réouverture écoulé : endormi=true, réduite=true
-27/12 21:20:59  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-27/12 21:22:23  écran éteint avec une carte en attente
-27/12 21:22:35  écran éteint avec une carte en attente
 27/12 21:23:40  écran éteint avec une carte en attente
 27/12 21:26:07  délai de réouverture écoulé : endormi=false, réduite=true
 27/12 21:26:07  carte rouverte depuis le bouton
@@ -604,3 +596,11 @@ Autorisations : AnkiDroid=true, superposition=true, pleinÉcran=true, usage=true
 29/12 22:30:42  index IA : voisins calculés : 22500 / 27240 notes
 29/12 22:30:55  index IA : voisins calculés : 25000 / 27240 notes
 29/12 22:31:13  envoi du soir déclenché (alarme)
+29/12 22:31:15  index IA : Index prêt : 27240 notes, 26552 avec des voisins, calculé en 201 s.
+29/12 22:31:24  envoi du journal : Journal envoyé ✓ (29/12 22:31) : journaux, stats et verdicts du 2026-12-29.
+29/12 22:31:24  envoi du soir programmé pour le 30/12 à 22:30
+29/12 22:31:32  modèle IA : Cartes lues par le modèle : 27240 (9 s).
+29/12 22:54:45  envoi du soir programmé pour le 30/12 à 22:30
+29/12 22:54:45  règles de lecture appliquées (version 2, 1 groupes)
+29/12 22:55:56  bilan du soir envoyé
+29/12 22:55:56  hors plage horaire, rien envoyé.
