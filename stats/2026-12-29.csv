@@ -1,1 +1,11 @@
 debut_ms;note_id;ord;paquet;reflexion_ms;lecture_ms;argumentaire_vu_en_entier;issue;note_donnee;verdict_tape
+1798575405225;1794469637681;0;MAR::SRLF::2014 – Réduction des antibiotiques en réanimation;16308;34612;1;NOTEE;2;FAUX
+1798575457298;1794428476133;0;MAR::SFAR::2026 – Anticoagulants et procédure invasive programmée;21711;53557;1;NOTEE;3;FAUX
+1798575548979;1794469039998;0;MAR::Infectio::Méningites et méningocoque;72;0;-1;FERMEE;0;
+1798575614902;1794469039998;0;MAR::Infectio::Méningites et méningocoque;24196;30043;1;NOTEE;2;FAUX
+1798575670504;1794076742869;0;MAR::SFAR::2019 – TIH (GIHP/GFHT);15475;5288;1;NOTEE;3;JUSTE
+1798575692024;1794597806593;0;MAR::Recos SFAR::2008 – Douleur postopératoire;5878;47167;1;NOTEE;3;FAUX
+1798575746492;1795600851860;0;MAR::Physiologie::A – Débit cardiaque;28652;30129;1;NOTEE;2;NESAIT
+1798575806233;1795567816676;0;MAR::Livres::MAPAR 2025::Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux;6151;4255;1;NOTEE;2;NESAIT
+1798575817341;1795247050478;0;MAR::Livres::MAPAR 2025::Anesthésie – Évaluation respiratoire préopératoire;5452;17966;1;NOTEE;3;NESAIT
+1798575841471;1794489955159;0;MAR::ESICM::2025 – Choc et monitorage hémodynamique;15810;6107;1;NOTEE;2;FAUX
