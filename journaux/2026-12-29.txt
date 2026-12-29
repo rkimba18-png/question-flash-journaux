@@ -1,165 +1,9 @@
-=== Question Flash — journal exporté le 29/12/2026 20:22 ===
-Appli 1.0.68 · AnkiDroid 2.25.3 · Android 17 (SDK 37) · Nothing A059
+=== Question Flash — journal exporté le 29/12/2026 22:31 ===
+Appli 1.0.69 · AnkiDroid 2.25.3 · Android 17 (SDK 37) · Nothing A059
 Réglages : actif=false, intervalle=45 min, plage=8h-22h, paquet=Tous les paquets (-2), popup=false, verrou=true, ouvrirAnki=false, chrono=120s, rouvrirBouton=5min, son=Silencieux, réveil=true, pasDansAnki=true, enchaîner=true, bilans=Bilan du soir
 Autorisations : AnkiDroid=true, superposition=true, pleinÉcran=true, usage=true
-État : tâche programmée=false, pop-up=false, écran plein ouvert=false (visible=false), carte en attente=note 1794469637681 ord 0 (popup), Ne pas déranger=false, batterie sans restriction=true
+État : tâche programmée=false, pop-up=false, écran plein ouvert=false (visible=false), carte en attente=note 1794469637393 ord 0 (popup), Ne pas déranger=false, batterie sans restriction=true
 --- événements (du plus ancien au plus récent) ---
-27/12 18:37:49  carte rouverte depuis le bouton
-27/12 18:37:54  carte réduite en bouton, réouverture prévue dans 5 min
-27/12 18:40:52  écran éteint avec une carte en attente
-27/12 18:41:09  écran éteint avec une carte en attente
-27/12 18:42:54  délai de réouverture écoulé : endormi=false, réduite=true
-27/12 18:42:54  carte rouverte depuis le bouton
-27/12 18:43:07  réponse affichée après 5967 s « Quelle précaution prendre avant les soins res… » [note 1795638174283, ord 0, paquet 2004 – Traumatisme vertébro-médullaire, ouvre 1792268438701]
-27/12 18:43:07  règles de lecture appliquées (version 1, 0 groupes)
-27/12 18:43:08  modèle IA : verdict PARTIEL → SENS (proximité 0,94)
-27/12 18:43:08  réponse tapée jugée SENS « Quelle précaution prendre avant les soins res… » [note 1795638174283, ord 0, paquet 2004 – Traumatisme vertébro-médullaire, ouvre 1792268438701]
-27/12 18:43:11  après la note, tête de file du paquet ouvert : note 1795161996050, ord 0, délais [⁨10⁩m, ⁨15⁩m, ⁨12⁩d, ⁨17⁩d]
-27/12 18:43:11  noté Correct en 5970 s « Quelle précaution prendre avant les soins res… » [note 1795638174283, ord 0, paquet 2004 – Traumatisme vertébro-médullaire, ouvre 1792268438701] → Enregistré ✓
-27/12 18:43:11  message d'attention (retard) : retard-02
-27/12 18:43:11  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795160752041 ord 0, délais [⁨10⁩m, ⁨3.5⁩mo, ⁨5.4⁩mo, ⁨9.4⁩mo]
-27/12 18:43:11  enchaînement : question suivante « Quelles sont les caractéristiques de l’acide … » [note 1795160752041, ord 0, paquet Partie IV – Acide fusidique, ouvre 1792268438701]
-27/12 18:43:11  message bloquant affiché (15 s) : retard-02
-27/12 18:43:32  « Je ne sais pas » après 21 s « Quelles sont les caractéristiques de l’acide … » [note 1795160752041, ord 0, paquet Partie IV – Acide fusidique, ouvre 1792268438701]
-27/12 18:43:40  gel note 1795160752041 via colonne « suspended » : lignes=1, vérifié=true
-27/12 18:43:40  carte gelée (suspendue) « Quelles sont les caractéristiques de l’acide … » [note 1795160752041, ord 0, paquet Partie IV – Acide fusidique, ouvre 1792268438701]
-27/12 18:43:40  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795547155033 ord 0, délais [⁨10⁩m, ⁨3.3⁩mo, ⁨5.1⁩mo, ⁨8.9⁩mo]
-27/12 18:43:40  enchaînement : question suivante « Citez les causes de diminution de la fraction… » [note 1795547155033, ord 0, paquet 2015 – Connaissances fondamentales, ouvre 1792268438701]
-27/12 18:43:46  « Je ne sais pas » après 6 s « Citez les causes de diminution de la fraction… » [note 1795547155033, ord 0, paquet 2015 – Connaissances fondamentales, ouvre 1792268438701]
-27/12 18:43:55  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-27/12 18:43:55  carte réduite en bouton, réouverture prévue dans 5 min
-27/12 18:48:55  délai de réouverture écoulé : endormi=false, réduite=true
-27/12 18:48:55  carte rouverte depuis le bouton
-27/12 18:48:56  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-27/12 18:48:56  carte réduite en bouton, réouverture prévue dans 5 min
-27/12 18:50:21  écran éteint avec une carte en attente
-27/12 18:52:42  écran éteint avec une carte en attente
-27/12 18:53:07  écran éteint avec une carte en attente
-27/12 18:53:55  écran éteint avec une carte en attente
-27/12 18:53:56  délai de réouverture écoulé : endormi=true, réduite=true
-27/12 18:53:56  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-27/12 18:59:01  délai de réouverture écoulé : endormi=false, réduite=true
-27/12 18:59:01  carte rouverte depuis le bouton
-27/12 18:59:02  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-27/12 18:59:03  carte réduite en bouton, réouverture prévue dans 5 min
-27/12 18:59:12  suivi AnkiDroid : 1 carte(s) étudiée(s) dans AnkiDroid depuis le dernier relevé
-27/12 19:01:49  écran éteint avec une carte en attente
-27/12 19:03:06  écran éteint avec une carte en attente
-27/12 19:04:03  délai de réouverture écoulé : endormi=true, réduite=true
-27/12 19:04:03  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-27/12 19:04:20  la carte précédente attend encore à l'écran, pas de nouvelle carte.
-27/12 19:05:33  écran éteint avec une carte en attente
-27/12 19:06:45  écran éteint avec une carte en attente
-27/12 19:09:03  délai de réouverture écoulé : endormi=true, réduite=true
-27/12 19:09:03  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-27/12 19:09:44  écran éteint avec une carte en attente
-27/12 19:14:03  délai de réouverture écoulé : endormi=true, réduite=true
-27/12 19:14:03  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-27/12 19:14:14  écran éteint avec une carte en attente
-27/12 19:19:03  délai de réouverture écoulé : endormi=false, réduite=true
-27/12 19:19:03  carte rouverte depuis le bouton
-27/12 19:19:04  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-27/12 19:19:04  carte réduite en bouton, réouverture prévue dans 5 min
-27/12 19:24:04  délai de réouverture écoulé : endormi=false, réduite=true
-27/12 19:24:04  carte rouverte depuis le bouton
-27/12 19:24:06  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-27/12 19:24:06  carte réduite en bouton, réouverture prévue dans 5 min
-27/12 19:29:06  délai de réouverture écoulé : endormi=false, réduite=true
-27/12 19:29:06  carte rouverte depuis le bouton
-27/12 19:29:07  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-27/12 19:29:07  carte réduite en bouton, réouverture prévue dans 5 min
-27/12 19:34:07  délai de réouverture écoulé : endormi=false, réduite=true
-27/12 19:34:07  carte rouverte depuis le bouton
-27/12 19:34:09  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-27/12 19:34:09  carte réduite en bouton, réouverture prévue dans 5 min
-27/12 19:39:09  délai de réouverture écoulé : endormi=false, réduite=true
-27/12 19:39:09  carte rouverte depuis le bouton
-27/12 19:39:11  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-27/12 19:39:11  carte réduite en bouton, réouverture prévue dans 5 min
-27/12 19:44:11  délai de réouverture écoulé : endormi=false, réduite=true
-27/12 19:44:11  carte rouverte depuis le bouton
-27/12 19:44:13  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-27/12 19:44:13  carte réduite en bouton, réouverture prévue dans 5 min
-27/12 19:48:17  écran éteint avec une carte en attente
-27/12 19:49:11  la carte précédente attend encore à l'écran, pas de nouvelle carte.
-27/12 19:49:13  délai de réouverture écoulé : endormi=false, réduite=true
-27/12 19:49:13  carte rouverte depuis le bouton
-27/12 19:49:14  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-27/12 19:49:14  carte réduite en bouton, réouverture prévue dans 5 min
-27/12 19:49:17  écran éteint avec une carte en attente
-27/12 19:54:14  délai de réouverture écoulé : endormi=false, réduite=true
-27/12 19:54:14  carte rouverte depuis le bouton
-27/12 19:54:18  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-27/12 19:54:18  carte réduite en bouton, réouverture prévue dans 5 min
-27/12 19:55:03  écran éteint avec une carte en attente
-27/12 19:59:18  délai de réouverture écoulé : endormi=true, réduite=true
-27/12 19:59:18  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-27/12 20:03:07  écran éteint avec une carte en attente
-27/12 20:03:25  écran éteint avec une carte en attente
-27/12 20:04:18  délai de réouverture écoulé : endormi=false, réduite=true
-27/12 20:04:18  carte rouverte depuis le bouton
-27/12 20:04:20  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-27/12 20:04:20  carte réduite en bouton, réouverture prévue dans 5 min
-27/12 20:05:50  écran éteint avec une carte en attente
-27/12 20:06:20  écran éteint avec une carte en attente
-27/12 20:06:51  écran éteint avec une carte en attente
-27/12 20:07:44  écran éteint avec une carte en attente
-27/12 20:09:32  délai de réouverture écoulé : endormi=true, réduite=true
-27/12 20:09:32  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-27/12 20:14:52  écran éteint avec une carte en attente
-27/12 20:14:59  écran éteint avec une carte en attente
-27/12 20:16:14  délai de réouverture écoulé : endormi=false, réduite=true
-27/12 20:16:14  carte rouverte depuis le bouton
-27/12 20:16:15  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-27/12 20:16:15  carte réduite en bouton, réouverture prévue dans 5 min
-27/12 20:18:48  écran éteint avec une carte en attente
-27/12 20:19:30  écran éteint avec une carte en attente
-27/12 20:21:17  délai de réouverture écoulé : endormi=false, réduite=true
-27/12 20:21:17  carte rouverte depuis le bouton
-27/12 20:22:29  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-27/12 20:22:29  carte réduite en bouton, réouverture prévue dans 5 min
-27/12 20:27:29  délai de réouverture écoulé : endormi=false, réduite=true
-27/12 20:27:29  carte rouverte depuis le bouton
-27/12 20:27:31  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-27/12 20:27:31  carte réduite en bouton, réouverture prévue dans 5 min
-27/12 20:32:31  délai de réouverture écoulé : endormi=false, réduite=true
-27/12 20:32:31  carte rouverte depuis le bouton
-27/12 20:32:32  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-27/12 20:32:32  carte réduite en bouton, réouverture prévue dans 5 min
-27/12 20:33:40  écran éteint avec une carte en attente
-27/12 20:34:18  la carte précédente attend encore à l'écran, pas de nouvelle carte.
-27/12 20:34:54  écran éteint avec une carte en attente
-27/12 20:35:11  écran éteint avec une carte en attente
-27/12 20:37:37  délai de réouverture écoulé : endormi=false, réduite=true
-27/12 20:37:37  carte rouverte depuis le bouton
-27/12 20:37:50  écran éteint avec une carte en attente, retour programmé
-27/12 20:37:52  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-27/12 20:37:52  carte réduite en bouton, réouverture prévue dans 5 min
-27/12 20:42:52  délai de réouverture écoulé : endormi=false, réduite=true
-27/12 20:42:52  carte rouverte depuis le bouton
-27/12 20:42:53  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-27/12 20:42:53  carte réduite en bouton, réouverture prévue dans 5 min
-27/12 20:47:49  écran éteint avec une carte en attente
-27/12 20:47:53  délai de réouverture écoulé : endormi=true, réduite=true
-27/12 20:47:53  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-27/12 20:52:59  délai de réouverture écoulé : endormi=false, réduite=true
-27/12 20:52:59  carte rouverte depuis le bouton
-27/12 20:53:07  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-27/12 20:53:07  carte réduite en bouton, réouverture prévue dans 5 min
-27/12 20:58:07  délai de réouverture écoulé : endormi=false, réduite=true
-27/12 20:58:07  carte rouverte depuis le bouton
-27/12 20:58:16  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-27/12 20:58:17  carte réduite en bouton, réouverture prévue dans 5 min
-27/12 21:02:07  écran éteint avec une carte en attente
-27/12 21:02:28  écran éteint avec une carte en attente
-27/12 21:02:56  écran éteint avec une carte en attente
-27/12 21:03:17  délai de réouverture écoulé : endormi=false, réduite=true
-27/12 21:03:17  carte rouverte depuis le bouton
-27/12 21:03:18  chrono en pause (carte réduite ou quittée) avec 0 s restantes
-27/12 21:03:18  carte réduite en bouton, réouverture prévue dans 5 min
-27/12 21:05:23  écran éteint avec une carte en attente
-27/12 21:08:18  délai de réouverture écoulé : endormi=true, réduite=true
-27/12 21:08:18  téléphone verrouillé : carte gardée à l'écran (bouton ?)
 27/12 21:13:26  délai de réouverture écoulé : endormi=true, réduite=true
 27/12 21:13:26  téléphone verrouillé : carte gardée à l'écran (bouton ?)
 27/12 21:20:17  bilan du soir envoyé
@@ -604,3 +448,159 @@ Autorisations : AnkiDroid=true, superposition=true, pleinÉcran=true, usage=true
 29/12 20:22:31  règles de lecture appliquées (version 2, 1 groupes)
 29/12 20:22:31  règles de lecture : Règles mises à jour.
 29/12 20:22:31  Messages : pas de fichier regles/messages.json dans le dépôt (banque intégrée utilisée).
+29/12 20:22:34  envoi du journal : Conflit d'écriture sur stats/2026-12-28.csv (409) : réessaie dans un instant.
+29/12 20:22:46  envoi du journal : Journal envoyé ✓ (29/12 20:22) : journaux, stats et verdicts du 2026-12-29, plus 1 jour en retard.
+29/12 20:22:57  domaines : 27240 notes classées
+29/12 20:23:00  test recherche AnkiDroid : deck:* = 27240 · absurde = -1 · is:new = 26455 · rated:1 = -1 · prop:ivl>=21 = 501 · is:suspended = 18352 · tag:marked = 41 / Verdict : recherche inutilisable — requête refusée par AnkiDroid / Les chiffres tirés d'une recherche restent masqués ; le reste de l'appli fonctionne.
+29/12 21:14:02  observation du lieu : allumée
+29/12 21:14:06  observation du lieu : permission accordée
+29/12 21:16:20  envoi du soir programmé pour le 29/12 à 22:30
+29/12 21:16:20  règles de lecture appliquées (version 2, 1 groupes)
+29/12 21:16:21  mise à jour automatique : v1.0.69 disponible
+29/12 21:16:25  mise à jour : reprise de v1.0.69 à 1198 Ko
+29/12 21:16:41  envoi du soir programmé pour le 29/12 à 22:30
+29/12 21:16:41  règles de lecture appliquées (version 2, 1 groupes)
+29/12 21:16:44  widget : ANSWER « À quel délai maximal faut-il réévaluer l'anti… » [note 1794469637681, ord 0, paquet 2014 – Réduction des antibiotiques en réanimation, ouvre 1792268438701]
+29/12 21:16:44  pop-up affiché « À quel délai maximal faut-il réévaluer l'anti… » [note 1794469637681, ord 0, paquet 2014 – Réduction des antibiotiques en réanimation, ouvre 1792268438701]
+29/12 21:17:00  réponse affichée après 16 s « À quel délai maximal faut-il réévaluer l'anti… » [note 1794469637681, ord 0, paquet 2014 – Réduction des antibiotiques en réanimation, ouvre 1792268438701]
+29/12 21:17:01  réponse tapée jugée FAUX « À quel délai maximal faut-il réévaluer l'anti… » [note 1794469637681, ord 0, paquet 2014 – Réduction des antibiotiques en réanimation, ouvre 1792268438701]
+29/12 21:17:05  verdict corrigé par toi : FAUX → JUSTE « À quel délai maximal faut-il réévaluer l'anti… » [note 1794469637681, ord 0, paquet 2014 – Réduction des antibiotiques en réanimation, ouvre 1792268438701]
+29/12 21:17:36  après la note, tête de file du paquet ouvert : note 1794428476133, ord 0, délais [⁨10⁩m, ⁨15⁩m, ⁨5⁩d, ⁨9⁩d]
+29/12 21:17:36  noté Difficile en 50 s « À quel délai maximal faut-il réévaluer l'anti… » [note 1794469637681, ord 0, paquet 2014 – Réduction des antibiotiques en réanimation, ouvre 1792268438701] → Enregistré ✓
+29/12 21:17:36  excursion : aucune voisine due pour « À quel délai maximal faut-il réévaluer l'anti… » [note 1794469637681, ord 0, paquet 2014 – Réduction des antibiotiques en réanimation, ouvre 1792268438701]
+29/12 21:17:36  tirage : paquet 1792268438701 (choix fixe), tête de file note 1794428476133 ord 0, délais [⁨10⁩m, ⁨15⁩m, ⁨5⁩d, ⁨9⁩d]
+29/12 21:17:36  enchaînement : question suivante « FA sous AOD après une procédure à risque hémo… » [note 1794428476133, ord 0, paquet 2026 – Anticoagulants et procédure invasive programmée, ouvre 1792268438701]
+29/12 21:17:58  réponse affichée après 21 s « FA sous AOD après une procédure à risque hémo… » [note 1794428476133, ord 0, paquet 2026 – Anticoagulants et procédure invasive programmée, ouvre 1792268438701]
+29/12 21:17:58  réponse tapée jugée FAUX « FA sous AOD après une procédure à risque hémo… » [note 1794428476133, ord 0, paquet 2026 – Anticoagulants et procédure invasive programmée, ouvre 1792268438701]
+29/12 21:18:52  après la note, tête de file du paquet ouvert : note 1794575792211, ord 0, délais [⁨10⁩m, ⁨4⁩d, ⁨7⁩d, ⁨13⁩d]
+29/12 21:18:52  noté Correct en 75 s « FA sous AOD après une procédure à risque hémo… » [note 1794428476133, ord 0, paquet 2026 – Anticoagulants et procédure invasive programmée, ouvre 1792268438701] → Enregistré ✓
+29/12 21:18:52  message d'attention (discord) : discord-05
+29/12 21:18:53  excursion : aucune voisine due pour « FA sous AOD après une procédure à risque hémo… » [note 1794428476133, ord 0, paquet 2026 – Anticoagulants et procédure invasive programmée, ouvre 1792268438701]
+29/12 21:18:53  tirage : paquet 1792268438701 (choix fixe), tête de file note 1794469039998 ord 0, délais [⁨10⁩m, ⁨20⁩d, ⁨29⁩d, ⁨1.6⁩mo]
+29/12 21:18:53  enchaînement : question suivante « Dans une suspicion forte de méningite bactéri… » [note 1794469039998, ord 0, paquet Méningites et méningocoque, ouvre 1792268438701]
+29/12 21:18:53  message bloquant affiché (15 s) : discord-05
+29/12 21:19:09  pause de 5 min demandée depuis un message
+29/12 21:19:09  pop-up retiré
+29/12 21:19:09  service de premier plan arrêté
+29/12 21:19:10  widget : ANSWER « Dans une suspicion forte de méningite bactéri… » [note 1794469039998, ord 0, paquet Méningites et méningocoque, ouvre 1792268438701]
+29/12 21:19:10  pop-up affiché « Dans une suspicion forte de méningite bactéri… » [note 1794469039998, ord 0, paquet Méningites et méningocoque, ouvre 1792268438701]
+29/12 21:19:20  carte réduite en bouton, réouverture prévue dans 5 min
+29/12 21:20:24  carte rouverte depuis le bouton
+29/12 21:20:38  réponse affichée après 88 s « Dans une suspicion forte de méningite bactéri… » [note 1794469039998, ord 0, paquet Méningites et méningocoque, ouvre 1792268438701]
+29/12 21:20:38  réponse tapée jugée FAUX « Dans une suspicion forte de méningite bactéri… » [note 1794469039998, ord 0, paquet Méningites et méningocoque, ouvre 1792268438701]
+29/12 21:21:09  après la note, tête de file du paquet ouvert : note 1794575792211, ord 0, délais [⁨10⁩m, ⁨4⁩d, ⁨7⁩d, ⁨13⁩d]
+29/12 21:21:09  noté Difficile en 118 s « Dans une suspicion forte de méningite bactéri… » [note 1794469039998, ord 0, paquet Méningites et méningocoque, ouvre 1792268438701] → Enregistré ✓
+29/12 21:21:09  excursion : aucune voisine due pour « Dans une suspicion forte de méningite bactéri… » [note 1794469039998, ord 0, paquet Méningites et méningocoque, ouvre 1792268438701]
+29/12 21:21:09  tirage : paquet 1792268438701 (choix fixe), tête de file note 1794076742869 ord 0, délais [⁨10⁩m, ⁨7.1⁩mo, ⁨10.2⁩mo, ⁨1.4⁩y]
+29/12 21:21:09  enchaînement : question suivante « Avant de débuter une héparine (HNF ou HBPM), … » [note 1794076742869, ord 0, paquet 2019 – TIH (GIHP/GFHT), ouvre 1792268438701]
+29/12 21:21:25  réponse affichée après 15 s « Avant de débuter une héparine (HNF ou HBPM), … » [note 1794076742869, ord 0, paquet 2019 – TIH (GIHP/GFHT), ouvre 1792268438701]
+29/12 21:21:25  réponse tapée jugée SENS « Avant de débuter une héparine (HNF ou HBPM), … » [note 1794076742869, ord 0, paquet 2019 – TIH (GIHP/GFHT), ouvre 1792268438701]
+29/12 21:21:31  après la note, tête de file du paquet ouvert : note 1794575792211, ord 0, délais [⁨10⁩m, ⁨4⁩d, ⁨7⁩d, ⁨13⁩d]
+29/12 21:21:31  noté Correct en 20 s « Avant de débuter une héparine (HNF ou HBPM), … » [note 1794076742869, ord 0, paquet 2019 – TIH (GIHP/GFHT), ouvre 1792268438701] → Enregistré ✓
+29/12 21:21:31  tirage : paquet 1792268438701 (choix fixe), tête de file note 1794597806593 ord 0, délais [⁨10⁩m, ⁨3.8⁩mo, ⁨6⁩mo, ⁨10.6⁩mo]
+29/12 21:21:31  enchaînement : question suivante « La gabapentine en prémédication est-elle reco… » [note 1794597806593, ord 0, paquet 2008 – Douleur postopératoire, ouvre 1792268438701]
+29/12 21:21:37  réponse affichée après 5 s « La gabapentine en prémédication est-elle reco… » [note 1794597806593, ord 0, paquet 2008 – Douleur postopératoire, ouvre 1792268438701]
+29/12 21:21:37  réponse tapée jugée FAUX « La gabapentine en prémédication est-elle reco… » [note 1794597806593, ord 0, paquet 2008 – Douleur postopératoire, ouvre 1792268438701]
+29/12 21:22:24  après la note, tête de file du paquet ouvert : note 1794575792211, ord 0, délais [⁨10⁩m, ⁨4⁩d, ⁨7⁩d, ⁨13⁩d]
+29/12 21:22:25  noté Correct en 53 s « La gabapentine en prémédication est-elle reco… » [note 1794597806593, ord 0, paquet 2008 – Douleur postopératoire, ouvre 1792268438701] → Enregistré ✓
+29/12 21:22:25  excursion : aucune voisine due pour « La gabapentine en prémédication est-elle reco… » [note 1794597806593, ord 0, paquet 2008 – Douleur postopératoire, ouvre 1792268438701]
+29/12 21:22:26  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795600851860 ord 0, délais [⁨10⁩m, ⁨3.5⁩mo, ⁨5.4⁩mo, ⁨9.5⁩mo]
+29/12 21:22:26  enchaînement : question suivante « Pourquoi le myocarde est-il vulnérable à la t… » [note 1795600851860, ord 0, paquet A – Débit cardiaque, ouvre 1792268438701]
+29/12 21:22:54  « Je ne sais pas » après 28 s « Pourquoi le myocarde est-il vulnérable à la t… » [note 1795600851860, ord 0, paquet A – Débit cardiaque, ouvre 1792268438701]
+29/12 21:23:25  après la note, tête de file du paquet ouvert : note 1794575792211, ord 0, délais [⁨10⁩m, ⁨4⁩d, ⁨7⁩d, ⁨13⁩d]
+29/12 21:23:25  noté Difficile en 58 s « Pourquoi le myocarde est-il vulnérable à la t… » [note 1795600851860, ord 0, paquet A – Débit cardiaque, ouvre 1792268438701] → Enregistré ✓
+29/12 21:23:25  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795567816676 ord 0, délais [⁨10⁩m, ⁨6⁩d, ⁨9⁩d, ⁨15⁩d]
+29/12 21:23:25  enchaînement : question suivante « Quelle est la posologie adulte, pédiatrique e… » [note 1795567816676, ord 0, paquet Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux, ouvre 1792268438701]
+29/12 21:23:31  « Je ne sais pas » après 6 s « Quelle est la posologie adulte, pédiatrique e… » [note 1795567816676, ord 0, paquet Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux, ouvre 1792268438701]
+29/12 21:23:36  après la note, tête de file du paquet ouvert : note 1794575792211, ord 0, délais [⁨10⁩m, ⁨4⁩d, ⁨7⁩d, ⁨13⁩d]
+29/12 21:23:36  noté Difficile en 10 s « Quelle est la posologie adulte, pédiatrique e… » [note 1795567816676, ord 0, paquet Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux, ouvre 1792268438701] → Enregistré ✓
+29/12 21:23:36  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795247050478 ord 0, délais [⁨10⁩m, ⁨3.5⁩mo, ⁨5.4⁩mo, ⁨9.5⁩mo]
+29/12 21:23:36  enchaînement : question suivante « Quel est l'algorithme ACCP d'évaluation du ri… » [note 1795247050478, ord 0, paquet Anesthésie – Évaluation respiratoire préopératoire, ouvre 1792268438701]
+29/12 21:23:42  « Je ne sais pas » après 5 s « Quel est l'algorithme ACCP d'évaluation du ri… » [note 1795247050478, ord 0, paquet Anesthésie – Évaluation respiratoire préopératoire, ouvre 1792268438701]
+29/12 21:24:00  après la note, tête de file du paquet ouvert : note 1794575792211, ord 0, délais [⁨10⁩m, ⁨4⁩d, ⁨7⁩d, ⁨13⁩d]
+29/12 21:24:00  noté Correct en 23 s « Quel est l'algorithme ACCP d'évaluation du ri… » [note 1795247050478, ord 0, paquet Anesthésie – Évaluation respiratoire préopératoire, ouvre 1792268438701] → Enregistré ✓
+29/12 21:24:00  tirage : paquet 1792268438701 (choix fixe), tête de file note 1794489955159 ord 0, délais [⁨10⁩m, ⁨29⁩d, ⁨1.3⁩mo, ⁨2.3⁩mo]
+29/12 21:24:01  enchaînement : question suivante « Chez un patient ventilé en choc, sans respira… » [note 1794489955159, ord 0, paquet 2025 – Choc et monitorage hémodynamique, ouvre 1792268438701]
+29/12 21:24:16  réponse affichée après 15 s « Chez un patient ventilé en choc, sans respira… » [note 1794489955159, ord 0, paquet 2025 – Choc et monitorage hémodynamique, ouvre 1792268438701]
+29/12 21:24:16  réponse tapée jugée FAUX « Chez un patient ventilé en choc, sans respira… » [note 1794489955159, ord 0, paquet 2025 – Choc et monitorage hémodynamique, ouvre 1792268438701]
+29/12 21:24:23  après la note, tête de file du paquet ouvert : note 1794575792211, ord 0, délais [⁨10⁩m, ⁨4⁩d, ⁨7⁩d, ⁨13⁩d]
+29/12 21:24:23  noté Difficile en 21 s « Chez un patient ventilé en choc, sans respira… » [note 1794489955159, ord 0, paquet 2025 – Choc et monitorage hémodynamique, ouvre 1792268438701] → Enregistré ✓
+29/12 21:24:24  excursion : aucune voisine due pour « Chez un patient ventilé en choc, sans respira… » [note 1794489955159, ord 0, paquet 2025 – Choc et monitorage hémodynamique, ouvre 1792268438701]
+29/12 21:24:24  tirage : paquet 1792268438701 (choix fixe), tête de file note 1794469637393 ord 0, délais [⁨10⁩m, ⁨4⁩mo, ⁨6.2⁩mo, ⁨11⁩mo]
+29/12 21:24:24  enchaînement : question suivante « Chez un traumatisé crânien grave en choc hémo… » [note 1794469637393, ord 0, paquet 2014 – Choc hémorragique, ouvre 1792268438701]
+29/12 21:24:35  réponse affichée après 11 s « Chez un traumatisé crânien grave en choc hémo… » [note 1794469637393, ord 0, paquet 2014 – Choc hémorragique, ouvre 1792268438701]
+29/12 21:24:35  réponse tapée jugée EXACT « Chez un traumatisé crânien grave en choc hémo… » [note 1794469637393, ord 0, paquet 2014 – Choc hémorragique, ouvre 1792268438701]
+29/12 21:24:55  Vera : capture 300499 octets, galerie content://media/external/images/media/1000324853
+29/12 21:24:55  Vera : ouverture (texte 85 caractères, capture prête, galerie content://media/external/images/media/1000324853, réglage 2, carte 1794469637393, provider content://fr.mar.questionflash.capture/carte.png, Android 37)
+29/12 21:24:55  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+29/12 21:24:55  carte réduite en bouton, réouverture prévue dans 5 min
+29/12 21:25:02  Vera : rien d'exploitable à enregistrer (page de 0 caractères)
+29/12 21:25:24  Vera : sélecteur de fichier déclenché par l'appli → rien (onShowFileChooser appelé 0 fois)
+29/12 21:25:30  Vera : onShowFileChooser APPELÉ (#1) types=image/jpeg|image/png|image/gif|image/webp|application/pdf|text/plain|application/vnd.openxmlformats-officedocument.wordprocessingml.document mode=1 camera=false réglage=2 capture=300499 octets
+29/12 21:25:30  Vera : fichier proposé à la page : content://fr.mar.questionflash.capture/carte.png → ouvert, 300499 octets, type image/png
+29/12 21:26:11  envoi du soir programmé pour le 29/12 à 22:30
+29/12 21:26:24  mise à jour : reprise de v1.0.69 à 1386 Ko
+29/12 21:29:55  délai de réouverture écoulé : endormi=false, réduite=true
+29/12 21:29:55  carte rouverte depuis le bouton
+29/12 21:29:57  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+29/12 21:29:57  carte réduite en bouton, réouverture prévue dans 5 min
+29/12 21:34:57  délai de réouverture écoulé : endormi=false, réduite=true
+29/12 21:34:57  carte rouverte depuis le bouton
+29/12 21:34:58  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+29/12 21:34:58  carte réduite en bouton, réouverture prévue dans 5 min
+29/12 21:39:58  délai de réouverture écoulé : endormi=false, réduite=true
+29/12 21:39:58  carte rouverte depuis le bouton
+29/12 21:40:00  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+29/12 21:40:00  carte réduite en bouton, réouverture prévue dans 5 min
+29/12 21:45:00  délai de réouverture écoulé : endormi=false, réduite=true
+29/12 21:45:00  carte rouverte depuis le bouton
+29/12 21:45:02  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+29/12 21:45:02  carte réduite en bouton, réouverture prévue dans 5 min
+29/12 21:48:30  widget : ANSWER « Chez un traumatisé crânien grave en choc hémo… » [note 1794469637393, ord 0, paquet 2014 – Choc hémorragique, ouvre 1792268438701]
+29/12 21:48:30  carte rouverte depuis le bouton
+29/12 21:48:33  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+29/12 21:48:33  carte réduite en bouton, réouverture prévue dans 5 min
+29/12 21:48:36  widget : ANSWER « Chez un traumatisé crânien grave en choc hémo… » [note 1794469637393, ord 0, paquet 2014 – Choc hémorragique, ouvre 1792268438701]
+29/12 21:48:36  carte rouverte depuis le bouton
+29/12 21:48:38  chrono en pause (carte réduite ou quittée) avec 0 s restantes
+29/12 21:48:38  carte réduite en bouton, réouverture prévue dans 5 min
+29/12 21:49:59  mise à jour : v1.0.69 téléchargée (73186 Ko), gardée pour l'installation, installation demandée
+29/12 21:50:00  mise à jour : confirmation demandée (fenêtre + notification)
+29/12 21:50:04  mise à jour installée
+29/12 21:50:06  envoi du soir programmé pour le 29/12 à 22:30
+29/12 21:50:06  règles de lecture appliquées (version 2, 1 groupes)
+29/12 21:50:08  test recherche AnkiDroid : deck:* = 27240 · absurde = — · is:new = 26455 · rated:1 = 9 · prop:ivl>=21 = 503 · is:suspended = 18352 · tag:marked = 41 / Verdict : recherche prise en charge ✓ / « — » : curseur nul, c'est-à-dire aucune note trouvée. Ce n'est pas une panne.
+29/12 21:50:20  test recherche AnkiDroid : deck:* = 27240 · absurde = — · is:new = 26455 · rated:1 = 9 · prop:ivl>=21 = 503 · is:suspended = 18352 · tag:marked = 41 / Verdict : recherche prise en charge ✓ / « — » : curseur nul, c'est-à-dire aucune note trouvée. Ce n'est pas une panne.
+29/12 21:51:06  réglages widget : lecture impossible (IllegalStateException)
+29/12 22:27:27  index IA : Lecture des notes dans AnkiDroid…
+29/12 22:27:36  index IA : mots lus : 2500 / 27240 notes
+29/12 22:27:37  index IA : mots lus : 5000 / 27240 notes
+29/12 22:27:38  index IA : mots lus : 7500 / 27240 notes
+29/12 22:27:39  index IA : mots lus : 10000 / 27240 notes
+29/12 22:27:40  index IA : mots lus : 12500 / 27240 notes
+29/12 22:27:41  index IA : mots lus : 15000 / 27240 notes
+29/12 22:27:42  index IA : mots lus : 17500 / 27240 notes
+29/12 22:27:43  index IA : mots lus : 20000 / 27240 notes
+29/12 22:27:46  index IA : mots lus : 22500 / 27240 notes
+29/12 22:27:53  index IA : Lecture des notes dans AnkiDroid…
+29/12 22:28:05  index IA : mots lus : 2500 / 27240 notes
+29/12 22:28:06  index IA : mots lus : 5000 / 27240 notes
+29/12 22:28:08  index IA : mots lus : 7500 / 27240 notes
+29/12 22:28:09  index IA : mots lus : 10000 / 27240 notes
+29/12 22:28:10  index IA : mots lus : 12500 / 27240 notes
+29/12 22:28:11  index IA : mots lus : 15000 / 27240 notes
+29/12 22:28:11  index IA : mots lus : 17500 / 27240 notes
+29/12 22:28:13  index IA : mots lus : 20000 / 27240 notes
+29/12 22:28:16  index IA : mots lus : 22500 / 27240 notes
+29/12 22:28:22  index IA : mots lus : 25000 / 27240 notes
+29/12 22:28:45  index IA : voisins calculés : 2500 / 27240 notes
+29/12 22:29:00  index IA : voisins calculés : 5000 / 27240 notes
+29/12 22:29:14  index IA : voisins calculés : 7500 / 27240 notes
+29/12 22:29:28  index IA : voisins calculés : 10000 / 27240 notes
+29/12 22:29:42  index IA : voisins calculés : 12500 / 27240 notes
+29/12 22:29:54  index IA : voisins calculés : 15000 / 27240 notes
+29/12 22:30:02  index IA : voisins calculés : 17500 / 27240 notes
+29/12 22:30:20  index IA : voisins calculés : 20000 / 27240 notes
+29/12 22:30:42  index IA : voisins calculés : 22500 / 27240 notes
+29/12 22:30:55  index IA : voisins calculés : 25000 / 27240 notes
+29/12 22:31:13  envoi du soir déclenché (alarme)
