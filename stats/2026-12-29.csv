@@ -9,3 +9,22 @@ debut_ms;note_id;ord;paquet;reflexion_ms;lecture_ms;argumentaire_vu_en_entier;is
 1798575806233;1795567816676;0;MAR::Livres::MAPAR 2025::Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux;6151;4255;1;NOTEE;2;NESAIT
 1798575817341;1795247050478;0;MAR::Livres::MAPAR 2025::Anesthésie – Évaluation respiratoire préopératoire;5452;17966;1;NOTEE;3;NESAIT
 1798575841471;1794489955159;0;MAR::ESICM::2025 – Choc et monitorage hémodynamique;15810;6107;1;NOTEE;2;FAUX
+1798581577268;1794469637393;0;MAR::SFAR::2014 – Choc hémorragique;13022;1767;1;NOTEE;3;JUSTE
+1798581592758;1793788601428;0;MAR::SFAR::2021 – RAAC en chirurgie cardiaque;13175;30993;1;NOTEE;2;VAR
+1798581653477;1795565078091;0;MAR::Livres::MAPAR 2025::Anesthésie selon l'intervention – Chirurgie thoracique;8724;29185;1;NOTEE;1;NESAIT
+1798581692630;1794571690732;0;MAR::EVC::2013 – Connaissances fondamentales;10983;13828;1;NOTEE;1;FAUX
+1798582688506;1794489955816;0;MAR::Autres sociétés::2017 – Pneumonies nosocomiales et PAVM (ERS/ESICM);24154;27899;1;NOTEE;2;NESAIT
+1798582740878;1795565078091;0;MAR::Livres::MAPAR 2025::Anesthésie selon l'intervention – Chirurgie thoracique;12178;5855;1;NOTEE;3;PARTIEL
+1798582759255;1794571690732;0;MAR::EVC::2013 – Connaissances fondamentales;12489;33387;1;NOTEE;3;JUSTE
+1798582805433;1794158587491;0;MAR::SFAR::2016 – ALR périnerveuse;11141;6146;1;NOTEE;2;FAUX
+1798582823499;1795567816434;0;MAR::Livres::MAPAR 2025::ALR – Adjuvants des anesthésiques locaux par voie périnerveuse;15226;39778;1;NOTEE;2;FAUX
+1798583382974;1794489955093;0;MAR::ESAIC::2023 – Saignement périopératoire grave;8342;50242;1;NOTEE;3;FAUX
+1798583640857;1794489955057;0;MAR::ESAIC::2023 – Saignement périopératoire grave;23795;21823;1;NOTEE;2;NESAIT
+1798583687107;1793788601386;0;MAR::SFAR::2021 – Pancréatite aiguë grave en soins critiques;17410;22602;1;NOTEE;2;VAR
+1798583727882;1794158587777;0;MAR::SFAR::2016 – Protection oculaire en anesthésie et réanimation;9399;8696;1;NOTEE;3;NESAIT
+1798584130511;1795547155133;0;MAR::EVC::2016 – Connaissances fondamentales (colectomie, diabète);10666;18865;1;NOTEE;2;NESAIT
+1798584160785;1793820157614;0;MAR::SFAR::2024 – MTEV périopératoire (prévention);9467;25621;1;NOTEE;3;PARTIEL
+1798584368278;1793788601404;0;MAR::SFAR::2021 – Pancréatite aiguë grave en soins critiques;14538;49424;1;NOTEE;2;PARTIEL
+1798584749474;1794469039420;0;MAR::Infectio::Encéphalites et abcès cérébraux;13156;47468;1;NOTEE;2;NESAIT
+1798585108669;1795584181629;0;MAR::Livres::MAPAR 2025::Obstétrique – Déficit neurologique en post-partum;10957;19372;1;NOTEE;2;NESAIT
+1798585139585;1795161996072;0;MAR::Livres::Guide des bactéries pathogènes (2017)::Règles d'or de l'antibiogramme (CASFM 2016);4046;6514;1;NOTEE;2;NESAIT
