@@ -1,0 +1,17 @@
+debut_ms;note_id;ord;paquet;reflexion_ms;lecture_ms;argumentaire_vu_en_entier;issue;note_donnee;verdict_tape
+1798585479750;1794469040396;0;MAR::Infectio::Pneumonies communautaires;22874;9083;1;NOTEE;2;NESAIT
+1798611912261;1794469039346;0;MAR::Infectio::Encéphalites et abcès cérébraux;8739;0;-1;REDUITE;0;
+1798616732503;1794469039346;0;MAR::Infectio::Encéphalites et abcès cérébraux;23670;38618;1;NOTEE;2;FAUX
+1798616795728;1794575792211;0;MAR::Autres sociétés::2014 – Hyponatrémie (ESE/ESICM/ERBP);6724;0;-1;PASSEE;0;
+1798616802735;1794575792211;0;MAR::Autres sociétés::2014 – Hyponatrémie (ESE/ESICM/ERBP);2917;0;-1;PASSEE;0;
+1798616805932;1794575792211;0;MAR::Autres sociétés::2014 – Hyponatrémie (ESE/ESICM/ERBP);8228;0;-1;PASSEE;0;
+1798616814451;1794575792211;0;MAR::Autres sociétés::2014 – Hyponatrémie (ESE/ESICM/ERBP);2294;4918;1;SANS_NOTE;0;NONECRITE
+1798629693121;1794575792211;0;MAR::Autres sociétés::2014 – Hyponatrémie (ESE/ESICM/ERBP);20593;26599;1;NOTEE;2;NESAIT
+1798629740710;1794489954899;0;MAR::ERC::2025 – Arrêt cardiaque, circonstances particulières;28092;17468;1;NOTEE;3;FAUX
+1798642461105;1794076742885;0;MAR::SFAR::2019 – TIH (GIHP/GFHT);225823;15795;1;NOTEE;2;PARTIEL
+1798646050802;1793820157440;0;MAR::SFAR::2024 – Anticoagulants en urgence (hémorragie, geste urgent);1182;0;-1;FERMEE;0;
+1798646299264;1793820157440;0;MAR::SFAR::2024 – Anticoagulants en urgence (hémorragie, geste urgent);2506;0;-1;FERMEE;0;
+1798646303682;1793820157440;0;MAR::SFAR::2024 – Anticoagulants en urgence (hémorragie, geste urgent);0;0;-1;REDUITE;0;
+1798649396827;1793820157440;0;MAR::SFAR::2024 – Anticoagulants en urgence (hémorragie, geste urgent);2092;0;-1;FERMEE;0;
+1798670474401;1793820157440;0;MAR::SFAR::2024 – Anticoagulants en urgence (hémorragie, geste urgent);563211;0;-1;REDUITE;0;
+1798671041926;1793730367727;0;MAR::SFAR::2025 – TCE, prise en charge neurochirurgicale initiale;1419;1177;1;NOTEE;3;NESAIT
