@@ -1,0 +1,16 @@
+debut_ms;note_id;ord;paquet;reflexion_ms;lecture_ms;argumentaire_vu_en_entier;issue;note_donnee;verdict_tape
+1798672821117;1795584181535;0;MAR::Livres::MAPAR 2025::Obstétrique – Anesthésie pour césarienne – RAAC;30640;0;-1;ECRAN;0;
+1798703312404;1793820157440;0;MAR::SFAR::2024 – Anticoagulants en urgence (hémorragie, geste urgent);1298;0;-1;FERMEE;0;
+1798723012506;1793820157440;0;MAR::SFAR::2024 – Anticoagulants en urgence (hémorragie, geste urgent);3706598;17017;1;NOTEE;2;FAUX
+1798726737316;1795584181681;0;MAR::Livres::MAPAR 2025::Obstétrique – Pathologies cardiopulmonaires et grossesse;6251;18262;1;NOTEE;2;NESAIT
+1798727008216;1794158587787;0;MAR::SFAR::2016 – Protection oculaire en anesthésie et réanimation;21209;41528;1;NOTEE;2;NESAIT
+1798727071747;1795602259361;0;MAR::Livres::MAPAR 2025::Réanimation neurologique – Prélèvement d'organes après arrêt circulatoire suivant un arrêt des thérapeutiques (Maastricht III);12975;45076;1;NOTEE;2;NESAIT
+1798727249521;1794177603785;0;MAR::SRLF::2025 – Nutrition en réanimation (adulte et enfant);28092;21331;1;NOTEE;2;NESAIT
+1798727378591;1795548278638;0;MAR::Livres::MAPAR 2025::Anesthésie – Anticoagulants oraux directs (AOD);24532;45810;1;NOTEE;2;FAUX
+1798727465958;1794489955175;0;MAR::ESICM::2025 – Choc et monitorage hémodynamique;18044;35134;1;NOTEE;2;NESAIT
+1798728260640;1794158587789;0;MAR::SFAR::2016 – Préparation colique et anesthésie générale;27162;3587;1;NOTEE;2;NESAIT
+1798732810319;1795548278950;0;MAR::Livres::MAPAR 2025::Terrain – Rétrécissement mitral;6485;17016;1;PASSEE;0;NESAIT
+1798732834023;1795548278950;0;MAR::Livres::MAPAR 2025::Terrain – Rétrécissement mitral;2648;0;-1;PASSEE;0;
+1798732836775;1795548278950;0;MAR::Livres::MAPAR 2025::Terrain – Rétrécissement mitral;3802;0;-1;FERMEE;0;
+1798732863099;1795548278950;0;MAR::Livres::MAPAR 2025::Terrain – Rétrécissement mitral;3954;3442;1;PASSEE;0;NESAIT
+1798741990808;1795602259169;0;MAR::Livres::MAPAR 2025::Réanimation hydroélectrolytique – Acidocétose diabétique;81744;0;-1;PASSEE;0;
