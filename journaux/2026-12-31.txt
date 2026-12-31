@@ -1,0 +1,606 @@
+=== Question Flash — journal exporté le 31/12/2026 20:29 ===
+Appli 1.0.81 · AnkiDroid 2.25.3 · Android 17 (SDK 37) · Nothing A059
+Réglages : actif=true, intervalle=45 min, plage=8h-22h, paquet=Tous les paquets (-2), popup=false, verrou=true, ouvrirAnki=false, chrono=120s, rouvrirBouton=10min, son=Silencieux, réveil=true, pasDansAnki=true, enchaîner=true, bilans=Bilan du soir
+Autorisations : AnkiDroid=true, superposition=true, pleinÉcran=true, usage=true
+État : tâche programmée=true, pop-up=true, écran plein ouvert=false (visible=false), carte en attente=note 1794469038920 ord 0 (popup), Ne pas déranger=false, batterie sans restriction=true
+--- événements (du plus ancien au plus récent) ---
+30/12 18:12:09  écran éteint avec une carte en attente
+30/12 18:12:35  écran éteint avec une carte en attente
+30/12 18:12:47  écran éteint avec une carte en attente
+30/12 18:13:49  écran éteint avec une carte en attente
+30/12 18:14:15  écran éteint avec une carte en attente
+30/12 18:14:37  écran éteint avec une carte en attente
+30/12 18:20:04  délai de réouverture écoulé : endormi=false, réduite=true
+30/12 18:20:04  carte rouverte depuis le bouton
+30/12 18:20:34  carte réduite en bouton, réouverture prévue dans 10 min
+30/12 18:23:08  écran éteint avec une carte en attente
+30/12 18:24:43  écran éteint avec une carte en attente
+30/12 18:25:59  la carte précédente attend encore à l'écran, pas de nouvelle carte.
+30/12 18:26:08  écran éteint avec une carte en attente
+30/12 18:27:38  écran éteint avec une carte en attente
+30/12 18:30:34  délai de réouverture écoulé : endormi=false, réduite=true
+30/12 18:30:34  carte rouverte depuis le bouton
+30/12 18:30:38  carte réduite en bouton, réouverture prévue dans 10 min
+30/12 18:32:35  écran éteint avec une carte en attente
+30/12 18:40:38  délai de réouverture écoulé : endormi=false, réduite=true
+30/12 18:40:38  carte rouverte depuis le bouton
+30/12 18:41:08  écran éteint avec une carte en attente, retour programmé
+30/12 18:41:20  carte réduite en bouton, réouverture prévue dans 10 min
+30/12 18:41:21  écran éteint avec une carte en attente
+30/12 18:50:47  écran éteint avec une carte en attente
+30/12 18:51:20  délai de réouverture écoulé : endormi=false, réduite=true
+30/12 18:51:20  carte rouverte depuis le bouton
+30/12 18:51:30  écran éteint avec une carte en attente, retour programmé
+30/12 18:57:54  carte réduite en bouton, réouverture prévue dans 10 min
+30/12 18:58:23  écran éteint avec une carte en attente
+30/12 19:02:58  écran éteint avec une carte en attente
+30/12 19:06:08  écran éteint avec une carte en attente
+30/12 19:08:11  délai de réouverture écoulé : endormi=true, réduite=true
+30/12 19:08:11  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+30/12 19:09:01  écran éteint avec une carte en attente
+30/12 19:12:02  la carte précédente attend encore à l'écran, pas de nouvelle carte.
+30/12 19:18:11  délai de réouverture écoulé : endormi=true, réduite=true
+30/12 19:18:11  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+30/12 19:24:08  écran éteint avec une carte en attente
+30/12 19:25:12  écran éteint avec une carte en attente
+30/12 19:25:43  écran éteint avec une carte en attente
+30/12 19:28:11  délai de réouverture écoulé : endormi=false, réduite=true
+30/12 19:28:11  carte rouverte depuis le bouton
+30/12 19:28:12  carte réduite en bouton, réouverture prévue dans 10 min
+30/12 19:28:39  écran éteint avec une carte en attente
+30/12 19:29:02  écran éteint avec une carte en attente
+30/12 19:30:13  écran éteint avec une carte en attente
+30/12 19:38:13  délai de réouverture écoulé : endormi=true, réduite=true
+30/12 19:38:13  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+30/12 19:41:00  écran éteint avec une carte en attente
+30/12 19:44:21  écran éteint avec une carte en attente
+30/12 19:48:13  délai de réouverture écoulé : endormi=false, réduite=true
+30/12 19:48:13  carte rouverte depuis le bouton
+30/12 19:48:14  carte réduite en bouton, réouverture prévue dans 10 min
+30/12 19:50:18  écran éteint avec une carte en attente
+30/12 19:51:38  écran éteint avec une carte en attente
+30/12 19:51:50  écran éteint avec une carte en attente
+30/12 19:54:18  écran éteint avec une carte en attente
+30/12 19:56:48  la carte précédente attend encore à l'écran, pas de nouvelle carte.
+30/12 19:58:24  délai de réouverture écoulé : endormi=false, réduite=true
+30/12 19:58:24  carte rouverte depuis le bouton
+30/12 19:58:25  carte réduite en bouton, réouverture prévue dans 10 min
+30/12 19:58:28  recherche profonde : index de 27244 cartes en 24 s
+30/12 19:59:05  écran éteint avec une carte en attente
+30/12 19:59:35  écran éteint avec une carte en attente
+30/12 19:59:52  écran éteint avec une carte en attente
+30/12 20:00:38  écran éteint avec une carte en attente
+30/12 20:08:25  délai de réouverture écoulé : endormi=true, réduite=true
+30/12 20:08:25  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+30/12 20:13:53  écran éteint avec une carte en attente
+30/12 20:14:55  écran éteint avec une carte en attente
+30/12 20:17:49  écran éteint avec une carte en attente
+30/12 20:18:25  délai de réouverture écoulé : endormi=false, réduite=true
+30/12 20:18:25  carte rouverte depuis le bouton
+30/12 20:18:27  carte réduite en bouton, réouverture prévue dans 10 min
+30/12 20:21:06  écran éteint avec une carte en attente
+30/12 20:22:21  AnkiDroid pas encore prêt (widget, essai 1/4) : Collection accessed before AnkiDroidApp was initialized
+30/12 20:23:38  écran éteint avec une carte en attente
+30/12 20:27:59  écran éteint avec une carte en attente
+30/12 20:28:27  délai de réouverture écoulé : endormi=false, réduite=true
+30/12 20:28:27  carte rouverte depuis le bouton
+30/12 20:28:29  carte réduite en bouton, réouverture prévue dans 10 min
+30/12 20:38:29  délai de réouverture écoulé : endormi=false, réduite=true
+30/12 20:38:29  carte rouverte depuis le bouton
+30/12 20:39:51  carte réduite en bouton, réouverture prévue dans 10 min
+30/12 20:40:58  la carte précédente attend encore à l'écran, pas de nouvelle carte.
+30/12 20:41:27  écran éteint avec une carte en attente
+30/12 20:42:27  écran éteint avec une carte en attente
+30/12 20:43:06  écran éteint avec une carte en attente
+30/12 20:43:47  écran éteint avec une carte en attente
+30/12 20:45:02  écran éteint avec une carte en attente
+30/12 20:49:13  écran éteint avec une carte en attente
+30/12 20:49:51  délai de réouverture écoulé : endormi=true, réduite=true
+30/12 20:49:51  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+30/12 20:52:38  écran éteint avec une carte en attente
+30/12 20:53:39  écran éteint avec une carte en attente
+30/12 20:57:38  écran éteint avec une carte en attente
+30/12 20:58:10  écran éteint avec une carte en attente
+30/12 20:59:26  écran éteint avec une carte en attente
+30/12 20:59:51  délai de réouverture écoulé : endormi=false, réduite=true
+30/12 20:59:51  carte rouverte depuis le bouton
+30/12 20:59:53  carte réduite en bouton, réouverture prévue dans 10 min
+30/12 21:05:10  écran éteint avec une carte en attente
+30/12 21:05:47  écran éteint avec une carte en attente
+30/12 21:09:53  délai de réouverture écoulé : endormi=false, réduite=true
+30/12 21:09:53  carte rouverte depuis le bouton
+30/12 21:11:21  carte réduite en bouton, réouverture prévue dans 10 min
+30/12 21:21:21  délai de réouverture écoulé : endormi=false, réduite=true
+30/12 21:21:21  carte rouverte depuis le bouton
+30/12 21:21:23  carte réduite en bouton, réouverture prévue dans 10 min
+30/12 21:25:59  bilan du soir envoyé
+30/12 21:25:59  la carte précédente attend encore à l'écran, pas de nouvelle carte.
+30/12 21:31:23  délai de réouverture écoulé : endormi=false, réduite=true
+30/12 21:31:23  carte rouverte depuis le bouton
+30/12 21:32:45  carte réduite en bouton, réouverture prévue dans 10 min
+30/12 21:42:45  délai de réouverture écoulé : endormi=false, réduite=true
+30/12 21:42:45  carte rouverte depuis le bouton
+30/12 21:43:13  carte réduite en bouton, réouverture prévue dans 10 min
+30/12 21:49:42  écran éteint avec une carte en attente
+30/12 21:53:13  délai de réouverture écoulé : endormi=false, réduite=true
+30/12 21:53:13  carte rouverte depuis le bouton
+30/12 21:53:24  carte réduite en bouton, réouverture prévue dans 10 min
+30/12 21:58:06  écran éteint avec une carte en attente
+30/12 22:03:24  délai de réouverture écoulé : endormi=false, réduite=true
+30/12 22:03:24  carte rouverte depuis le bouton
+30/12 22:03:35  carte réduite en bouton, réouverture prévue dans 10 min
+30/12 22:11:29  hors plage horaire, rien envoyé.
+30/12 22:13:35  délai de réouverture écoulé : endormi=false, réduite=true
+30/12 22:13:35  carte rouverte depuis le bouton
+30/12 22:15:10  écran éteint avec une carte en attente, retour programmé
+30/12 22:15:55  écran éteint avec une carte en attente
+30/12 22:16:01  écran éteint avec une carte en attente
+30/12 22:16:03  écran éteint avec une carte en attente
+30/12 22:16:16  écran éteint avec une carte en attente
+30/12 22:16:19  écran éteint avec une carte en attente
+30/12 22:16:39  écran éteint avec une carte en attente
+30/12 22:17:05  écran éteint avec une carte en attente
+30/12 22:20:01  carte réduite en bouton, réouverture prévue dans 10 min
+30/12 22:20:31  écran éteint avec une carte en attente
+30/12 22:21:33  écran éteint avec une carte en attente
+30/12 22:22:00  écran éteint avec une carte en attente
+30/12 22:22:08  écran éteint avec une carte en attente
+30/12 22:27:36  index IA : Lecture des notes dans AnkiDroid…
+30/12 22:27:40  index IA : mots lus : 2500 / 27244 notes
+30/12 22:27:41  index IA : mots lus : 5000 / 27244 notes
+30/12 22:27:41  index IA : mots lus : 7500 / 27244 notes
+30/12 22:27:41  index IA : mots lus : 10000 / 27244 notes
+30/12 22:27:41  index IA : mots lus : 12500 / 27244 notes
+30/12 22:27:42  index IA : mots lus : 15000 / 27244 notes
+30/12 22:27:42  index IA : mots lus : 17500 / 27244 notes
+30/12 22:27:42  index IA : mots lus : 20000 / 27244 notes
+30/12 22:27:43  index IA : mots lus : 22500 / 27244 notes
+30/12 22:27:44  index IA : mots lus : 25000 / 27244 notes
+30/12 22:27:50  index IA : voisins calculés : 2500 / 27244 notes
+30/12 22:27:53  index IA : voisins calculés : 5000 / 27244 notes
+30/12 22:27:58  index IA : voisins calculés : 7500 / 27244 notes
+30/12 22:28:01  index IA : voisins calculés : 10000 / 27244 notes
+30/12 22:28:05  index IA : voisins calculés : 12500 / 27244 notes
+30/12 22:28:09  index IA : voisins calculés : 15000 / 27244 notes
+30/12 22:28:11  index IA : voisins calculés : 17500 / 27244 notes
+30/12 22:28:16  index IA : voisins calculés : 20000 / 27244 notes
+30/12 22:28:22  index IA : voisins calculés : 22500 / 27244 notes
+30/12 22:28:27  index IA : voisins calculés : 25000 / 27244 notes
+30/12 22:28:34  index IA : Index prêt : 27244 notes, 26557 avec des voisins, calculé en 58 s.
+30/12 22:28:46  modèle IA : Cartes lues par le modèle : 27244 (5 s).
+30/12 22:29:35  écran éteint avec une carte en attente
+30/12 22:30:48  envoi du soir déclenché (alarme)
+30/12 22:30:48  envoi du journal : Pas de connexion à GitHub (UnknownHostException). Réessaie avec le réseau.
+30/12 22:30:48  envoi du soir programmé pour le 31/12 à 22:30
+30/12 22:30:48  délai de réouverture écoulé : endormi=true, réduite=true
+30/12 22:30:48  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+30/12 22:34:31  écran éteint avec une carte en attente
+30/12 22:34:57  écran éteint avec une carte en attente
+30/12 22:36:06  écran éteint avec une carte en attente
+30/12 22:36:19  écran éteint avec une carte en attente
+30/12 22:38:30  écran éteint avec une carte en attente
+30/12 22:40:24  écran éteint avec une carte en attente
+30/12 22:42:16  délai de réouverture écoulé : endormi=false, réduite=true
+30/12 22:42:16  carte rouverte depuis le bouton
+30/12 22:42:19  carte réduite en bouton, réouverture prévue dans 10 min
+30/12 22:42:33  écran éteint avec une carte en attente
+30/12 22:42:47  écran éteint avec une carte en attente
+30/12 22:42:58  écran éteint avec une carte en attente
+30/12 22:43:11  écran éteint avec une carte en attente
+30/12 22:44:29  écran éteint avec une carte en attente
+30/12 22:46:49  écran éteint avec une carte en attente
+30/12 22:47:02  écran éteint avec une carte en attente
+30/12 22:52:19  délai de réouverture écoulé : endormi=false, réduite=true
+30/12 22:52:19  carte rouverte depuis le bouton
+30/12 22:53:09  écran éteint avec une carte en attente, retour programmé
+30/12 22:55:39  écran éteint avec une carte en attente
+30/12 23:01:12  hors plage horaire, rien envoyé.
+30/12 23:01:40  écran éteint avec une carte en attente
+30/12 23:03:59  délai de réouverture écoulé : endormi=true, réduite=false
+30/12 23:03:59  téléphone verrouillé : carte gardée à l'écran
+30/12 23:06:20  carte réduite en bouton, réouverture prévue dans 10 min
+30/12 23:06:51  écran éteint avec une carte en attente
+30/12 23:08:07  écran éteint avec une carte en attente
+30/12 23:09:14  écran éteint avec une carte en attente
+30/12 23:11:22  écran éteint avec une carte en attente
+30/12 23:14:10  écran éteint avec une carte en attente
+30/12 23:16:20  délai de réouverture écoulé : endormi=true, réduite=true
+30/12 23:16:20  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+30/12 23:26:30  délai de réouverture écoulé : endormi=true, réduite=true
+30/12 23:26:30  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+30/12 23:36:34  délai de réouverture écoulé : endormi=true, réduite=true
+30/12 23:36:34  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+30/12 23:41:20  hors plage horaire, rien envoyé.
+30/12 23:46:36  délai de réouverture écoulé : endormi=true, réduite=true
+30/12 23:46:36  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+30/12 23:50:07  recherche profonde : index de 27244 cartes en 27 s
+30/12 23:50:37  pop-up retiré
+30/12 23:50:37  rattrapage d'envoi (fin de série (pop-up)) : dernier envoi réussi il y a 24 h
+30/12 23:50:37  service de premier plan arrêté
+30/12 23:50:41  entraînement : début « Panier (2) », 2 questions, ordre LOT (aucune écriture dans Anki)
+30/12 23:50:41  entraînement : 1/2 « Un patient sous aspirine en monothérapie a un… » [note 1793730367727, ord 0, paquet 2025 – TCE, prise en charge neurochirurgicale initiale, ouvre 1793730494749]
+30/12 23:50:43  « Je ne sais pas » après 1 s « Un patient sous aspirine en monothérapie a un… » [note 1793730367727, ord 0, paquet 2025 – TCE, prise en charge neurochirurgicale initiale, ouvre 1793730494749]
+30/12 23:50:43  règles de lecture appliquées (version 2, 1 groupes)
+30/12 23:50:44  entraînement : noté Correct en 2 s « Un patient sous aspirine en monothérapie a un… » [note 1793730367727, ord 0, paquet 2025 – TCE, prise en charge neurochirurgicale initiale, ouvre 1793730494749] (rien écrit dans Anki)
+30/12 23:50:44  message d'attention (question_vite) : question_vite-06
+30/12 23:50:44  entraînement : 2/2 « Que faire en cas d'insuffisance d'analgésie a… » [note 1795584181535, ord 0, paquet Obstétrique – Anesthésie pour césarienne – RAAC, ouvre 1795587950293]
+30/12 23:50:44  message bloquant affiché (15 s) : question_vite-06
+30/12 23:51:01  envoi du journal : Journal envoyé ✓ (30/12 23:50) : journaux, stats et verdicts du 2026-12-30, plus 1 jour en retard.
+30/12 23:51:30  texte de la reco : MAPAR2025_v2 p. 198
+30/12 23:51:47  tirage : paquet 1792268438701 (choix tous), tête de file note 1793820157440 ord 0, délais [⁨10⁩m, ⁨1.8⁩mo, ⁨2.4⁩mo, ⁨3.7⁩mo]
+31/12 00:28:56  hors plage horaire, rien envoyé.
+31/12 01:11:14  hors plage horaire, rien envoyé.
+31/12 01:56:01  hors plage horaire, rien envoyé.
+31/12 02:41:23  hors plage horaire, rien envoyé.
+31/12 03:26:25  hors plage horaire, rien envoyé.
+31/12 04:13:39  hors plage horaire, rien envoyé.
+31/12 05:00:01  hors plage horaire, rien envoyé.
+31/12 05:41:24  hors plage horaire, rien envoyé.
+31/12 06:30:00  hors plage horaire, rien envoyé.
+31/12 07:13:33  hors plage horaire, rien envoyé.
+31/12 07:55:00  reco sur l'écran de verrouillage : lecture impossible (IllegalStateException)
+31/12 07:56:14  hors plage horaire, rien envoyé.
+31/12 08:41:02  mises de côté : 2 carte(s) remise(s) dans la file après 14 jours
+31/12 08:41:03  carte en attente remontrée, écran réveillé (2024 – Anticoagulants en urgence (hémorragie, geste urgent)) « Un patient sous HBPM à dose curative présente… » [note 1793820157440, ord 0, paquet 2024 – Anticoagulants en urgence (hémorragie, geste urgent), ouvre 1792268438701]
+31/12 08:41:04  écran plein ouvert : carte annoncée toujours due [note 1793820157440, paquet 1792268438701]
+31/12 08:41:20  écran plein quitté sans réponse (Accueil, autre appli ou écran éteint)
+31/12 08:48:32  écran plein de nouveau visible
+31/12 08:48:33  pop-up réduit en bouton « Un patient sous HBPM à dose curative présente… » [note 1793820157440, ord 0, paquet 2024 – Anticoagulants en urgence (hémorragie, geste urgent), ouvre 1792268438701]
+31/12 08:48:33  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 08:49:31  écran éteint avec une carte en attente
+31/12 08:51:37  écran éteint avec une carte en attente
+31/12 08:51:57  écran éteint avec une carte en attente
+31/12 08:52:33  écran éteint avec une carte en attente
+31/12 08:55:10  écran éteint avec une carte en attente
+31/12 08:58:43  délai de réouverture écoulé : endormi=true, réduite=true
+31/12 08:58:43  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+31/12 09:02:34  écran éteint avec une carte en attente
+31/12 09:03:20  écran éteint avec une carte en attente
+31/12 09:03:58  écran éteint avec une carte en attente
+31/12 09:04:19  écran éteint avec une carte en attente
+31/12 09:05:08  écran éteint avec une carte en attente
+31/12 09:05:43  écran éteint avec une carte en attente
+31/12 09:08:59  délai de réouverture écoulé : endormi=true, réduite=true
+31/12 09:08:59  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+31/12 09:19:20  délai de réouverture écoulé : endormi=true, réduite=true
+31/12 09:19:20  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+31/12 09:24:41  écran éteint avec une carte en attente
+31/12 09:26:03  écran éteint avec une carte en attente
+31/12 09:26:07  écran éteint avec une carte en attente
+31/12 09:26:14  la carte précédente attend encore à l'écran, pas de nouvelle carte.
+31/12 09:26:17  écran éteint avec une carte en attente
+31/12 09:27:00  écran éteint avec une carte en attente
+31/12 09:29:30  délai de réouverture écoulé : endormi=true, réduite=true
+31/12 09:29:30  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+31/12 09:38:55  écran éteint avec une carte en attente
+31/12 09:39:29  écran éteint avec une carte en attente
+31/12 09:39:30  délai de réouverture écoulé : endormi=true, réduite=true
+31/12 09:39:30  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+31/12 09:44:45  écran éteint avec une carte en attente
+31/12 09:49:30  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 09:49:30  carte rouverte depuis le bouton
+31/12 09:49:32  écran éteint avec une carte en attente, retour programmé
+31/12 09:50:05  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 09:52:42  écran éteint avec une carte en attente
+31/12 09:54:54  écran éteint avec une carte en attente
+31/12 09:58:36  écran éteint avec une carte en attente
+31/12 10:00:11  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 10:00:11  carte rouverte depuis le bouton
+31/12 10:00:12  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 10:10:12  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 10:10:12  carte rouverte depuis le bouton
+31/12 10:10:13  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 10:11:12  la carte précédente attend encore à l'écran, pas de nouvelle carte.
+31/12 10:20:13  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 10:20:13  carte rouverte depuis le bouton
+31/12 10:20:15  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 10:30:15  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 10:30:15  carte rouverte depuis le bouton
+31/12 10:30:17  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 10:40:17  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 10:40:17  carte rouverte depuis le bouton
+31/12 10:40:19  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 10:50:19  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 10:50:19  carte rouverte depuis le bouton
+31/12 10:50:22  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 10:57:22  la carte précédente attend encore à l'écran, pas de nouvelle carte.
+31/12 11:00:22  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 11:00:22  carte rouverte depuis le bouton
+31/12 11:41:14  la carte précédente attend encore à l'écran, pas de nouvelle carte.
+31/12 12:01:28  écran éteint avec une carte en attente, retour programmé
+31/12 12:01:31  écran éteint avec une carte en attente
+31/12 12:03:17  écran éteint avec une carte en attente
+31/12 12:03:54  écran éteint avec une carte en attente
+31/12 12:06:09  écran éteint avec une carte en attente
+31/12 12:16:36  délai de réouverture écoulé : endormi=true, réduite=false
+31/12 12:16:36  téléphone verrouillé : carte gardée à l'écran
+31/12 12:20:27  écran éteint avec une carte en attente
+31/12 12:22:41  écran éteint avec une carte en attente
+31/12 12:24:39  écran éteint avec une carte en attente
+31/12 12:24:39  écran éteint avec une carte en attente
+31/12 12:26:41  la carte précédente attend encore à l'écran, pas de nouvelle carte.
+31/12 12:28:52  écran éteint avec une carte en attente
+31/12 12:29:13  écran éteint avec une carte en attente
+31/12 12:29:27  écran éteint avec une carte en attente
+31/12 12:29:35  écran éteint avec une carte en attente
+31/12 12:29:39  écran éteint avec une carte en attente
+31/12 12:29:45  écran éteint avec une carte en attente
+31/12 12:29:48  écran éteint avec une carte en attente
+31/12 12:29:53  écran éteint avec une carte en attente
+31/12 12:31:05  écran éteint avec une carte en attente
+31/12 12:32:00  délai de réouverture écoulé : endormi=true, réduite=false
+31/12 12:32:00  téléphone verrouillé : carte gardée à l'écran
+31/12 12:34:12  écran éteint avec une carte en attente
+31/12 12:49:30  délai de réouverture écoulé : endormi=true, réduite=false
+31/12 12:49:30  téléphone verrouillé : carte gardée à l'écran
+31/12 13:05:51  écran éteint avec une carte en attente
+31/12 13:07:00  délai de réouverture écoulé : endormi=true, réduite=false
+31/12 13:07:00  téléphone verrouillé : carte gardée à l'écran
+31/12 13:15:23  la carte précédente attend encore à l'écran, pas de nouvelle carte.
+31/12 13:20:24  délai de réouverture écoulé : endormi=true, réduite=false
+31/12 13:20:24  téléphone verrouillé : carte gardée à l'écran
+31/12 13:28:57  écran éteint avec une carte en attente
+31/12 13:29:45  écran éteint avec une carte en attente
+31/12 13:30:02  écran éteint avec une carte en attente
+31/12 13:30:31  délai de réouverture écoulé : endormi=true, réduite=false
+31/12 13:30:31  téléphone verrouillé : carte gardée à l'écran
+31/12 13:32:25  écran éteint avec une carte en attente
+31/12 13:48:01  délai de réouverture écoulé : endormi=true, réduite=false
+31/12 13:48:01  téléphone verrouillé : carte gardée à l'écran
+31/12 13:59:09  la carte précédente attend encore à l'écran, pas de nouvelle carte.
+31/12 14:05:31  délai de réouverture écoulé : endormi=true, réduite=false
+31/12 14:05:31  téléphone verrouillé : carte gardée à l'écran
+31/12 14:20:24  délai de réouverture écoulé : endormi=true, réduite=false
+31/12 14:20:24  téléphone verrouillé : carte gardée à l'écran
+31/12 14:31:52  délai de réouverture écoulé : endormi=true, réduite=false
+31/12 14:31:52  téléphone verrouillé : carte gardée à l'écran
+31/12 14:40:28  écran éteint avec une carte en attente
+31/12 14:40:33  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 14:41:27  la carte précédente attend encore à l'écran, pas de nouvelle carte.
+31/12 14:42:07  écran éteint avec une carte en attente
+31/12 14:50:36  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 14:50:36  carte rouverte depuis le bouton
+31/12 14:50:39  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 14:58:08  écran éteint avec une carte en attente
+31/12 15:00:39  délai de réouverture écoulé : endormi=true, réduite=true
+31/12 15:00:39  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+31/12 15:03:53  écran éteint avec une carte en attente
+31/12 15:04:11  écran éteint avec une carte en attente
+31/12 15:05:22  écran éteint avec une carte en attente
+31/12 15:07:52  écran éteint avec une carte en attente
+31/12 15:08:56  écran éteint avec une carte en attente
+31/12 15:10:22  écran éteint avec une carte en attente
+31/12 15:10:45  écran éteint avec une carte en attente
+31/12 15:11:16  délai de réouverture écoulé : endormi=true, réduite=true
+31/12 15:11:16  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+31/12 15:11:58  écran éteint avec une carte en attente
+31/12 15:13:57  écran éteint avec une carte en attente
+31/12 15:18:15  carte rouverte depuis le bouton
+31/12 15:18:38  réponse affichée après 23405 s « Un patient sous HBPM à dose curative présente… » [note 1793820157440, ord 0, paquet 2024 – Anticoagulants en urgence (hémorragie, geste urgent), ouvre 1792268438701]
+31/12 15:18:38  règles de lecture appliquées (version 2, 1 groupes)
+31/12 15:18:39  réponse tapée jugée FAUX « Un patient sous HBPM à dose curative présente… » [note 1793820157440, ord 0, paquet 2024 – Anticoagulants en urgence (hémorragie, geste urgent), ouvre 1792268438701]
+31/12 15:18:56  après la note, tête de file du paquet ouvert : note 1795584181681, ord 0, délais [⁨10⁩m, ⁨3.9⁩mo, ⁨6⁩mo, ⁨10.5⁩mo]
+31/12 15:18:56  noté Difficile en 23422 s « Un patient sous HBPM à dose curative présente… » [note 1793820157440, ord 0, paquet 2024 – Anticoagulants en urgence (hémorragie, geste urgent), ouvre 1792268438701] → Enregistré ✓
+31/12 15:18:56  excursion : aucune voisine due pour « Un patient sous HBPM à dose curative présente… » [note 1793820157440, ord 0, paquet 2024 – Anticoagulants en urgence (hémorragie, geste urgent), ouvre 1792268438701]
+31/12 15:18:56  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795584181681 ord 0, délais [⁨10⁩m, ⁨3.9⁩mo, ⁨6⁩mo, ⁨10.5⁩mo]
+31/12 15:18:56  enchaînement : question suivante « Quels sont l'épidémiologie, les principes gén… » [note 1795584181681, ord 0, paquet Obstétrique – Pathologies cardiopulmonaires et grossesse, ouvre 1792268438701]
+31/12 15:19:03  « Je ne sais pas » après 6 s « Quels sont l'épidémiologie, les principes gén… » [note 1795584181681, ord 0, paquet Obstétrique – Pathologies cardiopulmonaires et grossesse, ouvre 1792268438701]
+31/12 15:19:21  après la note, tête de file du paquet ouvert : note 1794158587787, ord 0, délais [⁨10⁩m, ⁨3.4⁩mo, ⁨5.2⁩mo, ⁨9.2⁩mo]
+31/12 15:19:21  noté Difficile en 24 s « Quels sont l'épidémiologie, les principes gén… » [note 1795584181681, ord 0, paquet Obstétrique – Pathologies cardiopulmonaires et grossesse, ouvre 1792268438701] → Enregistré ✓
+31/12 15:19:22  tirage : paquet 1792268438701 (choix fixe), tête de file note 1794158587787 ord 0, délais [⁨10⁩m, ⁨3.4⁩mo, ⁨5.2⁩mo, ⁨9.2⁩mo]
+31/12 15:19:22  enchaînement : question suivante « Un patient obèse, hypertendu, de sexe masculi… » [note 1794158587787, ord 0, paquet 2016 – Protection oculaire en anesthésie et réanimation, ouvre 1792268438701]
+31/12 15:19:32  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 15:22:05  écran éteint avec une carte en attente
+31/12 15:23:38  carte rouverte depuis le bouton
+31/12 15:23:48  « Je ne sais pas » après 266 s « Un patient obèse, hypertendu, de sexe masculi… » [note 1794158587787, ord 0, paquet 2016 – Protection oculaire en anesthésie et réanimation, ouvre 1792268438701]
+31/12 15:24:30  après la note, tête de file du paquet ouvert : note 1795602259361, ord 0, délais [⁨10⁩m, ⁨3.9⁩mo, ⁨6⁩mo, ⁨10.5⁩mo]
+31/12 15:24:30  noté Difficile en 308 s « Un patient obèse, hypertendu, de sexe masculi… » [note 1794158587787, ord 0, paquet 2016 – Protection oculaire en anesthésie et réanimation, ouvre 1792268438701] → Enregistré ✓
+31/12 15:24:31  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795602259361 ord 0, délais [⁨10⁩m, ⁨3.9⁩mo, ⁨6⁩mo, ⁨10.5⁩mo]
+31/12 15:24:31  enchaînement : question suivante « Quelles sont les étapes successives d'un prél… » [note 1795602259361, ord 0, paquet Réanimation neurologique – Prélèvement d'organes après arrêt circulatoire suivant un arrêt des thérapeutiques (Maastricht III), ouvre 1792268438701]
+31/12 15:24:44  « Je ne sais pas » après 12 s « Quelles sont les étapes successives d'un prél… » [note 1795602259361, ord 0, paquet Réanimation neurologique – Prélèvement d'organes après arrêt circulatoire suivant un arrêt des thérapeutiques (Maastricht III), ouvre 1792268438701]
+31/12 15:25:29  après la note, tête de file du paquet ouvert : note 1794177603785, ord 0, délais [⁨10⁩m, ⁨15⁩d, ⁨22⁩d, ⁨1.3⁩mo]
+31/12 15:25:29  noté Difficile en 58 s « Quelles sont les étapes successives d'un prél… » [note 1795602259361, ord 0, paquet Réanimation neurologique – Prélèvement d'organes après arrêt circulatoire suivant un arrêt des thérapeutiques (Maastricht III), ouvre 1792268438701] → Enregistré ✓
+31/12 15:25:30  tirage : paquet 1792268438701 (choix fixe), tête de file note 1794177603785 ord 0, délais [⁨10⁩m, ⁨15⁩d, ⁨22⁩d, ⁨1.3⁩mo]
+31/12 15:25:30  enchaînement : question suivante « Devant une intolérance à la nutrition entéral… » [note 1794177603785, ord 0, paquet 2025 – Nutrition en réanimation (adulte et enfant), ouvre 1792268438701]
+31/12 15:25:40  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 15:25:59  la carte précédente attend encore à l'écran, pas de nouvelle carte.
+31/12 15:26:00  écran éteint avec une carte en attente
+31/12 15:27:36  carte rouverte depuis le bouton
+31/12 15:27:40  partage : image envoyée à la feuille de partage (66221 octets)
+31/12 15:27:41  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 15:27:44  carte rouverte depuis le bouton
+31/12 15:27:57  « Je ne sais pas » après 147 s « Devant une intolérance à la nutrition entéral… » [note 1794177603785, ord 0, paquet 2025 – Nutrition en réanimation (adulte et enfant), ouvre 1792268438701]
+31/12 15:28:18  après la note, tête de file du paquet ouvert : note 1795548278638, ord 0, délais [⁨10⁩m, ⁨3.4⁩mo, ⁨5.1⁩mo, ⁨8.9⁩mo]
+31/12 15:28:18  noté Difficile en 168 s « Devant une intolérance à la nutrition entéral… » [note 1794177603785, ord 0, paquet 2025 – Nutrition en réanimation (adulte et enfant), ouvre 1792268438701] → Enregistré ✓
+31/12 15:28:19  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795548278638 ord 0, délais [⁨10⁩m, ⁨3.4⁩mo, ⁨5.1⁩mo, ⁨8.9⁩mo]
+31/12 15:28:19  enchaînement : question suivante « Un patient est traité à la phase précoce d'un… » [note 1795548278638, ord 0, paquet Anesthésie – Anticoagulants oraux directs (AOD), ouvre 1792268438701]
+31/12 15:28:43  réponse affichée après 24 s « Un patient est traité à la phase précoce d'un… » [note 1795548278638, ord 0, paquet Anesthésie – Anticoagulants oraux directs (AOD), ouvre 1792268438701]
+31/12 15:28:43  réponse tapée jugée FAUX « Un patient est traité à la phase précoce d'un… » [note 1795548278638, ord 0, paquet Anesthésie – Anticoagulants oraux directs (AOD), ouvre 1792268438701]
+31/12 15:29:20  écran éteint avec une carte en attente, retour programmé
+31/12 15:30:48  après la note, tête de file du paquet ouvert : note 1794489955175, ord 0, délais [⁨10⁩m, ⁨3.6⁩mo, ⁨5.2⁩mo, ⁨8.7⁩mo]
+31/12 15:30:48  noté Difficile en 149 s « Un patient est traité à la phase précoce d'un… » [note 1795548278638, ord 0, paquet Anesthésie – Anticoagulants oraux directs (AOD), ouvre 1792268438701] → Enregistré ✓
+31/12 15:30:49  message d'attention (partage) : partage-05
+31/12 15:30:49  excursion : aucune voisine due pour « Un patient est traité à la phase précoce d'un… » [note 1795548278638, ord 0, paquet Anesthésie – Anticoagulants oraux directs (AOD), ouvre 1792268438701]
+31/12 15:30:49  tirage : paquet 1792268438701 (choix fixe), tête de file note 1794489955175 ord 0, délais [⁨10⁩m, ⁨3.6⁩mo, ⁨5.2⁩mo, ⁨8.7⁩mo]
+31/12 15:30:49  enchaînement : question suivante « Quand utiliser des dispositifs de mesure du d… » [note 1794489955175, ord 0, paquet 2025 – Choc et monitorage hémodynamique, ouvre 1792268438701]
+31/12 15:30:49  message bloquant affiché (15 s) : partage-05
+31/12 15:31:23  « Je ne sais pas » après 33 s « Quand utiliser des dispositifs de mesure du d… » [note 1794489955175, ord 0, paquet 2025 – Choc et monitorage hémodynamique, ouvre 1792268438701]
+31/12 15:31:59  après la note, tête de file du paquet ouvert : note 1794158587789, ord 0, délais [⁨10⁩m, ⁨17⁩d, ⁨26⁩d, ⁨1.4⁩mo]
+31/12 15:31:59  noté Difficile en 68 s « Quand utiliser des dispositifs de mesure du d… » [note 1794489955175, ord 0, paquet 2025 – Choc et monitorage hémodynamique, ouvre 1792268438701] → Enregistré ✓
+31/12 15:31:59  tirage : paquet 1792268438701 (choix fixe), tête de file note 1794158587789 ord 0, délais [⁨10⁩m, ⁨17⁩d, ⁨26⁩d, ⁨1.4⁩mo]
+31/12 15:31:59  enchaînement : question suivante « Un patient est programmé pour une coloscopie … » [note 1794158587789, ord 0, paquet 2016 – Préparation colique et anesthésie générale, ouvre 1792268438701]
+31/12 15:32:13  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 15:42:13  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 15:42:13  carte rouverte depuis le bouton
+31/12 15:42:17  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 15:44:37  appui sur la notification « Question en attente »
+31/12 15:44:37  carte rouverte depuis le bouton
+31/12 15:44:47  « Je ne sais pas » après 767 s « Un patient est programmé pour une coloscopie … » [note 1794158587789, ord 0, paquet 2016 – Préparation colique et anesthésie générale, ouvre 1792268438701]
+31/12 15:44:51  après la note, tête de file du paquet ouvert : note 1795548278950, ord 0, délais [⁨10⁩m, ⁨3.8⁩mo, ⁨5.9⁩mo, ⁨10.3⁩mo]
+31/12 15:44:51  noté Difficile en 771 s « Un patient est programmé pour une coloscopie … » [note 1794158587789, ord 0, paquet 2016 – Préparation colique et anesthésie générale, ouvre 1792268438701] → Enregistré ✓
+31/12 15:44:51  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795548278950 ord 0, délais [⁨10⁩m, ⁨3.8⁩mo, ⁨5.9⁩mo, ⁨10.3⁩mo]
+31/12 15:44:51  enchaînement : question suivante « Quel bilan préopératoire et quel traitement m… » [note 1795548278950, ord 0, paquet Terrain – Rétrécissement mitral, ouvre 1792268438701]
+31/12 15:44:58  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 15:48:06  écran éteint avec une carte en attente
+31/12 15:51:51  écran éteint avec une carte en attente
+31/12 15:52:38  écran éteint avec une carte en attente
+31/12 15:54:58  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 15:54:58  carte rouverte depuis le bouton
+31/12 15:55:09  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 15:56:32  écran éteint avec une carte en attente
+31/12 15:57:21  écran éteint avec une carte en attente
+31/12 16:05:09  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 16:05:09  carte rouverte depuis le bouton
+31/12 16:05:11  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 16:08:29  carte rouverte depuis le bouton
+31/12 16:08:32  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 16:14:43  la carte précédente attend encore à l'écran, pas de nouvelle carte.
+31/12 16:18:32  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 16:18:32  carte rouverte depuis le bouton
+31/12 16:18:34  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 16:24:54  écran éteint avec une carte en attente
+31/12 16:25:30  envoi du soir programmé pour le 31/12 à 22:30
+31/12 16:25:30  règles de lecture appliquées (version 2, 1 groupes)
+31/12 16:25:30  règles de lecture : Règles mises à jour.
+31/12 16:25:31  mise à jour automatique : v1.0.81 disponible
+31/12 16:25:31  Messages : pas de fichier regles/messages.json dans le dépôt (banque intégrée utilisée).
+31/12 16:25:53  domaines : 27244 notes classées
+31/12 16:26:39  mise à jour : v1.0.81 téléchargée (73184 Ko), gardée pour l'installation, installation demandée
+31/12 16:26:40  mise à jour : confirmation demandée (fenêtre + notification)
+31/12 16:26:40  mise à jour : échec (3) INSTALL_FAILED_ABORTED: User rejected permissions
+31/12 16:26:47  mise à jour : installation de v1.0.81 depuis le fichier gardé
+31/12 16:26:48  mise à jour : confirmation demandée (fenêtre + notification)
+31/12 16:26:51  mise à jour installée
+31/12 16:58:36  carte en attente remontrée, notification (Terrain – Rétrécissement mitral) « Quel bilan préopératoire et quel traitement m… » [note 1795548278950, ord 0, paquet Terrain – Rétrécissement mitral, ouvre 1792268438701]
+31/12 17:00:10  écran plein ouvert : carte annoncée toujours due [note 1795548278950, paquet 1792268438701]
+31/12 17:00:16  « Je ne sais pas » après 6 s « Quel bilan préopératoire et quel traitement m… » [note 1795548278950, ord 0, paquet Terrain – Rétrécissement mitral, ouvre 1792268438701]
+31/12 17:00:16  règles de lecture appliquées (version 2, 1 groupes)
+31/12 17:00:33  mise de côté, sans note dans Anki « Quel bilan préopératoire et quel traitement m… » [note 1795548278950, ord 0, paquet Terrain – Rétrécissement mitral, ouvre 1792268438701]
+31/12 17:00:33  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795548278950 ord 0, délais [⁨10⁩m, ⁨3,8⁩mo, ⁨5,9⁩mo, ⁨10,3⁩mo]
+31/12 17:00:34  enchaînement (plein écran) : question suivante « Quel bilan préopératoire et quel traitement m… » [note 1795548278950, ord 0, paquet Terrain – Rétrécissement mitral, ouvre 1792268438701]
+31/12 17:00:36  mise de côté, sans note dans Anki « Quel bilan préopératoire et quel traitement m… » [note 1795548278950, ord 0, paquet Terrain – Rétrécissement mitral, ouvre 1792268438701]
+31/12 17:00:36  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795548278950 ord 0, délais [⁨10⁩m, ⁨3,8⁩mo, ⁨5,9⁩mo, ⁨10,3⁩mo]
+31/12 17:00:36  enchaînement (plein écran) : question suivante « Quel bilan préopératoire et quel traitement m… » [note 1795548278950, ord 0, paquet Terrain – Rétrécissement mitral, ouvre 1792268438701]
+31/12 17:00:40  pop-up réduit en bouton « Quel bilan préopératoire et quel traitement m… » [note 1795548278950, ord 0, paquet Terrain – Rétrécissement mitral, ouvre 1792268438701]
+31/12 17:00:40  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 17:01:03  carte rouverte depuis le bouton
+31/12 17:01:07  « Je ne sais pas » après 26 s « Quel bilan préopératoire et quel traitement m… » [note 1795548278950, ord 0, paquet Terrain – Rétrécissement mitral, ouvre 1792268438701]
+31/12 17:01:10  mise de côté, sans note dans Anki « Quel bilan préopératoire et quel traitement m… » [note 1795548278950, ord 0, paquet Terrain – Rétrécissement mitral, ouvre 1792268438701]
+31/12 17:01:10  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795602259169 ord 0, délais [⁨10⁩m, ⁨3,2⁩mo, ⁨4,9⁩mo, ⁨8,6⁩mo]
+31/12 17:01:10  enchaînement : question suivante « Quelle réhydratation et quelle insulinothérap… » [note 1795602259169, ord 0, paquet Réanimation hydroélectrolytique – Acidocétose diabétique, ouvre 1792268438701]
+31/12 17:01:16  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 17:03:18  widget : fr.mar.questionflash.WIDGET_ANSWER sur un affichage périmé, rafraîchi
+31/12 17:03:31  écran éteint avec une carte en attente
+31/12 17:11:16  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 17:11:16  carte rouverte depuis le bouton
+31/12 17:11:17  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 17:21:17  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 17:21:17  carte rouverte depuis le bouton
+31/12 17:21:20  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 17:30:01  écran éteint avec une carte en attente
+31/12 17:31:20  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 17:31:21  carte rouverte depuis le bouton
+31/12 17:31:34  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 17:33:36  écran éteint avec une carte en attente
+31/12 17:38:51  écran éteint avec une carte en attente
+31/12 17:41:34  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 17:41:34  carte rouverte depuis le bouton
+31/12 17:41:36  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 17:45:04  écran éteint avec une carte en attente
+31/12 17:46:09  écran éteint avec une carte en attente
+31/12 17:48:08  écran éteint avec une carte en attente
+31/12 17:51:36  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 17:51:36  carte rouverte depuis le bouton
+31/12 17:51:37  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 17:57:05  écran éteint avec une carte en attente
+31/12 17:58:19  écran éteint avec une carte en attente
+31/12 18:02:00  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 18:02:00  carte rouverte depuis le bouton
+31/12 18:02:01  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 18:03:28  la carte précédente attend encore à l'écran, pas de nouvelle carte.
+31/12 18:06:56  écran éteint avec une carte en attente
+31/12 18:12:06  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 18:12:06  carte rouverte depuis le bouton
+31/12 18:12:07  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 18:22:07  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 18:22:07  carte rouverte depuis le bouton
+31/12 18:22:10  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 18:26:08  la carte précédente attend encore à l'écran, pas de nouvelle carte.
+31/12 18:30:12  écran éteint avec une carte en attente
+31/12 18:30:23  écran éteint avec une carte en attente
+31/12 18:32:10  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 18:32:10  carte rouverte depuis le bouton
+31/12 18:32:11  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 18:42:11  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 18:42:11  carte rouverte depuis le bouton
+31/12 18:42:12  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 18:45:44  écran éteint avec une carte en attente
+31/12 18:46:50  écran éteint avec une carte en attente
+31/12 18:50:51  écran éteint avec une carte en attente
+31/12 18:52:12  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 18:52:12  carte rouverte depuis le bouton
+31/12 18:52:32  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 18:54:46  écran éteint avec une carte en attente
+31/12 18:58:13  écran éteint avec une carte en attente
+31/12 19:02:32  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 19:02:32  carte rouverte depuis le bouton
+31/12 19:02:34  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 19:04:13  écran éteint avec une carte en attente
+31/12 19:11:09  écran éteint avec une carte en attente
+31/12 19:11:11  la carte précédente attend encore à l'écran, pas de nouvelle carte.
+31/12 19:13:15  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 19:13:15  carte rouverte depuis le bouton
+31/12 19:13:23  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 19:16:26  écran éteint avec une carte en attente
+31/12 19:23:23  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 19:23:23  carte rouverte depuis le bouton
+31/12 19:23:24  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 19:24:45  écran éteint avec une carte en attente
+31/12 19:26:48  écran éteint avec une carte en attente
+31/12 19:27:10  écran éteint avec une carte en attente
+31/12 19:28:11  écran éteint avec une carte en attente
+31/12 19:34:14  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 19:34:14  carte rouverte depuis le bouton
+31/12 19:34:32  question passée (bouton Suivante) « Quelle réhydratation et quelle insulinothérap… » [note 1795602259169, ord 0, paquet Réanimation hydroélectrolytique – Acidocétose diabétique, ouvre 1792268438701]
+31/12 19:34:33  tirage : paquet 1792268438701 (choix fixe), tête de file note 1794469038920 ord 0, délais [⁨10⁩m, ⁨2.6⁩mo, ⁨3.6⁩mo, ⁨6⁩mo]
+31/12 19:34:33  enchaînement : question suivante « Aspergillose invasive chez l'adulte en hémato… » [note 1794469038920, ord 0, paquet BGN multirésistants, allergie, antifongiques, ouvre 1792268438701]
+31/12 19:34:33  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 19:34:36  écran éteint avec une carte en attente
+31/12 19:34:56  écran éteint avec une carte en attente
+31/12 19:44:33  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 19:44:33  carte rouverte depuis le bouton
+31/12 19:44:53  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 19:45:08  écran éteint avec une carte en attente
+31/12 19:45:30  écran éteint avec une carte en attente
+31/12 19:54:53  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 19:54:53  carte rouverte depuis le bouton
+31/12 19:54:54  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 19:57:06  la carte précédente attend encore à l'écran, pas de nouvelle carte.
+31/12 19:57:53  écran éteint avec une carte en attente
+31/12 20:00:52  écran éteint avec une carte en attente
+31/12 20:02:26  écran éteint avec une carte en attente
+31/12 20:04:50  écran éteint avec une carte en attente
+31/12 20:05:09  délai de réouverture écoulé : endormi=false, réduite=true
+31/12 20:05:09  carte rouverte depuis le bouton
+31/12 20:05:11  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 20:09:08  écran éteint avec une carte en attente
+31/12 20:10:09  écran éteint avec une carte en attente
+31/12 20:11:30  carte rouverte depuis le bouton
+31/12 20:11:31  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 20:14:38  écran éteint avec une carte en attente
+31/12 20:16:02  écran éteint avec une carte en attente
+31/12 20:16:14  écran éteint avec une carte en attente
+31/12 20:21:31  délai de réouverture écoulé : endormi=true, réduite=true
+31/12 20:21:31  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+31/12 20:26:12  écran éteint avec une carte en attente
+31/12 20:26:17  écran éteint avec une carte en attente
+31/12 20:29:23  widget : ANSWER « Aspergillose invasive chez l'adulte en hémato… » [note 1794469038920, ord 0, paquet BGN multirésistants, allergie, antifongiques, ouvre 1792268438701]
+31/12 20:29:23  carte rouverte depuis le bouton
+31/12 20:29:25  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 20:29:26  widget : ANSWER « Aspergillose invasive chez l'adulte en hémato… » [note 1794469038920, ord 0, paquet BGN multirésistants, allergie, antifongiques, ouvre 1792268438701]
+31/12 20:29:26  carte rouverte depuis le bouton
+31/12 20:29:27  carte réduite en bouton, réouverture prévue dans 10 min
+31/12 20:29:27  envoi du soir programmé pour le 31/12 à 22:30
+31/12 20:29:27  rattrapage d'envoi (ouverture de l'appli) : dernier envoi réussi il y a 20 h
+31/12 20:29:28  mise à jour automatique : v1.0.85 disponible
+31/12 20:29:31  test recherche AnkiDroid : deck:* = 27251 · absurde = — · is:new = 26466 · rated:1 = 8 · prop:ivl>=21 = 506 · is:suspended = 18352 · tag:marked = 30 / Verdict : recherche prise en charge ✓ / « — » : curseur nul, c'est-à-dire aucune note trouvée. Ce n'est pas une panne.
