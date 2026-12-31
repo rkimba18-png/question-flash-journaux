@@ -1,49 +1,9 @@
-=== Question Flash — journal exporté le 31/12/2026 20:29 ===
-Appli 1.0.81 · AnkiDroid 2.25.3 · Android 17 (SDK 37) · Nothing A059
+=== Question Flash — journal exporté le 31/12/2026 22:31 ===
+Appli 1.0.85 · AnkiDroid 2.25.3 · Android 17 (SDK 37) · Nothing A059
 Réglages : actif=true, intervalle=45 min, plage=8h-22h, paquet=Tous les paquets (-2), popup=false, verrou=true, ouvrirAnki=false, chrono=120s, rouvrirBouton=10min, son=Silencieux, réveil=true, pasDansAnki=true, enchaîner=true, bilans=Bilan du soir
 Autorisations : AnkiDroid=true, superposition=true, pleinÉcran=true, usage=true
-État : tâche programmée=true, pop-up=true, écran plein ouvert=false (visible=false), carte en attente=note 1794469038920 ord 0 (popup), Ne pas déranger=false, batterie sans restriction=true
+État : tâche programmée=true, pop-up=false, écran plein ouvert=false (visible=false), carte en attente=note 1794469038920 ord 0 (notif), Ne pas déranger=false, batterie sans restriction=true
 --- événements (du plus ancien au plus récent) ---
-30/12 18:12:09  écran éteint avec une carte en attente
-30/12 18:12:35  écran éteint avec une carte en attente
-30/12 18:12:47  écran éteint avec une carte en attente
-30/12 18:13:49  écran éteint avec une carte en attente
-30/12 18:14:15  écran éteint avec une carte en attente
-30/12 18:14:37  écran éteint avec une carte en attente
-30/12 18:20:04  délai de réouverture écoulé : endormi=false, réduite=true
-30/12 18:20:04  carte rouverte depuis le bouton
-30/12 18:20:34  carte réduite en bouton, réouverture prévue dans 10 min
-30/12 18:23:08  écran éteint avec une carte en attente
-30/12 18:24:43  écran éteint avec une carte en attente
-30/12 18:25:59  la carte précédente attend encore à l'écran, pas de nouvelle carte.
-30/12 18:26:08  écran éteint avec une carte en attente
-30/12 18:27:38  écran éteint avec une carte en attente
-30/12 18:30:34  délai de réouverture écoulé : endormi=false, réduite=true
-30/12 18:30:34  carte rouverte depuis le bouton
-30/12 18:30:38  carte réduite en bouton, réouverture prévue dans 10 min
-30/12 18:32:35  écran éteint avec une carte en attente
-30/12 18:40:38  délai de réouverture écoulé : endormi=false, réduite=true
-30/12 18:40:38  carte rouverte depuis le bouton
-30/12 18:41:08  écran éteint avec une carte en attente, retour programmé
-30/12 18:41:20  carte réduite en bouton, réouverture prévue dans 10 min
-30/12 18:41:21  écran éteint avec une carte en attente
-30/12 18:50:47  écran éteint avec une carte en attente
-30/12 18:51:20  délai de réouverture écoulé : endormi=false, réduite=true
-30/12 18:51:20  carte rouverte depuis le bouton
-30/12 18:51:30  écran éteint avec une carte en attente, retour programmé
-30/12 18:57:54  carte réduite en bouton, réouverture prévue dans 10 min
-30/12 18:58:23  écran éteint avec une carte en attente
-30/12 19:02:58  écran éteint avec une carte en attente
-30/12 19:06:08  écran éteint avec une carte en attente
-30/12 19:08:11  délai de réouverture écoulé : endormi=true, réduite=true
-30/12 19:08:11  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-30/12 19:09:01  écran éteint avec une carte en attente
-30/12 19:12:02  la carte précédente attend encore à l'écran, pas de nouvelle carte.
-30/12 19:18:11  délai de réouverture écoulé : endormi=true, réduite=true
-30/12 19:18:11  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-30/12 19:24:08  écran éteint avec une carte en attente
-30/12 19:25:12  écran éteint avec une carte en attente
-30/12 19:25:43  écran éteint avec une carte en attente
 30/12 19:28:11  délai de réouverture écoulé : endormi=false, réduite=true
 30/12 19:28:11  carte rouverte depuis le bouton
 30/12 19:28:12  carte réduite en bouton, réouverture prévue dans 10 min
@@ -604,3 +564,43 @@ Autorisations : AnkiDroid=true, superposition=true, pleinÉcran=true, usage=true
 31/12 20:29:27  rattrapage d'envoi (ouverture de l'appli) : dernier envoi réussi il y a 20 h
 31/12 20:29:28  mise à jour automatique : v1.0.85 disponible
 31/12 20:29:31  test recherche AnkiDroid : deck:* = 27251 · absurde = — · is:new = 26466 · rated:1 = 8 · prop:ivl>=21 = 506 · is:suspended = 18352 · tag:marked = 30 / Verdict : recherche prise en charge ✓ / « — » : curseur nul, c'est-à-dire aucune note trouvée. Ce n'est pas une panne.
+31/12 20:29:43  envoi du journal : Journal envoyé ✓ (31/12 20:29) : journaux, stats et verdicts du 2026-12-31, plus 1 jour en retard.
+31/12 20:33:12  écran éteint avec une carte en attente
+31/12 20:33:35  écran éteint avec une carte en attente
+31/12 20:36:32  mise à jour : v1.0.85 téléchargée (73184 Ko), gardée pour l'installation, installation demandée
+31/12 20:36:33  mise à jour : confirmation demandée (fenêtre + notification)
+31/12 20:39:27  délai de réouverture écoulé : endormi=true, réduite=true
+31/12 20:39:27  téléphone verrouillé : carte gardée à l'écran (bouton ?)
+31/12 20:41:26  la carte précédente attend encore à l'écran, pas de nouvelle carte.
+31/12 20:45:03  mise à jour installée
+31/12 20:48:27  envoi du soir programmé pour le 31/12 à 22:30
+31/12 20:48:27  règles de lecture appliquées (version 2, 1 groupes)
+31/12 20:48:32  test recherche AnkiDroid : deck:* = 27251 · absurde = — · is:new = 26466 · rated:1 = 8 · prop:ivl>=21 = 506 · is:suspended = 18352 · tag:marked = 30 / Verdict : recherche prise en charge ✓ / « — » : curseur nul, c'est-à-dire aucune note trouvée. Ce n'est pas une panne.
+31/12 21:26:09  bilan du soir envoyé
+31/12 21:26:10  carte en attente remontrée, notification (BGN multirésistants, allergie, antifongiques) « Aspergillose invasive chez l'adulte en hémato… » [note 1794469038920, ord 0, paquet BGN multirésistants, allergie, antifongiques, ouvre 1792268438701]
+31/12 22:10:59  hors plage horaire, rien envoyé.
+31/12 22:23:33  reco sur l'écran de verrouillage : lecture impossible (IllegalStateException)
+31/12 22:27:31  index IA : Lecture des notes dans AnkiDroid…
+31/12 22:27:45  index IA : mots lus : 2500 / 27257 notes
+31/12 22:27:46  index IA : mots lus : 5000 / 27257 notes
+31/12 22:27:47  index IA : mots lus : 7500 / 27257 notes
+31/12 22:27:48  index IA : mots lus : 10000 / 27257 notes
+31/12 22:27:49  index IA : mots lus : 12500 / 27257 notes
+31/12 22:27:50  index IA : mots lus : 15000 / 27257 notes
+31/12 22:27:51  index IA : mots lus : 17500 / 27257 notes
+31/12 22:27:52  index IA : mots lus : 20000 / 27257 notes
+31/12 22:27:55  index IA : mots lus : 22500 / 27257 notes
+31/12 22:28:00  index IA : mots lus : 25000 / 27257 notes
+31/12 22:28:17  index IA : voisins calculés : 2500 / 27257 notes
+31/12 22:28:31  index IA : voisins calculés : 5000 / 27257 notes
+31/12 22:28:45  index IA : voisins calculés : 7500 / 27257 notes
+31/12 22:28:58  index IA : voisins calculés : 10000 / 27257 notes
+31/12 22:29:20  index IA : voisins calculés : 12500 / 27257 notes
+31/12 22:29:32  index IA : voisins calculés : 15000 / 27257 notes
+31/12 22:29:39  index IA : voisins calculés : 17500 / 27257 notes
+31/12 22:29:58  index IA : voisins calculés : 20000 / 27257 notes
+31/12 22:30:23  index IA : voisins calculés : 22500 / 27257 notes
+31/12 22:30:34  index IA : voisins calculés : 25000 / 27257 notes
+31/12 22:30:55  index IA : Index prêt : 27257 notes, 26568 avec des voisins, calculé en 204 s.
+31/12 22:31:53  modèle IA : Cartes lues par le modèle : 27258 (39 s).
+31/12 22:31:56  envoi du soir déclenché (alarme)
