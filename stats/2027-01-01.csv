@@ -20,3 +20,12 @@ debut_ms;note_id;ord;paquet;reflexion_ms;lecture_ms;argumentaire_vu_en_entier;is
 1798797624733;1794177603933;0;MAR::SRLF::2026 – Choc cardiogénique de l'adulte;23481;1717;1;NOTEE;3;JUSTE
 1798799312928;1794177603933;0;MAR::SRLF::2026 – Choc cardiogénique de l'adulte;25904;0;-1;ANKI;0;
 1798800068427;1797092122398;0;MAR::Livres::MAPAR 2025::Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux;0;0;-1;ECRAN;0;
+1798810150100;1797092122398;0;MAR::Livres::MAPAR 2025::Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux;2442;11536;1;PASSEE;0;NESAIT
+1798810164378;1795160752181;0;MAR::Livres::Infectiologie en réanimation (2020)::Partie IV – Nouveaux ATB en développement;4722;13320;1;PASSEE;0;NESAIT
+1798810183046;1795160752013;0;MAR::Livres::Infectiologie en réanimation (2020)::Partie III – Staphylococcus aureus;6798;54573;1;NOTEE;2;NESAIT
+1798810244773;1795160752007;0;MAR::Livres::Infectiologie en réanimation (2020)::Partie III – Staphylococcus aureus;6241;94524;1;SANS_NOTE;0;NESAIT
+1798810506949;1795160752007;0;MAR::Livres::Infectiologie en réanimation (2020)::Partie III – Staphylococcus aureus;3523;39450;1;NOTEE;2;NESAIT
+1798816948570;1795160752057;0;MAR::Livres::Infectiologie en réanimation (2020)::Partie IV – Antifongiques d’usage systémique;1664;0;-1;ECRAN;0;
+1798810149536;1795585515167;0;MAR::Livres::MAPAR 2025::Réanimation infectieuse – Infection sur chambre implantable ou cathéter central tunnelisé de longue durée;6801243;0;-1;FERMEE;0;
+1798822093849;1795160752015;0;MAR::Livres::Infectiologie en réanimation (2020)::Partie III – Staphylococcus aureus;21064;67153;1;SANS_NOTE;0;NESAIT
+1798822447208;1795160752013;0;MAR::Livres::Infectiologie en réanimation (2020)::Partie III – Staphylococcus aureus;20664;18250;1;NOTEE;2;PARTIEL
