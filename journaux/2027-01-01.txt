@@ -1,439 +1,9 @@
-=== Question Flash — journal exporté le 01/01/2027 12:04 ===
-Appli 1.0.88 · AnkiDroid 2.25.3 · Android 17 (SDK 37) · Nothing A059
+=== Question Flash — journal exporté le 01/01/2027 22:30 ===
+Appli 1.0.90 · AnkiDroid 2.25.3 · Android 17 (SDK 37) · Nothing A059
 Réglages : actif=true, intervalle=45 min, plage=8h-22h, paquet=Tous les paquets (-2), popup=false, verrou=true, ouvrirAnki=false, chrono=120s, rouvrirBouton=10min, son=Silencieux, réveil=true, pasDansAnki=true, enchaîner=true, bilans=Bilan du soir
 Autorisations : AnkiDroid=true, superposition=true, pleinÉcran=true, usage=true
-État : tâche programmée=true, pop-up=true, écran plein ouvert=false (visible=false), carte en attente=note 1797092122398 ord 0 (popup), Ne pas déranger=false, batterie sans restriction=true
+État : tâche programmée=true, pop-up=true, écran plein ouvert=false (visible=false), carte en attente=note 1795160752007 ord 0 (popup), Ne pas déranger=false, batterie sans restriction=true
 --- événements (du plus ancien au plus récent) ---
-31/12 19:02:34  carte réduite en bouton, réouverture prévue dans 10 min
-31/12 19:04:13  écran éteint avec une carte en attente
-31/12 19:11:09  écran éteint avec une carte en attente
-31/12 19:11:11  la carte précédente attend encore à l'écran, pas de nouvelle carte.
-31/12 19:13:15  délai de réouverture écoulé : endormi=false, réduite=true
-31/12 19:13:15  carte rouverte depuis le bouton
-31/12 19:13:23  carte réduite en bouton, réouverture prévue dans 10 min
-31/12 19:16:26  écran éteint avec une carte en attente
-31/12 19:23:23  délai de réouverture écoulé : endormi=false, réduite=true
-31/12 19:23:23  carte rouverte depuis le bouton
-31/12 19:23:24  carte réduite en bouton, réouverture prévue dans 10 min
-31/12 19:24:45  écran éteint avec une carte en attente
-31/12 19:26:48  écran éteint avec une carte en attente
-31/12 19:27:10  écran éteint avec une carte en attente
-31/12 19:28:11  écran éteint avec une carte en attente
-31/12 19:34:14  délai de réouverture écoulé : endormi=false, réduite=true
-31/12 19:34:14  carte rouverte depuis le bouton
-31/12 19:34:32  question passée (bouton Suivante) « Quelle réhydratation et quelle insulinothérap… » [note 1795602259169, ord 0, paquet Réanimation hydroélectrolytique – Acidocétose diabétique, ouvre 1792268438701]
-31/12 19:34:33  tirage : paquet 1792268438701 (choix fixe), tête de file note 1794469038920 ord 0, délais [⁨10⁩m, ⁨2.6⁩mo, ⁨3.6⁩mo, ⁨6⁩mo]
-31/12 19:34:33  enchaînement : question suivante « Aspergillose invasive chez l'adulte en hémato… » [note 1794469038920, ord 0, paquet BGN multirésistants, allergie, antifongiques, ouvre 1792268438701]
-31/12 19:34:33  carte réduite en bouton, réouverture prévue dans 10 min
-31/12 19:34:36  écran éteint avec une carte en attente
-31/12 19:34:56  écran éteint avec une carte en attente
-31/12 19:44:33  délai de réouverture écoulé : endormi=false, réduite=true
-31/12 19:44:33  carte rouverte depuis le bouton
-31/12 19:44:53  carte réduite en bouton, réouverture prévue dans 10 min
-31/12 19:45:08  écran éteint avec une carte en attente
-31/12 19:45:30  écran éteint avec une carte en attente
-31/12 19:54:53  délai de réouverture écoulé : endormi=false, réduite=true
-31/12 19:54:53  carte rouverte depuis le bouton
-31/12 19:54:54  carte réduite en bouton, réouverture prévue dans 10 min
-31/12 19:57:06  la carte précédente attend encore à l'écran, pas de nouvelle carte.
-31/12 19:57:53  écran éteint avec une carte en attente
-31/12 20:00:52  écran éteint avec une carte en attente
-31/12 20:02:26  écran éteint avec une carte en attente
-31/12 20:04:50  écran éteint avec une carte en attente
-31/12 20:05:09  délai de réouverture écoulé : endormi=false, réduite=true
-31/12 20:05:09  carte rouverte depuis le bouton
-31/12 20:05:11  carte réduite en bouton, réouverture prévue dans 10 min
-31/12 20:09:08  écran éteint avec une carte en attente
-31/12 20:10:09  écran éteint avec une carte en attente
-31/12 20:11:30  carte rouverte depuis le bouton
-31/12 20:11:31  carte réduite en bouton, réouverture prévue dans 10 min
-31/12 20:14:38  écran éteint avec une carte en attente
-31/12 20:16:02  écran éteint avec une carte en attente
-31/12 20:16:14  écran éteint avec une carte en attente
-31/12 20:21:31  délai de réouverture écoulé : endormi=true, réduite=true
-31/12 20:21:31  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-31/12 20:26:12  écran éteint avec une carte en attente
-31/12 20:26:17  écran éteint avec une carte en attente
-31/12 20:29:23  widget : ANSWER « Aspergillose invasive chez l'adulte en hémato… » [note 1794469038920, ord 0, paquet BGN multirésistants, allergie, antifongiques, ouvre 1792268438701]
-31/12 20:29:23  carte rouverte depuis le bouton
-31/12 20:29:25  carte réduite en bouton, réouverture prévue dans 10 min
-31/12 20:29:26  widget : ANSWER « Aspergillose invasive chez l'adulte en hémato… » [note 1794469038920, ord 0, paquet BGN multirésistants, allergie, antifongiques, ouvre 1792268438701]
-31/12 20:29:26  carte rouverte depuis le bouton
-31/12 20:29:27  carte réduite en bouton, réouverture prévue dans 10 min
-31/12 20:29:27  envoi du soir programmé pour le 31/12 à 22:30
-31/12 20:29:27  rattrapage d'envoi (ouverture de l'appli) : dernier envoi réussi il y a 20 h
-31/12 20:29:28  mise à jour automatique : v1.0.85 disponible
-31/12 20:29:31  test recherche AnkiDroid : deck:* = 27251 · absurde = — · is:new = 26466 · rated:1 = 8 · prop:ivl>=21 = 506 · is:suspended = 18352 · tag:marked = 30 / Verdict : recherche prise en charge ✓ / « — » : curseur nul, c'est-à-dire aucune note trouvée. Ce n'est pas une panne.
-31/12 20:29:43  envoi du journal : Journal envoyé ✓ (31/12 20:29) : journaux, stats et verdicts du 2026-12-31, plus 1 jour en retard.
-31/12 20:33:12  écran éteint avec une carte en attente
-31/12 20:33:35  écran éteint avec une carte en attente
-31/12 20:36:32  mise à jour : v1.0.85 téléchargée (73184 Ko), gardée pour l'installation, installation demandée
-31/12 20:36:33  mise à jour : confirmation demandée (fenêtre + notification)
-31/12 20:39:27  délai de réouverture écoulé : endormi=true, réduite=true
-31/12 20:39:27  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-31/12 20:41:26  la carte précédente attend encore à l'écran, pas de nouvelle carte.
-31/12 20:45:03  mise à jour installée
-31/12 20:48:27  envoi du soir programmé pour le 31/12 à 22:30
-31/12 20:48:27  règles de lecture appliquées (version 2, 1 groupes)
-31/12 20:48:32  test recherche AnkiDroid : deck:* = 27251 · absurde = — · is:new = 26466 · rated:1 = 8 · prop:ivl>=21 = 506 · is:suspended = 18352 · tag:marked = 30 / Verdict : recherche prise en charge ✓ / « — » : curseur nul, c'est-à-dire aucune note trouvée. Ce n'est pas une panne.
-31/12 21:26:09  bilan du soir envoyé
-31/12 21:26:10  carte en attente remontrée, notification (BGN multirésistants, allergie, antifongiques) « Aspergillose invasive chez l'adulte en hémato… » [note 1794469038920, ord 0, paquet BGN multirésistants, allergie, antifongiques, ouvre 1792268438701]
-31/12 22:10:59  hors plage horaire, rien envoyé.
-31/12 22:23:33  reco sur l'écran de verrouillage : lecture impossible (IllegalStateException)
-31/12 22:27:31  index IA : Lecture des notes dans AnkiDroid…
-31/12 22:27:45  index IA : mots lus : 2500 / 27257 notes
-31/12 22:27:46  index IA : mots lus : 5000 / 27257 notes
-31/12 22:27:47  index IA : mots lus : 7500 / 27257 notes
-31/12 22:27:48  index IA : mots lus : 10000 / 27257 notes
-31/12 22:27:49  index IA : mots lus : 12500 / 27257 notes
-31/12 22:27:50  index IA : mots lus : 15000 / 27257 notes
-31/12 22:27:51  index IA : mots lus : 17500 / 27257 notes
-31/12 22:27:52  index IA : mots lus : 20000 / 27257 notes
-31/12 22:27:55  index IA : mots lus : 22500 / 27257 notes
-31/12 22:28:00  index IA : mots lus : 25000 / 27257 notes
-31/12 22:28:17  index IA : voisins calculés : 2500 / 27257 notes
-31/12 22:28:31  index IA : voisins calculés : 5000 / 27257 notes
-31/12 22:28:45  index IA : voisins calculés : 7500 / 27257 notes
-31/12 22:28:58  index IA : voisins calculés : 10000 / 27257 notes
-31/12 22:29:20  index IA : voisins calculés : 12500 / 27257 notes
-31/12 22:29:32  index IA : voisins calculés : 15000 / 27257 notes
-31/12 22:29:39  index IA : voisins calculés : 17500 / 27257 notes
-31/12 22:29:58  index IA : voisins calculés : 20000 / 27257 notes
-31/12 22:30:23  index IA : voisins calculés : 22500 / 27257 notes
-31/12 22:30:34  index IA : voisins calculés : 25000 / 27257 notes
-31/12 22:30:55  index IA : Index prêt : 27257 notes, 26568 avec des voisins, calculé en 204 s.
-31/12 22:31:53  modèle IA : Cartes lues par le modèle : 27258 (39 s).
-31/12 22:31:56  envoi du soir déclenché (alarme)
-31/12 22:32:05  envoi du journal : Journal envoyé ✓ (31/12 22:31) : journaux, stats et verdicts du 2026-12-31.
-31/12 22:32:05  envoi du soir programmé pour le 01/01 à 22:30
-31/12 22:56:26  hors plage horaire, rien envoyé.
-31/12 23:26:13  envoi du soir programmé pour le 01/01 à 22:30
-31/12 23:26:13  règles de lecture appliquées (version 2, 1 groupes)
-31/12 23:26:14  règles de lecture appliquées (version 2, 1 groupes)
-31/12 23:26:14  mise à jour automatique : v1.0.86 disponible
-31/12 23:26:14  règles de lecture : Règles mises à jour.
-31/12 23:26:14  Messages : pas de fichier regles/messages.json dans le dépôt (banque intégrée utilisée).
-31/12 23:28:58  mise à jour : reprise de v1.0.86 à 57365 Ko
-31/12 23:30:10  mise à jour : v1.0.86 téléchargée (73184 Ko), gardée pour l'installation, installation demandée
-31/12 23:30:10  mise à jour : échec (4) INSTALL_PARSE_FAILED_NOT_APK: Failed to parse /data/app/vmdl593224738.tmp/QuestionFlash.apk: Failed to load asset path /data/app/vmdl593224738.tmp/QuestionFlash.apk
-31/12 23:30:42  mise à jour : v1.0.86 interrompue à 0 octets sur 74940621, reprise possible
-31/12 23:30:49  mise à jour : v1.0.86 retrouvée sur le téléphone (78912 Ko), installable sans réseau
-31/12 23:30:49  mise à jour : v1.0.86 déjà téléchargée, installation sans réseau
-31/12 23:30:49  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl87972129.tmp/QuestionFlash.apk: Attempt to get length of null array
-31/12 23:30:56  mise à jour : installation de v1.0.86 depuis le fichier gardé
-31/12 23:30:56  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl972622842.tmp/QuestionFlash.apk: Attempt to get length of null array
-31/12 23:31:02  mise à jour : installation de v1.0.86 depuis le fichier gardé
-31/12 23:31:02  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl737022662.tmp/QuestionFlash.apk: Attempt to get length of null array
-31/12 23:31:06  mise à jour : v1.0.86 déjà téléchargée, installation sans réseau
-31/12 23:31:06  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl976242132.tmp/QuestionFlash.apk: Attempt to get length of null array
-31/12 23:31:09  mise à jour : v1.0.86 déjà téléchargée, installation sans réseau
-31/12 23:31:09  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl442425930.tmp/QuestionFlash.apk: Attempt to get length of null array
-31/12 23:31:18  envoi du soir programmé pour le 01/01 à 22:30
-31/12 23:31:18  mise à jour : v1.0.86 téléchargée, en attente d'installation
-31/12 23:31:20  mise à jour : v1.0.86 déjà téléchargée, installation sans réseau
-31/12 23:31:21  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl892475711.tmp/QuestionFlash.apk: Attempt to get length of null array
-31/12 23:31:23  mise à jour : installation de v1.0.86 depuis le fichier gardé
-31/12 23:31:23  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl1471482438.tmp/QuestionFlash.apk: Attempt to get length of null array
-31/12 23:31:29  mise à jour : v1.0.86 déjà téléchargée, installation sans réseau
-31/12 23:31:29  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl780668920.tmp/QuestionFlash.apk: Attempt to get length of null array
-31/12 23:31:31  envoi du soir programmé pour le 01/01 à 22:30
-31/12 23:31:31  mise à jour : v1.0.86 téléchargée, en attente d'installation
-31/12 23:32:14  envoi du soir programmé pour le 01/01 à 22:30
-31/12 23:32:14  mise à jour : v1.0.86 téléchargée, en attente d'installation
-31/12 23:32:16  mise à jour : v1.0.86 déjà téléchargée, installation sans réseau
-31/12 23:32:17  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl801500898.tmp/QuestionFlash.apk: Attempt to get length of null array
-31/12 23:32:18  mise à jour : installation de v1.0.86 depuis le fichier gardé
-31/12 23:32:19  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl845788413.tmp/QuestionFlash.apk: Attempt to get length of null array
-31/12 23:32:19  mise à jour : installation de v1.0.86 depuis le fichier gardé
-31/12 23:32:19  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl1142595569.tmp/QuestionFlash.apk: Attempt to get length of null array
-31/12 23:32:21  mise à jour : téléchargement de v1.0.86 abandonné
-31/12 23:34:14  mise à jour : reprise de v1.0.86 à 46364 Ko
-31/12 23:36:21  mise à jour : v1.0.86 interrompue à 75789776 octets sur 74940621, reprise possible
-31/12 23:36:29  mise à jour : v1.0.86 interrompue à 79955075 octets sur 74940621, reprise possible
-31/12 23:38:21  mise à jour : reprise de v1.0.86 à 40030 Ko
-31/12 23:38:58  mise à jour : v1.0.86 téléchargée (73184 Ko), gardée pour l'installation, installation demandée
-31/12 23:38:59  mise à jour : confirmation demandée (fenêtre + notification)
-31/12 23:40:20  mise à jour installée
-31/12 23:40:22  envoi du soir programmé pour le 01/01 à 22:30
-31/12 23:40:22  règles de lecture appliquées (version 2, 1 groupes)
-31/12 23:40:26  test recherche AnkiDroid : deck:* = 27259 · absurde = — · is:new = 26474 · rated:1 = 8 · prop:ivl>=21 = 506 · is:suspended = 18352 · tag:marked = 30 / Verdict : recherche prise en charge ✓ / « — » : curseur nul, c'est-à-dire aucune note trouvée. Ce n'est pas une panne.
-31/12 23:40:32  test recherche AnkiDroid : deck:* = 27259 · absurde = — · is:new = 26474 · rated:1 = 8 · prop:ivl>=21 = 506 · is:suspended = 18352 · tag:marked = 30 / Verdict : recherche prise en charge ✓ / « — » : curseur nul, c'est-à-dire aucune note trouvée. Ce n'est pas une panne.
-31/12 23:41:01  hors plage horaire, rien envoyé.
-31/12 23:47:56  envoi du soir programmé pour le 01/01 à 22:30
-31/12 23:47:56  règles de lecture appliquées (version 2, 1 groupes)
-31/12 23:47:58  série plein écran démarrée
-31/12 23:48:00  tirage : paquet 1792268438701 (choix tous), tête de file note 1795602259169 ord 0, délais [⁨10⁩m, ⁨3.2⁩mo, ⁨4.9⁩mo, ⁨8.6⁩mo]
-31/12 23:48:00  série : « Quelle réhydratation et quelle insulinothérap… » [note 1795602259169, ord 0, paquet Réanimation hydroélectrolytique – Acidocétose diabétique, ouvre 1792268438701]
-31/12 23:48:03  widget : ANSWER « Aspergillose invasive chez l'adulte en hémato… » [note 1794469038920, ord 0, paquet BGN multirésistants, allergie, antifongiques, ouvre 1792268438701]
-31/12 23:48:03  pop-up affiché « Aspergillose invasive chez l'adulte en hémato… » [note 1794469038920, ord 0, paquet BGN multirésistants, allergie, antifongiques, ouvre 1792268438701]
-31/12 23:48:11  « Je ne sais pas » après 8 s « Aspergillose invasive chez l'adulte en hémato… » [note 1794469038920, ord 0, paquet BGN multirésistants, allergie, antifongiques, ouvre 1792268438701]
-31/12 23:48:19  après la note, tête de file du paquet ouvert : note 1795548278950, ord 0, délais [⁨10⁩m, ⁨3.8⁩mo, ⁨5.9⁩mo, ⁨10.3⁩mo]
-31/12 23:48:19  noté À revoir en 12 s « Aspergillose invasive chez l'adulte en hémato… » [note 1794469038920, ord 0, paquet BGN multirésistants, allergie, antifongiques, ouvre 1792268438701] → Enregistré ✓
-31/12 23:48:19  excursion : aucune voisine due pour « Aspergillose invasive chez l'adulte en hémato… » [note 1794469038920, ord 0, paquet BGN multirésistants, allergie, antifongiques, ouvre 1792268438701]
-31/12 23:48:19  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795602259169 ord 0, délais [⁨10⁩m, ⁨3.2⁩mo, ⁨4.9⁩mo, ⁨8.6⁩mo]
-31/12 23:48:19  enchaînement : question suivante « Quelle réhydratation et quelle insulinothérap… » [note 1795602259169, ord 0, paquet Réanimation hydroélectrolytique – Acidocétose diabétique, ouvre 1792268438701]
-31/12 23:48:22  « Je ne sais pas » après 2 s « Quelle réhydratation et quelle insulinothérap… » [note 1795602259169, ord 0, paquet Réanimation hydroélectrolytique – Acidocétose diabétique, ouvre 1792268438701]
-31/12 23:48:50  mise de côté, sans note dans Anki « Quelle réhydratation et quelle insulinothérap… » [note 1795602259169, ord 0, paquet Réanimation hydroélectrolytique – Acidocétose diabétique, ouvre 1792268438701]
-31/12 23:48:50  tirage : paquet 1792268438701 (choix fixe), tête de file note 1794469038920 ord 0, délais [⁨10⁩m, ⁨2.6⁩mo, ⁨3.6⁩mo, ⁨6⁩mo]
-31/12 23:48:50  enchaînement : question suivante « Aspergillose invasive chez l'adulte en hémato… » [note 1794469038920, ord 0, paquet BGN multirésistants, allergie, antifongiques, ouvre 1792268438701]
-31/12 23:48:57  carte réduite en bouton, réouverture prévue dans 10 min
-31/12 23:49:53  écran éteint avec une carte en attente
-31/12 23:50:48  écran éteint avec une carte en attente
-31/12 23:54:18  écran éteint avec une carte en attente
-31/12 23:54:36  écran éteint avec une carte en attente
-31/12 23:57:28  écran éteint avec une carte en attente
-31/12 23:57:40  écran éteint avec une carte en attente
-31/12 23:59:27  écran éteint avec une carte en attente
-31/12 23:59:28  délai de réouverture écoulé : endormi=true, réduite=true
-31/12 23:59:28  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 00:00:03  écran éteint avec une carte en attente
-01/01 00:00:08  écran éteint avec une carte en attente
-01/01 00:02:43  écran éteint avec une carte en attente
-01/01 00:02:59  écran éteint avec une carte en attente
-01/01 00:09:28  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 00:09:28  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 00:12:01  écran éteint avec une carte en attente
-01/01 00:16:36  écran éteint avec une carte en attente
-01/01 00:19:31  délai de réouverture écoulé : endormi=false, réduite=true
-01/01 00:19:31  carte rouverte depuis le bouton
-01/01 00:19:52  carte réduite en bouton, réouverture prévue dans 10 min
-01/01 00:21:56  écran éteint avec une carte en attente
-01/01 00:22:31  écran éteint avec une carte en attente
-01/01 00:22:34  écran éteint avec une carte en attente
-01/01 00:25:36  écran éteint avec une carte en attente
-01/01 00:26:05  hors plage horaire, rien envoyé.
-01/01 00:26:38  écran éteint avec une carte en attente
-01/01 00:30:05  délai de réouverture écoulé : endormi=false, réduite=true
-01/01 00:30:05  carte rouverte depuis le bouton
-01/01 00:30:14  carte réduite en bouton, réouverture prévue dans 10 min
-01/01 00:32:40  écran éteint avec une carte en attente
-01/01 00:33:16  écran éteint avec une carte en attente
-01/01 00:33:48  écran éteint avec une carte en attente
-01/01 00:40:06  écran éteint avec une carte en attente
-01/01 00:40:14  délai de réouverture écoulé : endormi=false, réduite=true
-01/01 00:40:14  carte rouverte depuis le bouton
-01/01 00:40:24  carte réduite en bouton, réouverture prévue dans 10 min
-01/01 00:42:18  écran éteint avec une carte en attente
-01/01 00:42:51  écran éteint avec une carte en attente
-01/01 00:43:18  écran éteint avec une carte en attente
-01/01 00:43:46  écran éteint avec une carte en attente
-01/01 00:44:10  écran éteint avec une carte en attente
-01/01 00:44:50  écran éteint avec une carte en attente
-01/01 00:50:43  délai de réouverture écoulé : endormi=false, réduite=true
-01/01 00:50:44  carte rouverte depuis le bouton
-01/01 00:50:45  carte réduite en bouton, réouverture prévue dans 10 min
-01/01 01:00:45  délai de réouverture écoulé : endormi=false, réduite=true
-01/01 01:00:45  carte rouverte depuis le bouton
-01/01 01:00:48  écran éteint avec une carte en attente, retour programmé
-01/01 01:00:56  carte réduite en bouton, réouverture prévue dans 10 min
-01/01 01:03:30  écran éteint avec une carte en attente
-01/01 01:12:18  hors plage horaire, rien envoyé.
-01/01 01:18:26  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 01:18:26  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 01:35:56  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 01:35:56  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 01:53:26  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 01:53:26  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 02:02:49  hors plage horaire, rien envoyé.
-01/01 02:06:10  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 02:06:10  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 02:23:40  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 02:23:40  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 02:34:47  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 02:34:47  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 02:41:36  hors plage horaire, rien envoyé.
-01/01 02:44:47  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 02:44:47  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 03:02:17  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 03:02:17  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 03:19:47  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 03:19:47  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 03:27:25  hors plage horaire, rien envoyé.
-01/01 03:29:47  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 03:29:47  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 03:39:47  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 03:39:47  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 03:57:18  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 03:57:18  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 04:02:24  écran éteint avec une carte en attente
-01/01 04:02:24  écran éteint avec une carte en attente
-01/01 04:11:17  hors plage horaire, rien envoyé.
-01/01 04:11:17  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 04:11:17  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 04:21:17  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 04:21:17  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 04:38:25  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 04:38:25  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 04:55:55  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 04:55:55  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 04:56:01  hors plage horaire, rien envoyé.
-01/01 05:05:55  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 05:05:55  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 05:15:55  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 05:15:55  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 05:24:24  écran éteint avec une carte en attente
-01/01 05:25:01  écran éteint avec une carte en attente
-01/01 05:27:26  écran éteint avec une carte en attente
-01/01 05:28:52  écran éteint avec une carte en attente
-01/01 05:31:02  écran éteint avec une carte en attente
-01/01 05:32:52  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 05:32:52  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 05:42:08  hors plage horaire, rien envoyé.
-01/01 05:43:12  écran éteint avec une carte en attente
-01/01 05:43:44  écran éteint avec une carte en attente
-01/01 05:50:23  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 05:50:23  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 06:06:12  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 06:06:12  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 06:19:44  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 06:19:44  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 06:26:20  hors plage horaire, rien envoyé.
-01/01 06:35:19  écran éteint avec une carte en attente
-01/01 06:35:20  écran éteint avec une carte en attente
-01/01 06:35:23  écran éteint avec une carte en attente
-01/01 06:37:15  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 06:37:15  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 06:54:46  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 06:54:46  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 07:02:58  écran éteint avec une carte en attente
-01/01 07:06:12  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 07:06:12  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 07:11:14  hors plage horaire, rien envoyé.
-01/01 07:23:42  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 07:23:42  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 07:27:44  écran éteint avec une carte en attente
-01/01 07:27:54  écran éteint avec une carte en attente
-01/01 07:35:16  écran éteint avec une carte en attente
-01/01 07:35:33  écran éteint avec une carte en attente
-01/01 07:36:15  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 07:36:15  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 07:53:45  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 07:53:45  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 08:06:13  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 08:06:13  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 08:20:01  la carte précédente attend encore à l'écran, pas de nouvelle carte.
-01/01 08:23:43  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 08:23:43  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 08:37:40  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 08:37:40  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 08:47:40  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 08:47:40  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 08:50:54  écran éteint avec une carte en attente
-01/01 08:59:59  délai de réouverture écoulé : endormi=false, réduite=true
-01/01 08:59:59  carte rouverte depuis le bouton
-01/01 09:00:01  carte réduite en bouton, réouverture prévue dans 10 min
-01/01 09:05:13  écran éteint avec une carte en attente
-01/01 09:07:11  écran éteint avec une carte en attente
-01/01 09:09:37  la carte précédente attend encore à l'écran, pas de nouvelle carte.
-01/01 09:10:52  délai de réouverture écoulé : endormi=false, réduite=true
-01/01 09:10:52  carte rouverte depuis le bouton
-01/01 09:10:54  carte réduite en bouton, réouverture prévue dans 10 min
-01/01 09:12:05  écran éteint avec une carte en attente
-01/01 09:14:12  carte rouverte depuis le bouton
-01/01 09:14:16  carte réduite en bouton, réouverture prévue dans 10 min
-01/01 09:14:31  écran éteint avec une carte en attente
-01/01 09:15:57  écran éteint avec une carte en attente
-01/01 09:24:16  délai de réouverture écoulé : endormi=true, réduite=true
-01/01 09:24:16  téléphone verrouillé : carte gardée à l'écran (bouton ?)
-01/01 09:25:19  écran éteint avec une carte en attente
-01/01 09:25:31  écran éteint avec une carte en attente
-01/01 09:25:41  écran éteint avec une carte en attente
-01/01 09:28:11  écran éteint avec une carte en attente
-01/01 09:30:15  écran éteint avec une carte en attente
-01/01 09:30:30  écran éteint avec une carte en attente
-01/01 09:32:13  écran éteint avec une carte en attente
-01/01 09:32:25  écran éteint avec une carte en attente
-01/01 09:33:13  écran éteint avec une carte en attente
-01/01 09:34:16  délai de réouverture écoulé : endormi=false, réduite=true
-01/01 09:34:16  carte rouverte depuis le bouton
-01/01 09:34:23  carte réduite en bouton, réouverture prévue dans 10 min
-01/01 09:34:51  écran éteint avec une carte en attente
-01/01 09:36:46  carte rouverte depuis le bouton
-01/01 09:36:52  « Je ne sais pas » après 35281 s « Aspergillose invasive chez l'adulte en hémato… » [note 1794469038920, ord 0, paquet BGN multirésistants, allergie, antifongiques, ouvre 1792268438701]
-01/01 09:36:58  mise de côté, sans note dans Anki « Aspergillose invasive chez l'adulte en hémato… » [note 1794469038920, ord 0, paquet BGN multirésistants, allergie, antifongiques, ouvre 1792268438701]
-01/01 09:36:58  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795160752319 ord 0, délais [⁨10⁩m, ⁨8⁩d, ⁨12⁩d, ⁨22⁩d]
-01/01 09:36:58  enchaînement : question suivante « Dans quelles situations faut-il augmenter la … » [note 1795160752319, ord 0, paquet Nouveaux antibiotiques des BGN (SRLF 2023), ouvre 1792268438701]
-01/01 09:37:03  « Je ne sais pas » après 4 s « Dans quelles situations faut-il augmenter la … » [note 1795160752319, ord 0, paquet Nouveaux antibiotiques des BGN (SRLF 2023), ouvre 1792268438701]
-01/01 09:37:10  mise de côté, sans note dans Anki « Dans quelles situations faut-il augmenter la … » [note 1795160752319, ord 0, paquet Nouveaux antibiotiques des BGN (SRLF 2023), ouvre 1792268438701]
-01/01 09:37:10  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795160751953 ord 0, délais [⁨10⁩m, ⁨2.4⁩mo, ⁨3.7⁩mo, ⁨6.3⁩mo]
-01/01 09:37:11  enchaînement : question suivante « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701]
-01/01 09:37:14  « Je ne sais pas » après 3 s « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701]
-01/01 09:37:26  après la note, tête de file du paquet ouvert : note 1795548278950, ord 0, délais [⁨10⁩m, ⁨3.9⁩mo, ⁨6⁩mo, ⁨10.4⁩mo]
-01/01 09:37:26  noté Difficile en 14 s « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701] → Enregistré ✓
-01/01 09:37:26  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795160751953 ord 0, délais [⁨10⁩m, ⁨2.4⁩mo, ⁨3.7⁩mo, ⁨6.3⁩mo]
-01/01 09:37:26  enchaînement : question suivante « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701]
-01/01 09:37:41  réponse affichée après 15 s « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701]
-01/01 09:37:42  réponse tapée jugée PARTIEL « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701]
-01/01 09:37:44  après la note, tête de file du paquet ouvert : note 1795548278950, ord 0, délais [⁨10⁩m, ⁨3.9⁩mo, ⁨6⁩mo, ⁨10.4⁩mo]
-01/01 09:37:44  noté Difficile en 17 s « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701] → Enregistré ✓
-01/01 09:37:44  message d'attention (lecture_carte) : lecture_carte-05
-01/01 09:37:44  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795160751953 ord 0, délais [⁨10⁩m, ⁨2.4⁩mo, ⁨3.7⁩mo, ⁨6.3⁩mo]
-01/01 09:37:44  enchaînement : question suivante « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701]
-01/01 09:37:44  message bloquant affiché (15 s) : lecture_carte-05
-01/01 09:38:03  « Je ne sais pas » après 18 s « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701]
-01/01 09:38:05  après la note, tête de file du paquet ouvert : note 1795548278950, ord 0, délais [⁨10⁩m, ⁨3.9⁩mo, ⁨6⁩mo, ⁨10.4⁩mo]
-01/01 09:38:05  noté Difficile en 20 s « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701] → Enregistré ✓
-01/01 09:38:06  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795160751953 ord 0, délais [⁨10⁩m, ⁨2.4⁩mo, ⁨3.7⁩mo, ⁨6.3⁩mo]
-01/01 09:38:06  enchaînement : question suivante « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701]
-01/01 09:38:11  ouverture de Question Flash depuis la carte « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701]
-01/01 09:38:11  carte réduite en bouton, réouverture prévue dans 10 min
-01/01 09:38:11  envoi du soir programmé pour le 01/01 à 22:30
-01/01 09:38:11  la carte précédente attend encore à l'écran, pas de nouvelle carte.
-01/01 09:38:12  mise à jour automatique : v1.0.88 disponible
-01/01 09:38:12  règles de lecture appliquées (version 2, 1 groupes)
-01/01 09:38:12  règles de lecture : Règles mises à jour.
-01/01 09:38:12  Messages : pas de fichier regles/messages.json dans le dépôt (banque intégrée utilisée).
-01/01 09:38:14  série plein écran démarrée
-01/01 09:38:14  pop-up retiré
-01/01 09:38:14  service de premier plan arrêté
-01/01 09:38:14  tirage : paquet 1792268438701 (choix tous), tête de file note 1795160751953 ord 0, délais [⁨10⁩m, ⁨2.4⁩mo, ⁨3.7⁩mo, ⁨6.3⁩mo]
-01/01 09:38:14  série : « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701]
-01/01 09:38:17  « Je ne sais pas » après 2 s « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701]
-01/01 09:38:19  après la note, tête de file du paquet ouvert : note 1795548278950, ord 0, délais [⁨10⁩m, ⁨3.9⁩mo, ⁨6⁩mo, ⁨10.4⁩mo]
-01/01 09:38:19  noté Difficile en 3 s « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701] → Enregistré ✓
-01/01 09:38:19  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795548278950 ord 0, délais [⁨10⁩m, ⁨3.9⁩mo, ⁨6⁩mo, ⁨10.4⁩mo]
-01/01 09:38:19  série : « Quel bilan préopératoire et quel traitement m… » [note 1795548278950, ord 0, paquet Terrain – Rétrécissement mitral, ouvre 1792268438701]
-01/01 09:38:20  tirage : paquet 1792268438701 (choix tous), tête de file note 1795160751953 ord 0, délais [⁨10⁩m, ⁨2.4⁩mo, ⁨3.7⁩mo, ⁨6.3⁩mo]
-01/01 09:38:34  envoi du soir programmé pour le 01/01 à 22:30
-01/01 09:41:27  mise à jour : v1.0.88 téléchargée (73200 Ko), gardée pour l'installation, installation demandée
-01/01 09:41:27  mise à jour : confirmation demandée (fenêtre + notification)
-01/01 09:41:40  mise à jour installée
-01/01 09:41:43  envoi du soir programmé pour le 01/01 à 22:30
-01/01 09:41:43  règles de lecture appliquées (version 2, 1 groupes)
-01/01 09:41:46  test recherche AnkiDroid : deck:* = 27259 · absurde = — · is:new = 26474 · rated:1 = — · prop:ivl>=21 = 506 · is:suspended = 18352 · tag:marked = 30 / Verdict : recherche prise en charge ✓ / « — » : curseur nul, c'est-à-dire aucune note trouvée. Ce n'est pas une panne.
-01/01 09:41:59  modèle IA : prêt
-01/01 09:42:06  modèle IA : Cartes lues par le modèle : 27259 (2 s).
-01/01 09:47:50  widget : ANSWER « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701]
-01/01 09:47:50  pop-up affiché « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701]
-01/01 09:48:01  réponse affichée après 10 s « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701]
-01/01 09:48:01  règles de lecture appliquées (version 2, 1 groupes)
-01/01 09:48:01  réponse tapée jugée PARTIEL « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701]
-01/01 09:48:10  après la note, tête de file du paquet ouvert : note 1795548278950, ord 0, délais [⁨10⁩m, ⁨3.9⁩mo, ⁨6⁩mo, ⁨10.4⁩mo]
-01/01 09:48:10  noté Difficile en 16 s « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701] → Enregistré ✓
-01/01 09:48:10  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795160751953 ord 0, délais [⁨10⁩m, ⁨2.4⁩mo, ⁨3.7⁩mo, ⁨6.3⁩mo]
-01/01 09:48:11  enchaînement : question suivante « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701]
-01/01 09:48:14  fiche réduite en bouton, réouverture prévue dans 10 min
-01/01 09:48:15  fiche rouverte depuis le bouton
-01/01 09:48:34  réponse affichée après 23 s « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701]
-01/01 09:48:34  modèle IA : verdict PARTIEL → SENS (proximité 0,98)
-01/01 09:48:34  réponse tapée jugée SENS « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701]
-01/01 09:48:37  après la note, tête de file du paquet ouvert : note 1795548278950, ord 0, délais [⁨10⁩m, ⁨3.9⁩mo, ⁨6⁩mo, ⁨10.4⁩mo]
-01/01 09:48:37  noté Correct en 25 s « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701] → Enregistré ✓
-01/01 09:48:37  tirage : paquet 1792268438701 (choix fixe), tête de file note 1795160751953 ord 0, délais [⁨10⁩m, ⁨2.4⁩mo, ⁨3.7⁩mo, ⁨6.3⁩mo]
-01/01 09:48:37  enchaînement : question suivante « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701]
-01/01 09:48:44  appui sur la fiche → AnkiDroid, sans note « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701]
-01/01 09:48:44  ouverture d'AnkiDroid sur le paquet 1792268438701
-01/01 09:48:44  contrôle avant AnkiDroid, note 1795160751953 ord 0 : AUTRE fiche en tête de file (tête : note 1795548278950, ord 0, délais [⁨10⁩m, ⁨3.9⁩mo, ⁨6⁩mo, ⁨10.4⁩mo])
-01/01 09:48:44  pop-up retiré
-01/01 09:48:44  service de premier plan arrêté
-01/01 09:48:49  tirage : paquet 1792268438701 (choix tous), tête de file note 1795160751953 ord 0, délais [⁨10⁩m, ⁨2.4⁩mo, ⁨3.7⁩mo, ⁨6.3⁩mo]
-01/01 10:17:50  fiche en attente remontrée, écran réveillé (Partie III – Haemophilus influenzae) « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701]
-01/01 10:17:52  écran plein ouvert : fiche annoncée toujours due [note 1795160751953, paquet 1792268438701]
-01/01 10:18:08  écran plein quitté sans réponse (Accueil, autre appli ou écran éteint)
-01/01 10:23:53  écran plein de nouveau visible
-01/01 10:23:55  pop-up réduit en bouton « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701]
-01/01 10:23:55  fiche réduite en bouton, réouverture prévue dans 10 min
-01/01 10:24:06  écran éteint avec une fiche en attente
 01/01 10:24:38  écran éteint avec une fiche en attente
 01/01 10:25:02  fiche rouverte depuis le bouton
 01/01 10:25:04  « Je ne sais pas » après 68 s « Quelles infections provoque Haemophilus influ… » [note 1795160751953, ord 0, paquet Partie III – Haemophilus influenzae, ouvre 1792268438701]
@@ -604,3 +174,433 @@ Autorisations : AnkiDroid=true, superposition=true, pleinÉcran=true, usage=true
 01/01 12:04:23  fiche rouverte depuis le bouton
 01/01 12:04:26  ouverture de Question Flash depuis la fiche « Céfidérocol (Fetcroja) : posologie adulte ?… » [note 1797092122398, ord 0, paquet Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux, ouvre 1792268438701]
 01/01 12:04:26  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 12:04:40  mise à jour : v1.0.89 déjà téléchargée, installation sans réseau
+01/01 12:04:40  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl980127573.tmp/QuestionFlash.apk: Attempt to get length of null array
+01/01 12:04:42  envoi du journal : Journal envoyé ✓ (01/01 12:04) : journaux, stats et verdicts du 2027-01-01.
+01/01 12:04:45  mise à jour : installation de v1.0.89 depuis le fichier gardé
+01/01 12:04:46  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl1317182058.tmp/QuestionFlash.apk: Attempt to get length of null array
+01/01 12:04:47  mise à jour : installation de v1.0.89 depuis le fichier gardé
+01/01 12:04:48  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl1853833419.tmp/QuestionFlash.apk: Attempt to get length of null array
+01/01 12:04:51  mise à jour : installation de v1.0.89 depuis le fichier gardé
+01/01 12:04:52  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl1133218878.tmp/QuestionFlash.apk: Attempt to get length of null array
+01/01 12:04:53  mise à jour : v1.0.89 déjà téléchargée, installation sans réseau
+01/01 12:04:54  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl1579730919.tmp/QuestionFlash.apk: Attempt to get length of null array
+01/01 12:04:55  mise à jour : v1.0.89 déjà téléchargée, installation sans réseau
+01/01 12:04:55  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl1695103556.tmp/QuestionFlash.apk: Attempt to get length of null array
+01/01 12:04:56  mise à jour : installation de v1.0.89 depuis le fichier gardé
+01/01 12:04:56  mise à jour : échec (4) INSTALL_PARSE_FAILED_NO_CERTIFICATES: Failed to collect certificates from /data/app/vmdl500443477.tmp/QuestionFlash.apk: Attempt to get length of null array
+01/01 12:05:00  mise à jour : téléchargement de v1.0.89 abandonné
+01/01 12:07:19  écran éteint avec une fiche en attente
+01/01 12:10:07  écran éteint avec une fiche en attente
+01/01 12:13:44  mise à jour : v1.0.89 téléchargée (73200 Ko), gardée pour l'installation, installation demandée
+01/01 12:13:45  mise à jour : confirmation demandée (fenêtre + notification)
+01/01 12:13:55  mise à jour installée
+01/01 12:14:35  envoi du soir programmé pour le 01/01 à 22:30
+01/01 12:14:35  règles de lecture appliquées (version 2, 1 groupes)
+01/01 12:14:36  mise à jour automatique : v1.0.90 disponible
+01/01 12:14:39  test recherche AnkiDroid : deck:* = 27259 · absurde = — · is:new = 26473 · rated:1 = 6 · prop:ivl>=21 = 504 · is:suspended = 18352 · tag:marked = 29 / Verdict : recherche prise en charge ✓ / « — » : curseur nul, c'est-à-dire aucune note trouvée. Ce n'est pas une panne.
+01/01 12:15:41  mise à jour : v1.0.90 téléchargée (73200 Ko), gardée pour l'installation, installation demandée
+01/01 12:15:41  mise à jour : confirmation demandée (fenêtre + notification)
+01/01 12:15:49  mise à jour installée
+01/01 12:17:47  reco sur l'écran de verrouillage : lecture impossible (IllegalStateException)
+01/01 12:23:19  envoi du soir programmé pour le 01/01 à 22:30
+01/01 12:23:19  règles de lecture appliquées (version 2, 1 groupes)
+01/01 12:23:23  test recherche AnkiDroid : deck:* = 27259 · absurde = — · is:new = 26473 · rated:1 = 6 · prop:ivl>=21 = 504 · is:suspended = 18352 · tag:marked = 29 / Verdict : recherche prise en charge ✓ / « — » : curseur nul, c'est-à-dire aucune note trouvée. Ce n'est pas une panne.
+01/01 12:25:57  fiche en attente remontrée, notification (Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux) « Céfidérocol (Fetcroja) : posologie adulte ?… » [note 1797092122398, ord 0, paquet Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux, ouvre 1792268438701]
+01/01 13:10:55  fiche en attente remontrée, notification (Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux) « Céfidérocol (Fetcroja) : posologie adulte ?… » [note 1797092122398, ord 0, paquet Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux, ouvre 1792268438701]
+01/01 14:29:00  envoi du soir programmé pour le 01/01 à 22:30
+01/01 14:29:00  règles de lecture appliquées (version 2, 1 groupes)
+01/01 14:29:03  série plein écran démarrée
+01/01 14:29:03  tirage : paquet 1792268438701 écarté, sa tête de file est mise de côté (note 1795602259169) ; AnkiDroid ne note que la tête de file
+01/01 14:29:04  tirage : paquet 1795163781842 (choix sous-paquet), tête de file note 1795160752057 ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨22⁩d, ⁨25⁩d]
+01/01 14:29:04  série : « Quelles sont les caractéristiques pharmacocin… » [note 1795160752057, ord 0, paquet Partie IV – Antifongiques d’usage systémique, ouvre 1795163781842]
+01/01 14:29:04  fiche en attente remontrée, notification (Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux) « Céfidérocol (Fetcroja) : posologie adulte ?… » [note 1797092122398, ord 0, paquet Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux, ouvre 1792268438701]
+01/01 14:29:07  envoi du soir programmé pour le 01/01 à 22:30
+01/01 14:29:08  série plein écran démarrée
+01/01 14:29:08  tirage : paquet 1792268438701 écarté, sa tête de file est mise de côté (note 1795602259169) ; AnkiDroid ne note que la tête de file
+01/01 14:29:09  tirage : paquet 1795588021069 (choix sous-paquet), tête de file note 1795585515167 ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨19⁩d, ⁨20⁩d]
+01/01 14:29:09  série : « Comment définir et diagnostiquer une infectio… » [note 1795585515167, ord 0, paquet Réanimation infectieuse – Infection sur chambre implantable ou cathéter central tunnelisé de longue durée, ouvre 1795588021069]
+01/01 14:29:10  écran plein ouvert : fiche annoncée toujours due [note 1797092122398, paquet 1792268438701]
+01/01 14:29:12  « Je ne sais pas » après 2 s « Céfidérocol (Fetcroja) : posologie adulte ?… » [note 1797092122398, ord 0, paquet Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux, ouvre 1792268438701]
+01/01 14:29:24  mise de côté, sans note dans Anki « Céfidérocol (Fetcroja) : posologie adulte ?… » [note 1797092122398, ord 0, paquet Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux, ouvre 1792268438701]
+01/01 14:29:24  tirage : paquet 1792268438701 écarté, sa tête de file est mise de côté (note 1795602259169) ; AnkiDroid ne note que la tête de file
+01/01 14:29:24  tirage : paquet 1795163781801 (choix sous-paquet), tête de file note 1795160752181 ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨19⁩d, ⁨20⁩d]
+01/01 14:29:24  enchaînement (plein écran) : question suivante « Quelles sont les caractéristiques du relebact… » [note 1795160752181, ord 0, paquet Partie IV – Nouveaux ATB en développement, ouvre 1795163781801]
+01/01 14:29:29  « Je ne sais pas » après 4 s « Quelles sont les caractéristiques du relebact… » [note 1795160752181, ord 0, paquet Partie IV – Nouveaux ATB en développement, ouvre 1795163781801]
+01/01 14:29:42  mise de côté, sans note dans Anki « Quelles sont les caractéristiques du relebact… » [note 1795160752181, ord 0, paquet Partie IV – Nouveaux ATB en développement, ouvre 1795163781801]
+01/01 14:29:42  tirage : paquet 1795163781801 écarté, sa tête de file est mise de côté (note 1795160752181) ; AnkiDroid ne note que la tête de file
+01/01 14:29:42  tirage : paquet 1792268438701 écarté, sa tête de file est mise de côté (note 1795602259169) ; AnkiDroid ne note que la tête de file
+01/01 14:29:42  tirage : paquet 1795163781826 (choix sous-paquet), tête de file note 1795160752013 ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨20⁩d, ⁨22⁩d]
+01/01 14:29:42  enchaînement (plein écran) : question suivante « Quel mécanisme explique la résistance à la mé… » [note 1795160752013, ord 0, paquet Partie III – Staphylococcus aureus, ouvre 1795163781826]
+01/01 14:29:49  « Je ne sais pas » après 6 s « Quel mécanisme explique la résistance à la mé… » [note 1795160752013, ord 0, paquet Partie III – Staphylococcus aureus, ouvre 1795163781826]
+01/01 14:30:44  après la note, tête de file du paquet ouvert : note 1795160752007, ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨19⁩d, ⁨20⁩d]
+01/01 14:30:44  noté Difficile en 61 s « Quel mécanisme explique la résistance à la mé… » [note 1795160752013, ord 0, paquet Partie III – Staphylococcus aureus, ouvre 1795163781826] → Enregistré ✓
+01/01 14:30:44  tirage : paquet 1795163781826 (choix fixe), tête de file note 1795160752007 ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨19⁩d, ⁨20⁩d]
+01/01 14:30:44  enchaînement (plein écran) : question suivante « Quels sont les trois grands tableaux pathogèn… » [note 1795160752007, ord 0, paquet Partie III – Staphylococcus aureus, ouvre 1795163781826]
+01/01 14:30:51  « Je ne sais pas » après 6 s « Quels sont les trois grands tableaux pathogèn… » [note 1795160752007, ord 0, paquet Partie III – Staphylococcus aureus, ouvre 1795163781826]
+01/01 14:32:24  Vera : capture 447303 octets, galerie content://media/external/images/media/1000328935
+01/01 14:32:24  pop-up réduit en bouton « Quels sont les trois grands tableaux pathogèn… » [note 1795160752007, ord 0, paquet Partie III – Staphylococcus aureus, ouvre 1795163781826]
+01/01 14:32:25  Vera : ouverture (texte 85 caractères, capture prête, galerie content://media/external/images/media/1000328935, réglage 2, fiche 1795160752007, provider content://fr.mar.questionflash.capture/carte.png, Android 37)
+01/01 14:32:25  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 14:33:01  Vera : sélecteur de fichier déclenché par l'appli → rien (onShowFileChooser appelé 0 fois)
+01/01 14:33:03  Vera : onShowFileChooser APPELÉ (#1) types=image/jpeg|image/png|image/gif|image/webp|application/pdf|text/plain|application/vnd.openxmlformats-officedocument.wordprocessingml.document mode=1 camera=false réglage=2 capture=447303 octets
+01/01 14:33:03  Vera : fichier proposé à la page : content://fr.mar.questionflash.capture/carte.png → ouvert, 447303 octets, type image/png
+01/01 14:33:30  Vera : capture dans la galerie (bouton) : content://media/external/images/media/1000328937
+01/01 14:34:31  fiche rouverte depuis le bouton
+01/01 14:34:34  « Je ne sais pas » après 129 s « Quels sont les trois grands tableaux pathogèn… » [note 1795160752007, ord 0, paquet Partie III – Staphylococcus aureus, ouvre 1795163781826]
+01/01 14:35:10  chrono en pause (fiche réduite ou quittée) avec 0 s restantes
+01/01 14:35:10  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 14:35:25  Vera : réponse non identifiée, rien enregistré (page de 7111 caractères)
+01/01 14:35:45  Vera : fermée, onShowFileChooser appelé 1 fois
+01/01 14:35:46  fiche rouverte depuis le bouton
+01/01 14:35:49  après la note, tête de file du paquet ouvert : note 1795160752015, ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨24⁩d, ⁨28⁩d]
+01/01 14:35:49  noté Difficile en 204 s « Quels sont les trois grands tableaux pathogèn… » [note 1795160752007, ord 0, paquet Partie III – Staphylococcus aureus, ouvre 1795163781826] → Enregistré ✓
+01/01 14:35:50  tirage : paquet 1795163781826 (choix fixe), tête de file note 1795160752015 ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨24⁩d, ⁨28⁩d]
+01/01 14:35:50  enchaînement : question suivante « Quelles résistances acquises (macrolides, ami… » [note 1795160752015, ord 0, paquet Partie III – Staphylococcus aureus, ouvre 1795163781826]
+01/01 14:35:57  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 14:45:57  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 14:45:57  fiche rouverte depuis le bouton
+01/01 14:45:59  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 14:55:59  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 14:55:59  fiche rouverte depuis le bouton
+01/01 14:56:00  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 15:00:08  fiche rouverte depuis le bouton
+01/01 15:00:11  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 15:04:19  la fiche précédente attend encore à l'écran, pas de nouvelle fiche.
+01/01 15:07:12  écran éteint avec une fiche en attente
+01/01 15:10:11  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 15:10:11  fiche rouverte depuis le bouton
+01/01 15:10:12  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 15:11:43  écran éteint avec une fiche en attente
+01/01 15:11:53  écran éteint avec une fiche en attente
+01/01 15:15:43  écran éteint avec une fiche en attente
+01/01 15:19:45  écran éteint avec une fiche en attente
+01/01 15:20:01  écran éteint avec une fiche en attente
+01/01 15:20:12  délai de réouverture écoulé : endormi=true, réduite=true
+01/01 15:20:12  téléphone verrouillé : fiche gardée à l'écran (bouton ?)
+01/01 15:21:49  écran éteint avec une fiche en attente
+01/01 15:22:09  écran éteint avec une fiche en attente
+01/01 15:25:59  la fiche précédente attend encore à l'écran, pas de nouvelle fiche.
+01/01 15:30:12  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 15:30:12  fiche rouverte depuis le bouton
+01/01 15:30:13  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 15:33:19  écran éteint avec une fiche en attente
+01/01 15:40:13  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 15:40:13  fiche rouverte depuis le bouton
+01/01 15:40:20  « Je ne sais pas » après 3869 s « Quelles résistances acquises (macrolides, ami… » [note 1795160752015, ord 0, paquet Partie III – Staphylococcus aureus, ouvre 1795163781826]
+01/01 15:40:35  chrono en pause (fiche réduite ou quittée) avec 0 s restantes
+01/01 15:40:35  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 15:50:35  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 15:50:35  fiche rouverte depuis le bouton
+01/01 15:50:38  chrono en pause (fiche réduite ou quittée) avec 0 s restantes
+01/01 15:50:38  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 15:53:45  écran éteint avec une fiche en attente
+01/01 15:54:14  écran éteint avec une fiche en attente
+01/01 16:00:38  délai de réouverture écoulé : endormi=true, réduite=true
+01/01 16:00:38  téléphone verrouillé : fiche gardée à l'écran (bouton ?)
+01/01 16:05:19  écran éteint avec une fiche en attente
+01/01 16:10:38  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 16:10:38  fiche rouverte depuis le bouton
+01/01 16:10:40  chrono en pause (fiche réduite ou quittée) avec 0 s restantes
+01/01 16:10:40  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 16:11:39  la fiche précédente attend encore à l'écran, pas de nouvelle fiche.
+01/01 16:13:12  écran éteint avec une fiche en attente
+01/01 16:13:57  écran éteint avec une fiche en attente
+01/01 16:20:05  écran éteint avec une fiche en attente
+01/01 16:20:40  délai de réouverture écoulé : endormi=true, réduite=true
+01/01 16:20:40  téléphone verrouillé : fiche gardée à l'écran (bouton ?)
+01/01 16:25:54  écran éteint avec une fiche en attente
+01/01 16:26:04  écran éteint avec une fiche en attente
+01/01 16:30:40  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 16:30:40  fiche rouverte depuis le bouton
+01/01 16:30:42  chrono en pause (fiche réduite ou quittée) avec 0 s restantes
+01/01 16:30:42  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 16:37:15  écran éteint avec une fiche en attente
+01/01 16:40:42  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 16:40:42  fiche rouverte depuis le bouton
+01/01 16:40:43  chrono en pause (fiche réduite ou quittée) avec 0 s restantes
+01/01 16:40:43  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 16:41:09  écran éteint avec une fiche en attente
+01/01 16:41:23  écran éteint avec une fiche en attente
+01/01 16:47:13  écran éteint avec une fiche en attente
+01/01 16:48:35  écran éteint avec une fiche en attente
+01/01 16:49:12  écran éteint avec une fiche en attente
+01/01 16:50:51  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 16:50:51  fiche rouverte depuis le bouton
+01/01 16:50:52  chrono en pause (fiche réduite ou quittée) avec 0 s restantes
+01/01 16:50:52  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 16:51:20  écran éteint avec une fiche en attente
+01/01 16:52:17  écran éteint avec une fiche en attente
+01/01 16:53:48  écran éteint avec une fiche en attente
+01/01 16:56:03  la fiche précédente attend encore à l'écran, pas de nouvelle fiche.
+01/01 16:56:46  écran éteint avec une fiche en attente
+01/01 16:59:14  écran éteint avec une fiche en attente
+01/01 17:00:46  écran éteint avec une fiche en attente
+01/01 17:01:03  écran éteint avec une fiche en attente
+01/01 17:01:07  délai de réouverture écoulé : endormi=true, réduite=true
+01/01 17:01:07  téléphone verrouillé : fiche gardée à l'écran (bouton ?)
+01/01 17:01:47  écran éteint avec une fiche en attente
+01/01 17:02:12  écran éteint avec une fiche en attente
+01/01 17:02:49  écran éteint avec une fiche en attente
+01/01 17:04:17  écran éteint avec une fiche en attente
+01/01 17:04:28  écran éteint avec une fiche en attente
+01/01 17:08:18  écran éteint avec une fiche en attente
+01/01 17:09:56  écran éteint avec une fiche en attente
+01/01 17:10:40  écran éteint avec une fiche en attente
+01/01 17:11:07  délai de réouverture écoulé : endormi=true, réduite=true
+01/01 17:11:07  téléphone verrouillé : fiche gardée à l'écran (bouton ?)
+01/01 17:12:18  écran éteint avec une fiche en attente
+01/01 17:13:25  écran éteint avec une fiche en attente
+01/01 17:13:34  écran éteint avec une fiche en attente
+01/01 17:13:47  écran éteint avec une fiche en attente
+01/01 17:15:56  écran éteint avec une fiche en attente
+01/01 17:16:43  écran éteint avec une fiche en attente
+01/01 17:17:36  écran éteint avec une fiche en attente
+01/01 17:17:58  écran éteint avec une fiche en attente
+01/01 17:19:06  écran éteint avec une fiche en attente
+01/01 17:20:13  écran éteint avec une fiche en attente
+01/01 17:20:14  écran éteint avec une fiche en attente
+01/01 17:20:37  écran éteint avec une fiche en attente
+01/01 17:21:07  délai de réouverture écoulé : endormi=true, réduite=true
+01/01 17:21:07  téléphone verrouillé : fiche gardée à l'écran (bouton ?)
+01/01 17:21:50  écran éteint avec une fiche en attente
+01/01 17:24:04  écran éteint avec une fiche en attente
+01/01 17:28:54  écran éteint avec une fiche en attente
+01/01 17:29:14  écran éteint avec une fiche en attente
+01/01 17:30:00  écran éteint avec une fiche en attente
+01/01 17:31:05  écran éteint avec une fiche en attente
+01/01 17:31:09  délai de réouverture écoulé : endormi=true, réduite=true
+01/01 17:31:09  téléphone verrouillé : fiche gardée à l'écran (bouton ?)
+01/01 17:31:36  écran éteint avec une fiche en attente
+01/01 17:32:54  écran éteint avec une fiche en attente
+01/01 17:36:06  écran éteint avec une fiche en attente
+01/01 17:40:22  écran éteint avec une fiche en attente
+01/01 17:41:04  la fiche précédente attend encore à l'écran, pas de nouvelle fiche.
+01/01 17:41:28  écran éteint avec une fiche en attente
+01/01 17:41:49  délai de réouverture écoulé : endormi=true, réduite=true
+01/01 17:41:49  téléphone verrouillé : fiche gardée à l'écran (bouton ?)
+01/01 17:44:27  écran éteint avec une fiche en attente
+01/01 17:44:39  écran éteint avec une fiche en attente
+01/01 17:44:50  écran éteint avec une fiche en attente
+01/01 17:45:37  écran éteint avec une fiche en attente
+01/01 17:46:36  écran éteint avec une fiche en attente
+01/01 17:48:59  widget : ANSWER « Quelles résistances acquises (macrolides, ami… » [note 1795160752015, ord 0, paquet Partie III – Staphylococcus aureus, ouvre 1795163781826]
+01/01 17:48:59  fiche rouverte depuis le bouton
+01/01 17:49:40  étoile note 1795160752015 ajoutée : lignes=1, vérifié=true
+01/01 17:49:40  étoile posée sur la fiche d'origine « Quelles résistances acquises (macrolides, ami… » [note 1795160752015, ord 0, paquet Partie III – Staphylococcus aureus, ouvre 1795163781826]
+01/01 17:49:42  note refusée : la fiche n'est pas en tête de file (tête : note 1795160752013, ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨22⁩d, ⁨1.1⁩mo])
+01/01 17:49:42  noté Difficile en 11631 s « Quelles résistances acquises (macrolides, ami… » [note 1795160752015, ord 0, paquet Partie III – Staphylococcus aureus, ouvre 1795163781826] → ⚠ Non notée : une autre fiche est en tête de ce paquet
+01/01 17:49:42  tirage : paquet 1795163781826 (choix fixe), tête de file note 1795160752013 ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨22⁩d, ⁨1.1⁩mo]
+01/01 17:49:42  enchaînement : question suivante « Quel mécanisme explique la résistance à la mé… » [note 1795160752013, ord 0, paquet Partie III – Staphylococcus aureus, ouvre 1795163781826]
+01/01 17:49:50  écran éteint avec une fiche en attente, retour programmé
+01/01 17:51:44  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 17:51:56  fiche rouverte depuis le bouton
+01/01 17:51:59  écran éteint avec une fiche en attente, retour programmé
+01/01 17:54:27  réponse affichée après 285 s « Quel mécanisme explique la résistance à la mé… » [note 1795160752013, ord 0, paquet Partie III – Staphylococcus aureus, ouvre 1795163781826]
+01/01 17:54:28  réponse tapée jugée PARTIEL « Quel mécanisme explique la résistance à la mé… » [note 1795160752013, ord 0, paquet Partie III – Staphylococcus aureus, ouvre 1795163781826]
+01/01 17:54:43  étoile note 1795160752013 ajoutée : lignes=1, vérifié=true
+01/01 17:54:43  étoile posée sur la fiche d'origine « Quel mécanisme explique la résistance à la mé… » [note 1795160752013, ord 0, paquet Partie III – Staphylococcus aureus, ouvre 1795163781826]
+01/01 17:54:46  après la note, tête de file du paquet ouvert : note 1795160752007, ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨21⁩d, ⁨1.1⁩mo]
+01/01 17:54:46  noté Difficile en 303 s « Quel mécanisme explique la résistance à la mé… » [note 1795160752013, ord 0, paquet Partie III – Staphylococcus aureus, ouvre 1795163781826] → Enregistré ✓
+01/01 17:54:46  tirage : paquet 1795163781826 (choix fixe), tête de file note 1795160752007 ord 0, délais [⁨15⁩m, ⁨23⁩m, ⁨21⁩d, ⁨1.1⁩mo]
+01/01 17:54:46  enchaînement : question suivante « Quels sont les trois grands tableaux pathogèn… » [note 1795160752007, ord 0, paquet Partie III – Staphylococcus aureus, ouvre 1795163781826]
+01/01 17:55:04  écran éteint avec une fiche en attente
+01/01 17:55:24  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 17:57:32  écran éteint avec une fiche en attente
+01/01 17:57:51  envoi du soir programmé pour le 01/01 à 22:30
+01/01 17:57:51  règles de lecture : Règles : UnknownHostException
+01/01 17:57:51  Messages : UnknownHostException
+01/01 17:57:51  mise à jour automatique : vérification impossible (Unable to resolve host "api.github.com": No address associated with ho)
+01/01 17:58:09  domaines : 27259 notes classées
+01/01 17:58:36  écran éteint avec une fiche en attente
+01/01 17:59:32  écran éteint avec une fiche en attente
+01/01 18:05:24  délai de réouverture écoulé : endormi=true, réduite=true
+01/01 18:05:24  téléphone verrouillé : fiche gardée à l'écran (bouton ?)
+01/01 18:10:20  écran éteint avec une fiche en attente
+01/01 18:13:09  écran éteint avec une fiche en attente
+01/01 18:13:26  écran éteint avec une fiche en attente
+01/01 18:15:29  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 18:15:29  fiche rouverte depuis le bouton
+01/01 18:15:44  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 18:16:01  écran éteint avec une fiche en attente
+01/01 18:16:18  écran éteint avec une fiche en attente
+01/01 18:25:44  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 18:25:44  fiche rouverte depuis le bouton
+01/01 18:25:47  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 18:25:57  la fiche précédente attend encore à l'écran, pas de nouvelle fiche.
+01/01 18:27:21  écran éteint avec une fiche en attente
+01/01 18:35:47  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 18:35:47  fiche rouverte depuis le bouton
+01/01 18:35:49  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 18:40:14  écran éteint avec une fiche en attente
+01/01 18:45:49  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 18:45:49  fiche rouverte depuis le bouton
+01/01 18:45:54  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 18:51:16  écran éteint avec une fiche en attente
+01/01 18:55:24  écran éteint avec une fiche en attente
+01/01 18:55:54  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 18:55:54  fiche rouverte depuis le bouton
+01/01 18:55:56  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 18:56:11  écran éteint avec une fiche en attente
+01/01 18:59:30  écran éteint avec une fiche en attente
+01/01 19:00:09  écran éteint avec une fiche en attente
+01/01 19:02:50  écran éteint avec une fiche en attente
+01/01 19:03:44  écran éteint avec une fiche en attente
+01/01 19:04:07  écran éteint avec une fiche en attente
+01/01 19:04:49  écran éteint avec une fiche en attente
+01/01 19:05:56  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 19:05:56  fiche rouverte depuis le bouton
+01/01 19:06:00  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 19:06:40  écran éteint avec une fiche en attente
+01/01 19:08:35  écran éteint avec une fiche en attente
+01/01 19:10:44  écran éteint avec une fiche en attente
+01/01 19:11:14  la fiche précédente attend encore à l'écran, pas de nouvelle fiche.
+01/01 19:11:25  écran éteint avec une fiche en attente
+01/01 19:11:40  écran éteint avec une fiche en attente
+01/01 19:13:44  écran éteint avec une fiche en attente
+01/01 19:14:30  écran éteint avec une fiche en attente
+01/01 19:14:47  écran éteint avec une fiche en attente
+01/01 19:15:04  écran éteint avec une fiche en attente
+01/01 19:15:28  écran éteint avec une fiche en attente
+01/01 19:16:00  délai de réouverture écoulé : endormi=true, réduite=true
+01/01 19:16:00  téléphone verrouillé : fiche gardée à l'écran (bouton ?)
+01/01 19:16:55  écran éteint avec une fiche en attente
+01/01 19:19:05  écran éteint avec une fiche en attente
+01/01 19:19:59  écran éteint avec une fiche en attente
+01/01 19:20:11  écran éteint avec une fiche en attente
+01/01 19:20:45  écran éteint avec une fiche en attente
+01/01 19:21:56  écran éteint avec une fiche en attente
+01/01 19:22:14  écran éteint avec une fiche en attente
+01/01 19:22:57  écran éteint avec une fiche en attente
+01/01 19:23:04  écran éteint avec une fiche en attente
+01/01 19:23:27  écran éteint avec une fiche en attente
+01/01 19:25:12  écran éteint avec une fiche en attente
+01/01 19:25:23  écran éteint avec une fiche en attente
+01/01 19:26:00  délai de réouverture écoulé : endormi=true, réduite=true
+01/01 19:26:00  téléphone verrouillé : fiche gardée à l'écran (bouton ?)
+01/01 19:26:41  écran éteint avec une fiche en attente
+01/01 19:27:34  écran éteint avec une fiche en attente
+01/01 19:28:14  écran éteint avec une fiche en attente
+01/01 19:29:07  écran éteint avec une fiche en attente
+01/01 19:29:25  écran éteint avec une fiche en attente
+01/01 19:29:54  écran éteint avec une fiche en attente
+01/01 19:30:02  écran éteint avec une fiche en attente
+01/01 19:30:43  écran éteint avec une fiche en attente
+01/01 19:31:47  écran éteint avec une fiche en attente
+01/01 19:32:16  écran éteint avec une fiche en attente
+01/01 19:32:50  écran éteint avec une fiche en attente
+01/01 19:33:11  écran éteint avec une fiche en attente
+01/01 19:33:51  écran éteint avec une fiche en attente
+01/01 19:34:28  écran éteint avec une fiche en attente
+01/01 19:35:03  écran éteint avec une fiche en attente
+01/01 19:35:41  écran éteint avec une fiche en attente
+01/01 19:36:03  écran éteint avec une fiche en attente
+01/01 19:36:25  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 19:36:25  fiche rouverte depuis le bouton
+01/01 19:36:26  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 19:38:10  écran éteint avec une fiche en attente
+01/01 19:38:43  écran éteint avec une fiche en attente
+01/01 19:39:01  écran éteint avec une fiche en attente
+01/01 19:39:22  écran éteint avec une fiche en attente
+01/01 19:40:14  écran éteint avec une fiche en attente
+01/01 19:47:01  écran éteint avec une fiche en attente
+01/01 19:48:00  délai de réouverture écoulé : endormi=true, réduite=true
+01/01 19:48:00  téléphone verrouillé : fiche gardée à l'écran (bouton ?)
+01/01 19:48:22  écran éteint avec une fiche en attente
+01/01 19:48:34  écran éteint avec une fiche en attente
+01/01 19:48:45  écran éteint avec une fiche en attente
+01/01 19:50:16  écran éteint avec une fiche en attente
+01/01 19:51:31  écran éteint avec une fiche en attente
+01/01 19:52:15  écran éteint avec une fiche en attente
+01/01 19:52:44  écran éteint avec une fiche en attente
+01/01 19:52:55  écran éteint avec une fiche en attente
+01/01 19:55:01  écran éteint avec une fiche en attente
+01/01 19:55:22  écran éteint avec une fiche en attente
+01/01 19:55:52  écran éteint avec une fiche en attente
+01/01 19:58:00  délai de réouverture écoulé : endormi=true, réduite=true
+01/01 19:58:00  téléphone verrouillé : fiche gardée à l'écran (bouton ?)
+01/01 19:58:24  la fiche précédente attend encore à l'écran, pas de nouvelle fiche.
+01/01 20:03:29  écran éteint avec une fiche en attente
+01/01 20:08:00  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 20:08:00  fiche rouverte depuis le bouton
+01/01 20:08:01  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 20:10:23  écran éteint avec une fiche en attente
+01/01 20:10:58  écran éteint avec une fiche en attente
+01/01 20:11:44  écran éteint avec une fiche en attente
+01/01 20:12:02  écran éteint avec une fiche en attente
+01/01 20:14:39  écran éteint avec une fiche en attente
+01/01 20:15:53  écran éteint avec une fiche en attente
+01/01 20:18:01  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 20:18:01  fiche rouverte depuis le bouton
+01/01 20:18:02  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 20:28:02  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 20:28:03  fiche rouverte depuis le bouton
+01/01 20:28:06  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 20:38:06  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 20:38:06  fiche rouverte depuis le bouton
+01/01 20:38:08  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 20:40:53  la fiche précédente attend encore à l'écran, pas de nouvelle fiche.
+01/01 20:45:56  écran éteint avec une fiche en attente
+01/01 20:48:08  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 20:48:08  fiche rouverte depuis le bouton
+01/01 20:48:10  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 20:58:10  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 20:58:10  fiche rouverte depuis le bouton
+01/01 20:58:14  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 21:08:14  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 21:08:14  fiche rouverte depuis le bouton
+01/01 21:08:15  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 21:18:15  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 21:18:15  fiche rouverte depuis le bouton
+01/01 21:18:17  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 21:28:17  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 21:28:17  fiche rouverte depuis le bouton
+01/01 21:28:19  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 21:38:19  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 21:38:19  fiche rouverte depuis le bouton
+01/01 21:38:21  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 21:48:21  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 21:48:21  fiche rouverte depuis le bouton
+01/01 21:48:23  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 21:58:23  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 21:58:24  fiche rouverte depuis le bouton
+01/01 21:58:25  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 22:06:31  écran éteint avec une fiche en attente
+01/01 22:07:00  bilan du soir envoyé
+01/01 22:07:00  hors plage horaire, rien envoyé.
+01/01 22:08:30  délai de réouverture écoulé : endormi=true, réduite=true
+01/01 22:08:30  téléphone verrouillé : fiche gardée à l'écran (bouton ?)
+01/01 22:09:52  écran éteint avec une fiche en attente
+01/01 22:13:48  écran éteint avec une fiche en attente
+01/01 22:14:34  hors plage horaire, rien envoyé.
+01/01 22:18:33  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 22:18:33  fiche rouverte depuis le bouton
+01/01 22:18:37  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 22:23:59  envoi du soir programmé pour le 01/01 à 22:30
+01/01 22:27:14  écran éteint avec une fiche en attente
+01/01 22:27:34  index IA : Lecture des notes dans AnkiDroid…
+01/01 22:27:38  index IA : mots lus : 2500 / 27259 notes
+01/01 22:27:38  index IA : mots lus : 5000 / 27259 notes
+01/01 22:27:38  index IA : mots lus : 7500 / 27259 notes
+01/01 22:27:38  index IA : mots lus : 10000 / 27259 notes
+01/01 22:27:39  index IA : mots lus : 12500 / 27259 notes
+01/01 22:27:39  index IA : mots lus : 15000 / 27259 notes
+01/01 22:27:39  index IA : mots lus : 17500 / 27259 notes
+01/01 22:27:39  index IA : mots lus : 20000 / 27259 notes
+01/01 22:27:40  index IA : mots lus : 22500 / 27259 notes
+01/01 22:27:41  index IA : mots lus : 25000 / 27259 notes
+01/01 22:27:46  index IA : voisins calculés : 2500 / 27259 notes
+01/01 22:27:49  index IA : voisins calculés : 5000 / 27259 notes
+01/01 22:27:53  index IA : voisins calculés : 7500 / 27259 notes
+01/01 22:27:56  index IA : voisins calculés : 10000 / 27259 notes
+01/01 22:28:00  index IA : voisins calculés : 12500 / 27259 notes
+01/01 22:28:02  index IA : voisins calculés : 15000 / 27259 notes
+01/01 22:28:04  index IA : voisins calculés : 17500 / 27259 notes
+01/01 22:28:09  index IA : voisins calculés : 20000 / 27259 notes
+01/01 22:28:14  index IA : voisins calculés : 22500 / 27259 notes
+01/01 22:28:18  index IA : voisins calculés : 25000 / 27259 notes
+01/01 22:28:23  index IA : Index prêt : 27259 notes, 26570 avec des voisins, calculé en 48 s.
+01/01 22:28:35  modèle IA : Cartes lues par le modèle : 27259 (8 s).
+01/01 22:28:37  délai de réouverture écoulé : endormi=true, réduite=true
+01/01 22:28:37  téléphone verrouillé : fiche gardée à l'écran (bouton ?)
+01/01 22:30:39  envoi du soir déclenché (alarme)
