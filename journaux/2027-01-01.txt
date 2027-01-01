@@ -1,17 +1,9 @@
-=== Question Flash — journal exporté le 01/01/2027 12:00 ===
+=== Question Flash — journal exporté le 01/01/2027 12:04 ===
 Appli 1.0.88 · AnkiDroid 2.25.3 · Android 17 (SDK 37) · Nothing A059
 Réglages : actif=true, intervalle=45 min, plage=8h-22h, paquet=Tous les paquets (-2), popup=false, verrou=true, ouvrirAnki=false, chrono=120s, rouvrirBouton=10min, son=Silencieux, réveil=true, pasDansAnki=true, enchaîner=true, bilans=Bilan du soir
 Autorisations : AnkiDroid=true, superposition=true, pleinÉcran=true, usage=true
 État : tâche programmée=true, pop-up=true, écran plein ouvert=false (visible=false), carte en attente=note 1797092122398 ord 0 (popup), Ne pas déranger=false, batterie sans restriction=true
 --- événements (du plus ancien au plus récent) ---
-31/12 18:50:51  écran éteint avec une carte en attente
-31/12 18:52:12  délai de réouverture écoulé : endormi=false, réduite=true
-31/12 18:52:12  carte rouverte depuis le bouton
-31/12 18:52:32  carte réduite en bouton, réouverture prévue dans 10 min
-31/12 18:54:46  écran éteint avec une carte en attente
-31/12 18:58:13  écran éteint avec une carte en attente
-31/12 19:02:32  délai de réouverture écoulé : endormi=false, réduite=true
-31/12 19:02:32  carte rouverte depuis le bouton
 31/12 19:02:34  carte réduite en bouton, réouverture prévue dans 10 min
 31/12 19:04:13  écran éteint avec une carte en attente
 31/12 19:11:09  écran éteint avec une carte en attente
@@ -604,3 +596,11 @@ Autorisations : AnkiDroid=true, superposition=true, pleinÉcran=true, usage=true
 01/01 12:00:21  mise à jour : échec (4) INSTALL_PARSE_FAILED_NOT_APK: Failed to parse /data/app/vmdl996781050.tmp/QuestionFlash.apk: Failed to load asset path /data/app/vmdl996781050.tmp/QuestionFlash.apk
 01/01 12:00:23  mise à jour : v1.0.89 déjà téléchargée, installation sans réseau
 01/01 12:00:24  mise à jour : échec (4) INSTALL_PARSE_FAILED_NOT_APK: Failed to parse /data/app/vmdl1344365703.tmp/QuestionFlash.apk: Failed to load asset path /data/app/vmdl1344365703.tmp/QuestionFlash.apk
+01/01 12:01:05  envoi du journal : Journal envoyé ✓ (01/01 12:00) : journaux, stats et verdicts du 2027-01-01, plus 1 jour en retard.
+01/01 12:02:32  délai de réouverture écoulé : endormi=false, réduite=true
+01/01 12:02:32  fiche rouverte depuis le bouton
+01/01 12:02:43  fiche réduite en bouton, réouverture prévue dans 10 min
+01/01 12:02:46  mise à jour : v1.0.89 interrompue à 0 octets sur 74957005, reprise possible
+01/01 12:04:23  fiche rouverte depuis le bouton
+01/01 12:04:26  ouverture de Question Flash depuis la fiche « Céfidérocol (Fetcroja) : posologie adulte ?… » [note 1797092122398, ord 0, paquet Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux, ouvre 1792268438701]
+01/01 12:04:26  fiche réduite en bouton, réouverture prévue dans 10 min
