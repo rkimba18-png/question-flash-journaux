@@ -1,0 +1,22 @@
+debut_ms;note_id;ord;paquet;reflexion_ms;lecture_ms;argumentaire_vu_en_entier;issue;note_donnee;verdict_tape
+1798784867053;1795602259169;0;MAR::Livres::MAPAR 2025::Réanimation hydroélectrolytique – Acidocétose diabétique;1332;0;-1;ECRAN;0;
+1798792540766;1794469038920;0;MAR::Infectio::BGN multirésistants, allergie, antifongiques;71882;5897;1;PASSEE;0;NESAIT
+1798792618874;1795160752319;0;MAR::Recos::Infectio::Nouveaux antibiotiques des BGN (SRLF 2023);4625;7312;1;PASSEE;0;NESAIT
+1798792631550;1795160751953;0;MAR::Livres::Infectiologie en réanimation (2020)::Partie III – Haemophilus influenzae;3527;11208;1;NOTEE;2;NESAIT
+1798792647054;1795160751953;0;MAR::Livres::Infectiologie en réanimation (2020)::Partie III – Haemophilus influenzae;15246;2273;1;NOTEE;2;PARTIEL
+1798792681335;1795160751953;0;MAR::Livres::Infectiologie en réanimation (2020)::Partie III – Haemophilus influenzae;2536;1966;1;NOTEE;2;NESAIT
+1798792689230;1795160751953;0;MAR::Livres::Infectiologie en réanimation (2020)::Partie III – Haemophilus influenzae;5050;0;-1;REDUITE;0;
+1798792695333;1795160751953;0;MAR::Livres::Infectiologie en réanimation (2020)::Partie III – Haemophilus influenzae;2659;1264;1;NOTEE;2;NESAIT
+1798793274717;1795160751953;0;MAR::Livres::Infectiologie en réanimation (2020)::Partie III – Haemophilus influenzae;10659;5340;1;NOTEE;2;PARTIEL
+1798793292687;1795160751953;0;MAR::Livres::Infectiologie en réanimation (2020)::Partie III – Haemophilus influenzae;22356;2094;1;NOTEE;3;JUSTE
+1798793317403;1795160751953;0;MAR::Livres::Infectiologie en réanimation (2020)::Partie III – Haemophilus influenzae;6813;0;-1;ANKI;0;
+1798795433855;1795160751953;0;MAR::Livres::Infectiologie en réanimation (2020)::Partie III – Haemophilus influenzae;2122;0;-1;FERMEE;0;
+1798795507141;1795160751953;0;MAR::Livres::Infectiologie en réanimation (2020)::Partie III – Haemophilus influenzae;2313;2620;1;NOTEE;2;NESAIT
+1798796113184;1795160751953;0;MAR::Livres::Infectiologie en réanimation (2020)::Partie III – Haemophilus influenzae;7032;1427;1;NOTEE;1;NESAIT
+1798797461172;1795160751953;0;MAR::Livres::Infectiologie en réanimation (2020)::Partie III – Haemophilus influenzae;11408;1607;1;NOTEE;2;NESAIT
+1798797490937;1795160751953;0;MAR::Livres::Infectiologie en réanimation (2020)::Partie III – Haemophilus influenzae;14697;1692;1;NOTEE;3;JUSTE
+1798797507553;1795160751953;0;MAR::Livres::Infectiologie en réanimation (2020)::Partie III – Haemophilus influenzae;2351;0;-1;PASSEE;0;
+1798797510531;1794177603933;0;MAR::SRLF::2026 – Choc cardiogénique de l'adulte;15419;19568;1;NOTEE;2;JUSTE
+1798797624733;1794177603933;0;MAR::SRLF::2026 – Choc cardiogénique de l'adulte;23481;1717;1;NOTEE;3;JUSTE
+1798799312928;1794177603933;0;MAR::SRLF::2026 – Choc cardiogénique de l'adulte;25904;0;-1;ANKI;0;
+1798800068427;1797092122398;0;MAR::Livres::MAPAR 2025::Antibioprophylaxie et antibiotiques – Posologie des anti-infectieux;0;0;-1;ECRAN;0;
